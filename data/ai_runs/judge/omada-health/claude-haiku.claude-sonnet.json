@@ -1,0 +1,61 @@
+{
+ "account": "Omada Health",
+ "split": "briefs",
+ "brief_model": "claude-haiku",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "b18b48cf6baad15d",
+ "input_hash": "c9cc3bce891382d5",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:40:58+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 5803,
+    "input_tokens": 2,
+    "output_tokens": 780,
+    "cache_write_tokens": 35909,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.15152020000000002
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The board source gives 27 open roles on 2026-12-13."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The board source says the US held 100% of the roles that named a place."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "Both titles and their dates of 2026-11-11 and 2026-08-25 match the source lines."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "The role titles and Salesforce quote match the cited postings, and revenue work as a likely priority is a hedged, fair reading of them."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The three role titles and their August and November posting months match sources [2], [8] and [9]."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.15152,
+ "ms": 5803
+}

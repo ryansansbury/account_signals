@@ -1,0 +1,388 @@
+{
+ "account": "Rubrik",
+ "model": "claude-opus",
+ "label": "Claude Opus 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "af05c942fea29579",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:06:56+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Rubrik had 197 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was Palo Alto, CA. The US held 43% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s1fd90a9dd1",
+   "title": "Senior Analyst, Sales Strategy & Operations - RubrikX",
+   "excerpt": "Senior Analyst, Sales Strategy & Operations - RubrikX",
+   "posted": "2026-12-03",
+   "posting_id": "greenhouse:rubrik:8396212",
+   "family": "salesops"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "s4d654af10e",
+   "title": "Sales Operations - Senior Analyst (Japan)",
+   "excerpt": "Sales Operations - Senior Analyst (Japan)",
+   "posted": "2026-11-02",
+   "posting_id": "greenhouse:rubrik:8324126",
+   "family": "salesops"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "sd6f8856115",
+   "title": "Sales Operations - Senior Analyst (Japan)",
+   "excerpt": "Operational Excellence: Own Japan’s “Rhythm of the Business,” including the forecast process, Quarterly Business Reviews (QBRs) and pipeline hygiene, to ensure high predictability.",
+   "posted": "2026-11-02",
+   "posting_id": "greenhouse:rubrik:8324126",
+   "family": "forecasting"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "sd0bbdf449c",
+   "title": "Finance Manager, GTM",
+   "excerpt": "They will manage Headcount, T&E expense, and support key deliverables like annual planning, bookings forecast, BvA analysis, monthly/quarterly financial reporting and ad hoc analysis of the business.",
+   "posted": "2026-10-13",
+   "posting_id": "greenhouse:rubrik:8273254",
+   "family": "forecasting"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s00c17ceec8",
+   "title": "Event Marketing Manager - EMEA",
+   "excerpt": "Outcomes, not activity: track every event from registration to attendance to pipeline, and use Salesforce and Tableau to learn what worked and raise the bar.",
+   "posted": "2026-12-09",
+   "posting_id": "greenhouse:rubrik:8467698",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s01f9bcf0be",
+   "title": "GSI Account Executive - LTM/HCL",
+   "excerpt": "Run weekly pipeline and deal reviews with each partner and maintain clean Salesforce data (partner attribution, account categorization, owners, deal stages).",
+   "posted": "2026-11-24",
+   "posting_id": "greenhouse:rubrik:8385640",
+   "family": "stack"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "s091dfeb26f",
+   "title": "Staff Product Manager, IT - GTM",
+   "excerpt": "Strong understanding of the B2B sales process, seller pain points, and the technology ecosystem that supports them (e.g., Salesforce, Clari, CPQ).",
+   "posted": "2026-05-04",
+   "posting_id": "greenhouse:rubrik:7885055",
+   "family": "stack"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "s64d5a5fbbb",
+   "title": "Manager, Customer Resilience Management - Customer Success",
+   "excerpt": "Manager, Customer Resilience Management - Customer Success",
+   "posted": "2026-12-10",
+   "posting_id": "greenhouse:rubrik:8433827",
+   "family": "pace"
+  },
+  "9": {
+   "kind": "signal",
+   "sid": "se2329ef4d8",
+   "title": "SLED Account Executive (GA)",
+   "excerpt": "SLED Account Executive (GA)",
+   "posted": "2026-12-10",
+   "posting_id": "greenhouse:rubrik:8441908",
+   "family": "pace"
+  },
+  "10": {
+   "kind": "signal",
+   "sid": "sfecb61e90a",
+   "title": "Senior Sales Engineer, Italy",
+   "excerpt": "Senior Sales Engineer, Italy",
+   "posted": "2026-12-10",
+   "posting_id": "greenhouse:rubrik:8420410",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Rubrik published \\\"Senior Analyst, Sales Strategy & Operations - RubrikX\\\" on 2026-12-03 and \\\"Sales Operations - Senior Analyst (Japan)\\\" on 2026-11-02 [1][2].\"}, {\"text\": \"The Japan posting says the role will own the \\\"forecast process\\\" and \\\"pipeline hygiene\\\" for that region [3].\"}, {\"text\": \"The \\\"GSI Account Executive - LTM/HCL\\\" posting from 2026-11-24 asks for \\\"weekly pipeline and deal reviews\\\" and \\\"clean Salesforce data\\\" with each partner [6].\"}], \"priority\": {\"text\": \"Rubrik's likely priority is sales operations work such as the \\\"forecast process\\\" and \\\"pipeline hygiene\\\" that the \\\"Sales Operations - Senior Analyst (Japan)\\\" posting describes [2][3].\"}, \"questions\": [\"How does the Japan team run its forecast process today?\", \"What will the new RubrikX sales strategy and operations analyst focus on first?\", \"How do partner teams keep deal stages and attribution current in Salesforce?\"], \"unknowns\": [\"Size of the current sales operations team\", \"Which forecasting tool is in daily use\", \"Who owns CRM administration\", \"Budget or timing for outside help\"], \"first_touch\": {\"subject\": \"Sales operations hiring at Rubrik\", \"body\": \"Hi {first_name},\\n\\nI saw Rubrik is hiring a sales operations senior analyst for Japan. That posting went up in November and says the role will own the \\\"forecast process\\\" and \\\"pipeline hygiene\\\" for the region. I also noticed a \\\"Senior Analyst, Sales Strategy & Operations\\\" role for RubrikX that went up in December.\\n\\nWe help revenue teams with pipeline reporting, forecasting, and CRM cleanup. How is the Japan team running its forecast today?\\n\\n{sender_name}\", \"cites\": [1, 2, 3]}}",
+   "meta": {
+    "ms": 21181,
+    "input_tokens": 2,
+    "output_tokens": 2467,
+    "cache_write_tokens": 7497,
+    "cache_read_tokens": 1546,
+    "model": "claude-opus-5-5",
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.10963320000000001
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Rubrik published \"Senior Analyst, Sales Strategy & Operations - RubrikX\" on 2026-12-03 and \"Sales Operations - Senior Analyst (Japan)\" on 2026-11-02 [1][2]."
+     },
+     {
+      "text": "The Japan posting says the role will own the \"forecast process\" and \"pipeline hygiene\" for that region [3]."
+     },
+     {
+      "text": "The \"GSI Account Executive - LTM/HCL\" posting from 2026-11-24 asks for \"weekly pipeline and deal reviews\" and \"clean Salesforce data\" with each partner [6]."
+     }
+    ],
+    "priority": {
+     "text": "Rubrik's likely priority is sales operations work such as the \"forecast process\" and \"pipeline hygiene\" that the \"Sales Operations - Senior Analyst (Japan)\" posting describes [2][3]."
+    },
+    "questions": [
+     "How does the Japan team run its forecast process today?",
+     "What will the new RubrikX sales strategy and operations analyst focus on first?",
+     "How do partner teams keep deal stages and attribution current in Salesforce?"
+    ],
+    "unknowns": [
+     "Size of the current sales operations team",
+     "Which forecasting tool is in daily use",
+     "Who owns CRM administration",
+     "Budget or timing for outside help"
+    ],
+    "first_touch": {
+     "subject": "Sales operations hiring at Rubrik",
+     "body": "Hi {first_name},\n\nI saw Rubrik is hiring a sales operations senior analyst for Japan. That posting went up in November and says the role will own the \"forecast process\" and \"pipeline hygiene\" for the region. I also noticed a \"Senior Analyst, Sales Strategy & Operations\" role for RubrikX that went up in December.\n\nWe help revenue teams with pipeline reporting, forecasting, and CRM cleanup. How is the Japan team running its forecast today?\n\n{sender_name}",
+     "cites": [
+      1,
+      2,
+      3
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Rubrik published \"Senior Analyst, Sales Strategy & Operations - RubrikX\" on 2026-12-03 and \"Sales Operations - Senior Analyst (Japan)\" on 2026-11-02 [1][2].",
+      "cites": [
+       1,
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The Japan posting says the role will own the \"forecast process\" and \"pipeline hygiene\" for that region [3].",
+      "cites": [
+       3
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"GSI Account Executive - LTM/HCL\" posting from 2026-11-24 asks for \"weekly pipeline and deal reviews\" and \"clean Salesforce data\" with each partner [6].",
+      "cites": [
+       6
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "Rubrik's likely priority is sales operations work such as the \"forecast process\" and \"pipeline hygiene\" that the \"Sales Operations - Senior Analyst (Japan)\" posting describes [2][3].",
+      "cites": [
+       2,
+       3
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How does the Japan team run its forecast process today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What will the new RubrikX sales strategy and operations analyst focus on first?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How do partner teams keep deal stages and attribution current in Salesforce?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Size of the current sales operations team",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Which forecasting tool is in daily use",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Who owns CRM administration",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Budget or timing for outside help",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw Rubrik is hiring a sales operations senior analyst for Japan. That posting went up in November and says the role will own the \"forecast process\" and \"pipeline hygiene\" for the region. I also noticed a \"Senior Analyst, Sales Strategy & Operations\" role for RubrikX that went up in December.\n\nWe help revenue teams with pipeline reporting, forecasting, and CRM cleanup. How is the Japan team running its forecast today?\n\n{sender_name}",
+      "cites": [
+       1,
+       2,
+       3
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "Rubrik published \"Senior Analyst, Sales Strategy & Operations - RubrikX\" on 2026-12-03 and \"Sales Operations - Senior Analyst (Japan)\" on 2026-11-02 [1][2]."
+    },
+    {
+     "text": "The Japan posting says the role will own the \"forecast process\" and \"pipeline hygiene\" for that region [3]."
+    },
+    {
+     "text": "The \"GSI Account Executive - LTM/HCL\" posting from 2026-11-24 asks for \"weekly pipeline and deal reviews\" and \"clean Salesforce data\" with each partner [6]."
+    }
+   ],
+   "priority": {
+    "text": "Rubrik's likely priority is sales operations work such as the \"forecast process\" and \"pipeline hygiene\" that the \"Sales Operations - Senior Analyst (Japan)\" posting describes [2][3]."
+   },
+   "questions": [
+    "How does the Japan team run its forecast process today?",
+    "What will the new RubrikX sales strategy and operations analyst focus on first?",
+    "How do partner teams keep deal stages and attribution current in Salesforce?"
+   ],
+   "unknowns": [
+    "Size of the current sales operations team",
+    "Which forecasting tool is in daily use",
+    "Who owns CRM administration",
+    "Budget or timing for outside help"
+   ],
+   "first_touch": {
+    "subject": "Sales operations hiring at Rubrik",
+    "body": "Hi {first_name},\n\nI saw Rubrik is hiring a sales operations senior analyst for Japan. That posting went up in November and says the role will own the \"forecast process\" and \"pipeline hygiene\" for the region. I also noticed a \"Senior Analyst, Sales Strategy & Operations\" role for RubrikX that went up in December.\n\nWe help revenue teams with pipeline reporting, forecasting, and CRM cleanup. How is the Japan team running its forecast today?\n\n{sender_name}",
+    "cites": [
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "Rubrik published \"Senior Analyst, Sales Strategy & Operations - RubrikX\" on 2026-12-03 and \"Sales Operations - Senior Analyst (Japan)\" on 2026-11-02 [1][2].",
+     "cites": [
+      1,
+      2
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The Japan posting says the role will own the \"forecast process\" and \"pipeline hygiene\" for that region [3].",
+     "cites": [
+      3
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"GSI Account Executive - LTM/HCL\" posting from 2026-11-24 asks for \"weekly pipeline and deal reviews\" and \"clean Salesforce data\" with each partner [6].",
+     "cites": [
+      6
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "Rubrik's likely priority is sales operations work such as the \"forecast process\" and \"pipeline hygiene\" that the \"Sales Operations - Senior Analyst (Japan)\" posting describes [2][3].",
+     "cites": [
+      2,
+      3
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How does the Japan team run its forecast process today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What will the new RubrikX sales strategy and operations analyst focus on first?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How do partner teams keep deal stages and attribution current in Salesforce?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Size of the current sales operations team",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Which forecasting tool is in daily use",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Who owns CRM administration",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Budget or timing for outside help",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI saw Rubrik is hiring a sales operations senior analyst for Japan. That posting went up in November and says the role will own the \"forecast process\" and \"pipeline hygiene\" for the region. I also noticed a \"Senior Analyst, Sales Strategy & Operations\" role for RubrikX that went up in December.\n\nWe help revenue teams with pipeline reporting, forecasting, and CRM cleanup. How is the Japan team running its forecast today?\n\n{sender_name}",
+     "cites": [
+      1,
+      2,
+      3
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.109633,
+ "ms": 21181
+}

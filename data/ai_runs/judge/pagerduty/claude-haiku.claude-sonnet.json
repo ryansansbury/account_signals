@@ -1,0 +1,61 @@
+{
+ "account": "PagerDuty",
+ "split": "briefs",
+ "brief_model": "claude-haiku",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "5ddcedb93bcd2da8",
+ "input_hash": "8361d3c74ea944d5",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:41:11+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 9490,
+    "input_tokens": 2,
+    "output_tokens": 1334,
+    "cache_write_tokens": 25379,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.11494019999999999
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-06-02 date and both quoted phrases match the posting."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The title and the 2026-11-23 date match, and that date is 20 days before the read date."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-12-03 date and the request for Salesforce experience match the posting."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "Both quoted phrases are in the posting, which centres on compensation and forecasting work, and the priority is stated as a likelihood."
+   },
+   "E": {
+    "verdict": "overreaches",
+    "reason": "The role details and months match, but the subject's \"Sales planning roles\" groups the Denver account executive job, a quota-carrying sales role, with the planning role."
+   }
+  },
+  "verdict": "overreaches",
+  "needs_review": false
+ },
+ "cost_usd": 0.11494,
+ "ms": 9490
+}

@@ -1,0 +1,507 @@
+{
+ "account": "Ursa Major",
+ "model": "claude-haiku",
+ "label": "Claude Haiku 5.5",
+ "split": "dev",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "7e395fd63fb370ac",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T16:59:25+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Ursa Major had 133 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was Berthoud, CO. The US held 100% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "sd03e126b0e",
+   "title": "Director, Systems Engineering and Mission Assurance",
+   "excerpt": "Headquartered in Berthoud, Colorado, with manufacturing operations in Youngstown, Ohio, Ursa Major is expanding America’s capacity to produce critical weapons and space systems.",
+   "posted": "2026-12-09",
+   "posting_id": "greenhouse:ursamajor:4762319005",
+   "family": "territory"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "se216ee8a41",
+   "title": "Loads and Dynamics Analyst, II",
+   "excerpt": "Loads and Dynamics Analyst, II",
+   "posted": "2026-10-07",
+   "posting_id": "greenhouse:ursamajor:4741621005",
+   "family": "crm"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s64186e5785",
+   "title": "Staff Loads & Dynamics Analysis Engineer",
+   "excerpt": "Staff Loads & Dynamics Analysis Engineer",
+   "posted": "2026-08-05",
+   "posting_id": "greenhouse:ursamajor:4721764005",
+   "family": "crm"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s7e96daa0b8",
+   "title": "Director, Enterprise Systems & Software",
+   "excerpt": "Demonstrated experience overseeing enterprise platforms across PLM (PTC Windchill), ERP (Odoo, SAP, NetSuite), MES (Critical Manufacturing, Apriso), and domain-specific tools (HighQA, Jama, Ignition).",
+   "posted": "2026-10-23",
+   "posting_id": "greenhouse:ursamajor:4746840005",
+   "family": "stack"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s93d08ddc99",
+   "title": "Production Controller",
+   "excerpt": "Proficiency with spreadsheets (Excel or Google Sheets) for capacity, scheduling, and simple reporting.",
+   "posted": "2026-08-06",
+   "posting_id": "greenhouse:ursamajor:4722089005",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "sfe25591fff",
+   "title": "Production Controller",
+   "excerpt": "Proficiency with spreadsheets (Excel or Google Sheets) for capacity, scheduling, and simple reporting.",
+   "posted": "2026-08-06",
+   "posting_id": "greenhouse:ursamajor:4722089005",
+   "family": "stack"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "s1d0bf044bb",
+   "title": "Business Development Specialist",
+   "excerpt": "Business Development Specialist",
+   "posted": "2026-10-20",
+   "posting_id": "greenhouse:ursamajor:4745710005",
+   "family": "pace"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "scbf4f2e02f",
+   "title": "Business Development Representative II",
+   "excerpt": "Business Development Representative II",
+   "posted": "2026-10-20",
+   "posting_id": "greenhouse:ursamajor:4745717005",
+   "family": "pace"
+  },
+  "9": {
+   "kind": "signal",
+   "sid": "sd70fee7065",
+   "title": "2027 Summer Marketing & Communications Intern",
+   "excerpt": "2027 Summer Marketing & Communications Intern",
+   "posted": "2026-10-19",
+   "posting_id": "greenhouse:ursamajor:4744833005",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Ursa Major posted \\\"Director, Systems Engineering and Mission Assurance\\\" on 2026-12-09, 4 days before the read date [1].\"}, {\"text\": \"The \\\"Business Development Specialist\\\" and \\\"Business Development Representative II\\\" postings both went up on 2026-10-20 [7][8].\"}, {\"text\": \"The \\\"Director, Enterprise Systems & Software\\\" posting went up on 2026-10-23 and asks for \\\"Demonstrated experience overseeing enterprise platforms\\\" across PLM, ERP, and MES platforms [4].\"}], \"priority\": {\"text\": \"The likely priority is business development selling, shown by the postings \\\"Business Development Specialist\\\" and \\\"Business Development Representative II\\\" [7][8].\"}, \"questions\": [\"Which tools does your business development team use to track deals today?\", \"How does your team currently forecast the pipeline for these newer roles?\", \"Who owns the enterprise platforms that the director role will oversee?\"], \"unknowns\": [\"Duties in the business development postings\", \"Which CRM or sales tools are in use\", \"Whether these roles are new or replacements\"], \"first_touch\": {\"subject\": \"Business development roles at Ursa Major\", \"body\": \"Hi {first_name},\\n\\nI saw that Ursa Major posted \\\"Business Development Specialist\\\" and \\\"Business Development Representative II\\\" in October. The company also posted \\\"Director, Enterprise Systems & Software\\\" in October, and that listing asks for \\\"Demonstrated experience overseeing enterprise platforms.\\\"\\n\\nWho would be the right person on your team to talk with about how these roles fit together?\\n\\n{sender_name}\", \"cites\": [4, 7, 8]}}",
+   "meta": {
+    "ms": 29245,
+    "input_tokens": 2,
+    "output_tokens": 6603,
+    "cache_write_tokens": 7380,
+    "cache_read_tokens": 1546,
+    "model": "claude-haiku-5-5",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.00479316
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Ursa Major posted \"Director, Systems Engineering and Mission Assurance\" on 2026-12-09, 4 days before the read date [1]."
+     },
+     {
+      "text": "The \"Business Development Specialist\" and \"Business Development Representative II\" postings both went up on 2026-10-20 [7][8]."
+     },
+     {
+      "text": "The \"Director, Enterprise Systems & Software\" posting went up on 2026-10-23 and asks for \"Demonstrated experience overseeing enterprise platforms\" across PLM, ERP, and MES platforms [4]."
+     }
+    ],
+    "priority": {
+     "text": "The likely priority is business development selling, shown by the postings \"Business Development Specialist\" and \"Business Development Representative II\" [7][8]."
+    },
+    "questions": [
+     "Which tools does your business development team use to track deals today?",
+     "How does your team currently forecast the pipeline for these newer roles?",
+     "Who owns the enterprise platforms that the director role will oversee?"
+    ],
+    "unknowns": [
+     "Duties in the business development postings",
+     "Which CRM or sales tools are in use",
+     "Whether these roles are new or replacements"
+    ],
+    "first_touch": {
+     "subject": "Business development roles at Ursa Major",
+     "body": "Hi {first_name},\n\nI saw that Ursa Major posted \"Business Development Specialist\" and \"Business Development Representative II\" in October. The company also posted \"Director, Enterprise Systems & Software\" in October, and that listing asks for \"Demonstrated experience overseeing enterprise platforms.\"\n\nWho would be the right person on your team to talk with about how these roles fit together?\n\n{sender_name}",
+     "cites": [
+      4,
+      7,
+      8
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Ursa Major posted \"Director, Systems Engineering and Mission Assurance\" on 2026-12-09, 4 days before the read date [1].",
+      "cites": [
+       1
+      ],
+      "problems": [
+       "writing: one comma that reads as a pause"
+      ]
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Business Development Specialist\" and \"Business Development Representative II\" postings both went up on 2026-10-20 [7][8].",
+      "cites": [
+       7,
+       8
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Director, Enterprise Systems & Software\" posting went up on 2026-10-23 and asks for \"Demonstrated experience overseeing enterprise platforms\" across PLM, ERP, and MES platforms [4].",
+      "cites": [
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The likely priority is business development selling, shown by the postings \"Business Development Specialist\" and \"Business Development Representative II\" [7][8].",
+      "cites": [
+       7,
+       8
+      ],
+      "problems": [
+       "writing: one comma that reads as a pause"
+      ]
+     },
+     {
+      "field": "question",
+      "text": "Which tools does your business development team use to track deals today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How does your team currently forecast the pipeline for these newer roles?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Who owns the enterprise platforms that the director role will oversee?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Duties in the business development postings",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Which CRM or sales tools are in use",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether these roles are new or replacements",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw that Ursa Major posted \"Business Development Specialist\" and \"Business Development Representative II\" in October. The company also posted \"Director, Enterprise Systems & Software\" in October, and that listing asks for \"Demonstrated experience overseeing enterprise platforms.\"\n\nWho would be the right person on your team to talk with about how these roles fit together?\n\n{sender_name}",
+      "cites": [
+       4,
+       7,
+       8
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": false
+   }
+  },
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Ursa Major posted \\\"Director, Systems Engineering and Mission Assurance\\\" on 2026-12-09. That was 4 days before the read date [1].\"}, {\"text\": \"The \\\"Business Development Specialist\\\" and \\\"Business Development Representative II\\\" postings both went up on 2026-10-20 [7][8].\"}, {\"text\": \"The \\\"Director, Enterprise Systems & Software\\\" posting went up on 2026-10-23 and asks for \\\"Demonstrated experience overseeing enterprise platforms\\\" across PLM, ERP, and MES platforms [4].\"}], \"priority\": {\"text\": \"The likely priority is business development selling as shown by the postings \\\"Business Development Specialist\\\" and \\\"Business Development Representative II\\\" [7][8].\"}, \"questions\": [\"Which tools does your business development team use to track deals today?\", \"How does your team currently forecast the pipeline across these roles?\", \"Who owns the enterprise platforms that the director role will oversee?\"], \"unknowns\": [\"Duties in the business development postings\", \"Which CRM or sales tools are in use\", \"Whether these roles are new or replacements\"], \"first_touch\": {\"subject\": \"Business development roles at Ursa Major\", \"body\": \"Hi {first_name},\\n\\nI saw that Ursa Major posted \\\"Business Development Specialist\\\" and \\\"Business Development Representative II\\\" in October. The company also posted \\\"Director, Enterprise Systems & Software\\\" in October, and that listing asks for \\\"Demonstrated experience overseeing enterprise platforms.\\\"\\n\\nWho would be the right person on your team to talk with about how these roles fit together?\\n\\n{sender_name}\", \"cites\": [4, 7, 8]}}",
+   "meta": {
+    "ms": 11319,
+    "input_tokens": 2,
+    "output_tokens": 2733,
+    "cache_write_tokens": 8110,
+    "cache_read_tokens": 1546,
+    "model": "claude-haiku-5-5",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.0030041599999999996
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Ursa Major posted \"Director, Systems Engineering and Mission Assurance\" on 2026-12-09. That was 4 days before the read date [1]."
+     },
+     {
+      "text": "The \"Business Development Specialist\" and \"Business Development Representative II\" postings both went up on 2026-10-20 [7][8]."
+     },
+     {
+      "text": "The \"Director, Enterprise Systems & Software\" posting went up on 2026-10-23 and asks for \"Demonstrated experience overseeing enterprise platforms\" across PLM, ERP, and MES platforms [4]."
+     }
+    ],
+    "priority": {
+     "text": "The likely priority is business development selling as shown by the postings \"Business Development Specialist\" and \"Business Development Representative II\" [7][8]."
+    },
+    "questions": [
+     "Which tools does your business development team use to track deals today?",
+     "How does your team currently forecast the pipeline across these roles?",
+     "Who owns the enterprise platforms that the director role will oversee?"
+    ],
+    "unknowns": [
+     "Duties in the business development postings",
+     "Which CRM or sales tools are in use",
+     "Whether these roles are new or replacements"
+    ],
+    "first_touch": {
+     "subject": "Business development roles at Ursa Major",
+     "body": "Hi {first_name},\n\nI saw that Ursa Major posted \"Business Development Specialist\" and \"Business Development Representative II\" in October. The company also posted \"Director, Enterprise Systems & Software\" in October, and that listing asks for \"Demonstrated experience overseeing enterprise platforms.\"\n\nWho would be the right person on your team to talk with about how these roles fit together?\n\n{sender_name}",
+     "cites": [
+      4,
+      7,
+      8
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Ursa Major posted \"Director, Systems Engineering and Mission Assurance\" on 2026-12-09. That was 4 days before the read date [1].",
+      "cites": [
+       1
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Business Development Specialist\" and \"Business Development Representative II\" postings both went up on 2026-10-20 [7][8].",
+      "cites": [
+       7,
+       8
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Director, Enterprise Systems & Software\" posting went up on 2026-10-23 and asks for \"Demonstrated experience overseeing enterprise platforms\" across PLM, ERP, and MES platforms [4].",
+      "cites": [
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The likely priority is business development selling as shown by the postings \"Business Development Specialist\" and \"Business Development Representative II\" [7][8].",
+      "cites": [
+       7,
+       8
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Which tools does your business development team use to track deals today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How does your team currently forecast the pipeline across these roles?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Who owns the enterprise platforms that the director role will oversee?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Duties in the business development postings",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Which CRM or sales tools are in use",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether these roles are new or replacements",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw that Ursa Major posted \"Business Development Specialist\" and \"Business Development Representative II\" in October. The company also posted \"Director, Enterprise Systems & Software\" in October, and that listing asks for \"Demonstrated experience overseeing enterprise platforms.\"\n\nWho would be the right person on your team to talk with about how these roles fit together?\n\n{sender_name}",
+      "cites": [
+       4,
+       7,
+       8
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "Ursa Major posted \"Director, Systems Engineering and Mission Assurance\" on 2026-12-09. That was 4 days before the read date [1]."
+    },
+    {
+     "text": "The \"Business Development Specialist\" and \"Business Development Representative II\" postings both went up on 2026-10-20 [7][8]."
+    },
+    {
+     "text": "The \"Director, Enterprise Systems & Software\" posting went up on 2026-10-23 and asks for \"Demonstrated experience overseeing enterprise platforms\" across PLM, ERP, and MES platforms [4]."
+    }
+   ],
+   "priority": {
+    "text": "The likely priority is business development selling as shown by the postings \"Business Development Specialist\" and \"Business Development Representative II\" [7][8]."
+   },
+   "questions": [
+    "Which tools does your business development team use to track deals today?",
+    "How does your team currently forecast the pipeline across these roles?",
+    "Who owns the enterprise platforms that the director role will oversee?"
+   ],
+   "unknowns": [
+    "Duties in the business development postings",
+    "Which CRM or sales tools are in use",
+    "Whether these roles are new or replacements"
+   ],
+   "first_touch": {
+    "subject": "Business development roles at Ursa Major",
+    "body": "Hi {first_name},\n\nI saw that Ursa Major posted \"Business Development Specialist\" and \"Business Development Representative II\" in October. The company also posted \"Director, Enterprise Systems & Software\" in October, and that listing asks for \"Demonstrated experience overseeing enterprise platforms.\"\n\nWho would be the right person on your team to talk with about how these roles fit together?\n\n{sender_name}",
+    "cites": [
+     4,
+     7,
+     8
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "Ursa Major posted \"Director, Systems Engineering and Mission Assurance\" on 2026-12-09. That was 4 days before the read date [1].",
+     "cites": [
+      1
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Business Development Specialist\" and \"Business Development Representative II\" postings both went up on 2026-10-20 [7][8].",
+     "cites": [
+      7,
+      8
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Director, Enterprise Systems & Software\" posting went up on 2026-10-23 and asks for \"Demonstrated experience overseeing enterprise platforms\" across PLM, ERP, and MES platforms [4].",
+     "cites": [
+      4
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The likely priority is business development selling as shown by the postings \"Business Development Specialist\" and \"Business Development Representative II\" [7][8].",
+     "cites": [
+      7,
+      8
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Which tools does your business development team use to track deals today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How does your team currently forecast the pipeline across these roles?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Who owns the enterprise platforms that the director role will oversee?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Duties in the business development postings",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Which CRM or sales tools are in use",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Whether these roles are new or replacements",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI saw that Ursa Major posted \"Business Development Specialist\" and \"Business Development Representative II\" in October. The company also posted \"Director, Enterprise Systems & Software\" in October, and that listing asks for \"Demonstrated experience overseeing enterprise platforms.\"\n\nWho would be the right person on your team to talk with about how these roles fit together?\n\n{sender_name}",
+     "cites": [
+      4,
+      7,
+      8
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": true,
+  "needs_review": false
+ },
+ "cost_usd": 0.007797,
+ "ms": 40564
+}

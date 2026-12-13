@@ -1,0 +1,61 @@
+{
+ "account": "PagerDuty",
+ "split": "briefs",
+ "brief_model": "claude-opus",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "5ddcedb93bcd2da8",
+ "input_hash": "6cf65c6ad390dc9d",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:41:10+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 6187,
+    "input_tokens": 2,
+    "output_tokens": 849,
+    "cache_write_tokens": 25497,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.1105622
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-06-02 date and both quotes match the posting cited as [2]."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-08-10 date and both quoted phrases match the posting cited as [1]."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The two cited Enterprise Account Executive postings are dated 2026-11-25 and 2026-11-23, both within 30 days of the read date."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "The quotes match, and calling forecasting and commission design a likely priority is a fair, hedged reading of the two postings."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The titles, the June, August and November dates and the quoted phrases all match the four cited postings."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.110562,
+ "ms": 6187
+}

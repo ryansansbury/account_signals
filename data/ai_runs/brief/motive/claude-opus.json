@@ -1,0 +1,408 @@
+{
+ "account": "Motive",
+ "model": "claude-opus",
+ "label": "Claude Opus 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "0f22e8a0a35c865f",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:03:02+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Motive had 164 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was San Francisco, CA. The US held 72% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s9eca3854bd",
+   "title": "Senior Director, GTM Strategy & Operations",
+   "excerpt": "Senior Director, GTM Strategy & Operations",
+   "posted": "2026-12-10",
+   "posting_id": "greenhouse:gomotive:8981880002",
+   "family": "revops"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "s68e5d2392e",
+   "title": "Business Strategy & Operations Analyst II (RevOps)",
+   "excerpt": "Business Strategy & Operations Analyst II (RevOps)",
+   "posted": "2026-12-02",
+   "posting_id": "greenhouse:gomotive:8776674002",
+   "family": "revops"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "sd10a958be6",
+   "title": "Vice President, Sales Operations",
+   "excerpt": "Vice President, Sales Operations",
+   "posted": "2026-12-10",
+   "posting_id": "greenhouse:gomotive:8981985002",
+   "family": "salesops"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s31129fbf6b",
+   "title": "Vice President, Sales Operations",
+   "excerpt": "Give managers a consistent view of pipeline coverage, conversion, forecast accuracy, and seller productivity, using the definitions maintained by GTM Strategy & Operations.",
+   "posted": "2026-12-10",
+   "posting_id": "greenhouse:gomotive:8981985002",
+   "family": "forecasting"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s4535fad6e9",
+   "title": "Manager/Senior Manager FP&A- GTM",
+   "excerpt": "Own the monthly, quarterly, and annual forecasting processes for assigned GTM functions, ensuring clear assumptions, strong governance, and timely delivery.",
+   "posted": "2026-10-29",
+   "posting_id": "greenhouse:gomotive:8922857002",
+   "family": "forecasting"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s64bd7e2a8b",
+   "title": "Program Manager, Deal Desk Operations",
+   "excerpt": "Program Manager, Deal Desk Operations",
+   "posted": "2026-09-18",
+   "posting_id": "greenhouse:gomotive:8693228002",
+   "family": "salesops"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "sa89ea53cf0",
+   "title": "Account Executive, Strategic",
+   "excerpt": "Motive is searching for an Account Executive that will be instrumental in building the sales organization from the ground up in our newest regional market, Mexico.",
+   "posted": "2026-08-21",
+   "posting_id": "greenhouse:gomotive:8706368002",
+   "family": "first_hire"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "s11c0732399",
+   "title": "Lifecycle Marketing Manager, Expansion",
+   "excerpt": "Working knowledge of digital marketing technologies including CRMs (Marketo, SFDC, Pendo experience preferred), pixel tracking, attribution, and campaign tracking.",
+   "posted": "2026-10-27",
+   "posting_id": "greenhouse:gomotive:8917108002",
+   "family": "stack"
+  },
+  "9": {
+   "kind": "signal",
+   "sid": "s16414973aa",
+   "title": "Account Executive, SMB New Logo – Spanish Speaking",
+   "excerpt": "Manage pipeline rigorously in CRM (e.g., Salesforce): maintain accurate stages, close dates, and forecasts; follow agreed SMB New Logo sales playbooks and processes.",
+   "posted": "2026-01-08",
+   "posting_id": "greenhouse:gomotive:8344647002",
+   "family": "stack"
+  },
+  "10": {
+   "kind": "signal",
+   "sid": "s175002963b",
+   "title": "Senior Regional Partnership Manager",
+   "excerpt": "Analytical Rigor: Proficiency in using CRM tools (Salesforce) to track partner leads, deal registration, and revenue attribution.",
+   "posted": "2026-10-07",
+   "posting_id": "greenhouse:gomotive:8738124002",
+   "family": "stack"
+  },
+  "11": {
+   "kind": "signal",
+   "sid": "sa53c11830f",
+   "title": "Enterprise Account Executive- Quebec",
+   "excerpt": "Enterprise Account Executive- Quebec",
+   "posted": "2026-12-11",
+   "posting_id": "greenhouse:gomotive:8945709002",
+   "family": "pace"
+  },
+  "12": {
+   "kind": "signal",
+   "sid": "sbf845b7e68",
+   "title": "Manager, SDR",
+   "excerpt": "Manager, SDR",
+   "posted": "2026-12-08",
+   "posting_id": "greenhouse:gomotive:8971244002",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Motive posted \\\"Senior Director, GTM Strategy & Operations\\\", \\\"Business Strategy & Operations Analyst II (RevOps)\\\", and \\\"Vice President, Sales Operations\\\" in the last 30 days [1][2][3].\"}, {\"text\": \"The \\\"Vice President, Sales Operations\\\" posting went up 3 days before the read date and asks the hire to \\\"Give managers a consistent view of pipeline coverage, conversion, forecast accuracy, and seller productivity\\\" [4].\"}, {\"text\": \"The \\\"Senior Regional Partnership Manager\\\" posting names \\\"CRM tools (Salesforce)\\\" for tracking partner work [10].\"}], \"priority\": {\"text\": \"Motive's likely priority is to \\\"Give managers a consistent view of pipeline coverage, conversion, forecast accuracy, and seller productivity\\\" and to \\\"Own the monthly, quarterly, and annual forecasting processes for assigned GTM functions\\\" [4][5].\"}, \"questions\": [\"How do managers see pipeline coverage and forecast accuracy today?\", \"What will the new sales operations leader own in the first two quarters?\", \"How does the team keep pipeline and forecast definitions consistent across reports?\"], \"unknowns\": [\"Reporting tools in use beyond Salesforce\", \"Size of the sales team\", \"Who owns forecasting today\", \"Timeline for filling these roles\"], \"first_touch\": {\"subject\": \"Sales operations hiring at Motive\", \"body\": \"Hi {first_name},\\n\\nI saw Motive posted a \\\"Vice President, Sales Operations\\\" role in December. That posting talks about giving managers \\\"a consistent view of pipeline coverage, conversion, forecast accuracy, and seller productivity\\\" across the team. The \\\"Senior Director, GTM Strategy & Operations\\\" role went up the same day.\\n\\nWe work with revenue teams on pipeline reporting and forecasting.\\n\\nIs that reporting something your team plans to build in house?\\n\\n{sender_name}\", \"cites\": [1, 3, 4]}}",
+   "meta": {
+    "ms": 23487,
+    "input_tokens": 2,
+    "output_tokens": 2643,
+    "cache_write_tokens": 7607,
+    "cache_read_tokens": 1546,
+    "model": "claude-opus-5-5",
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.1140332
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Motive posted \"Senior Director, GTM Strategy & Operations\", \"Business Strategy & Operations Analyst II (RevOps)\", and \"Vice President, Sales Operations\" in the last 30 days [1][2][3]."
+     },
+     {
+      "text": "The \"Vice President, Sales Operations\" posting went up 3 days before the read date and asks the hire to \"Give managers a consistent view of pipeline coverage, conversion, forecast accuracy, and seller productivity\" [4]."
+     },
+     {
+      "text": "The \"Senior Regional Partnership Manager\" posting names \"CRM tools (Salesforce)\" for tracking partner work [10]."
+     }
+    ],
+    "priority": {
+     "text": "Motive's likely priority is to \"Give managers a consistent view of pipeline coverage, conversion, forecast accuracy, and seller productivity\" and to \"Own the monthly, quarterly, and annual forecasting processes for assigned GTM functions\" [4][5]."
+    },
+    "questions": [
+     "How do managers see pipeline coverage and forecast accuracy today?",
+     "What will the new sales operations leader own in the first two quarters?",
+     "How does the team keep pipeline and forecast definitions consistent across reports?"
+    ],
+    "unknowns": [
+     "Reporting tools in use beyond Salesforce",
+     "Size of the sales team",
+     "Who owns forecasting today",
+     "Timeline for filling these roles"
+    ],
+    "first_touch": {
+     "subject": "Sales operations hiring at Motive",
+     "body": "Hi {first_name},\n\nI saw Motive posted a \"Vice President, Sales Operations\" role in December. That posting talks about giving managers \"a consistent view of pipeline coverage, conversion, forecast accuracy, and seller productivity\" across the team. The \"Senior Director, GTM Strategy & Operations\" role went up the same day.\n\nWe work with revenue teams on pipeline reporting and forecasting.\n\nIs that reporting something your team plans to build in house?\n\n{sender_name}",
+     "cites": [
+      1,
+      3,
+      4
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Motive posted \"Senior Director, GTM Strategy & Operations\", \"Business Strategy & Operations Analyst II (RevOps)\", and \"Vice President, Sales Operations\" in the last 30 days [1][2][3].",
+      "cites": [
+       1,
+       2,
+       3
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Vice President, Sales Operations\" posting went up 3 days before the read date and asks the hire to \"Give managers a consistent view of pipeline coverage, conversion, forecast accuracy, and seller productivity\" [4].",
+      "cites": [
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Senior Regional Partnership Manager\" posting names \"CRM tools (Salesforce)\" for tracking partner work [10].",
+      "cites": [
+       10
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "Motive's likely priority is to \"Give managers a consistent view of pipeline coverage, conversion, forecast accuracy, and seller productivity\" and to \"Own the monthly, quarterly, and annual forecasting processes for assigned GTM functions\" [4][5].",
+      "cites": [
+       4,
+       5
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How do managers see pipeline coverage and forecast accuracy today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What will the new sales operations leader own in the first two quarters?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How does the team keep pipeline and forecast definitions consistent across reports?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Reporting tools in use beyond Salesforce",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Size of the sales team",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Who owns forecasting today",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Timeline for filling these roles",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw Motive posted a \"Vice President, Sales Operations\" role in December. That posting talks about giving managers \"a consistent view of pipeline coverage, conversion, forecast accuracy, and seller productivity\" across the team. The \"Senior Director, GTM Strategy & Operations\" role went up the same day.\n\nWe work with revenue teams on pipeline reporting and forecasting.\n\nIs that reporting something your team plans to build in house?\n\n{sender_name}",
+      "cites": [
+       1,
+       3,
+       4
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "Motive posted \"Senior Director, GTM Strategy & Operations\", \"Business Strategy & Operations Analyst II (RevOps)\", and \"Vice President, Sales Operations\" in the last 30 days [1][2][3]."
+    },
+    {
+     "text": "The \"Vice President, Sales Operations\" posting went up 3 days before the read date and asks the hire to \"Give managers a consistent view of pipeline coverage, conversion, forecast accuracy, and seller productivity\" [4]."
+    },
+    {
+     "text": "The \"Senior Regional Partnership Manager\" posting names \"CRM tools (Salesforce)\" for tracking partner work [10]."
+    }
+   ],
+   "priority": {
+    "text": "Motive's likely priority is to \"Give managers a consistent view of pipeline coverage, conversion, forecast accuracy, and seller productivity\" and to \"Own the monthly, quarterly, and annual forecasting processes for assigned GTM functions\" [4][5]."
+   },
+   "questions": [
+    "How do managers see pipeline coverage and forecast accuracy today?",
+    "What will the new sales operations leader own in the first two quarters?",
+    "How does the team keep pipeline and forecast definitions consistent across reports?"
+   ],
+   "unknowns": [
+    "Reporting tools in use beyond Salesforce",
+    "Size of the sales team",
+    "Who owns forecasting today",
+    "Timeline for filling these roles"
+   ],
+   "first_touch": {
+    "subject": "Sales operations hiring at Motive",
+    "body": "Hi {first_name},\n\nI saw Motive posted a \"Vice President, Sales Operations\" role in December. That posting talks about giving managers \"a consistent view of pipeline coverage, conversion, forecast accuracy, and seller productivity\" across the team. The \"Senior Director, GTM Strategy & Operations\" role went up the same day.\n\nWe work with revenue teams on pipeline reporting and forecasting.\n\nIs that reporting something your team plans to build in house?\n\n{sender_name}",
+    "cites": [
+     1,
+     3,
+     4
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "Motive posted \"Senior Director, GTM Strategy & Operations\", \"Business Strategy & Operations Analyst II (RevOps)\", and \"Vice President, Sales Operations\" in the last 30 days [1][2][3].",
+     "cites": [
+      1,
+      2,
+      3
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Vice President, Sales Operations\" posting went up 3 days before the read date and asks the hire to \"Give managers a consistent view of pipeline coverage, conversion, forecast accuracy, and seller productivity\" [4].",
+     "cites": [
+      4
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Senior Regional Partnership Manager\" posting names \"CRM tools (Salesforce)\" for tracking partner work [10].",
+     "cites": [
+      10
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "Motive's likely priority is to \"Give managers a consistent view of pipeline coverage, conversion, forecast accuracy, and seller productivity\" and to \"Own the monthly, quarterly, and annual forecasting processes for assigned GTM functions\" [4][5].",
+     "cites": [
+      4,
+      5
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How do managers see pipeline coverage and forecast accuracy today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What will the new sales operations leader own in the first two quarters?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How does the team keep pipeline and forecast definitions consistent across reports?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Reporting tools in use beyond Salesforce",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Size of the sales team",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Who owns forecasting today",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Timeline for filling these roles",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI saw Motive posted a \"Vice President, Sales Operations\" role in December. That posting talks about giving managers \"a consistent view of pipeline coverage, conversion, forecast accuracy, and seller productivity\" across the team. The \"Senior Director, GTM Strategy & Operations\" role went up the same day.\n\nWe work with revenue teams on pipeline reporting and forecasting.\n\nIs that reporting something your team plans to build in house?\n\n{sender_name}",
+     "cites": [
+      1,
+      3,
+      4
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.114033,
+ "ms": 23487
+}

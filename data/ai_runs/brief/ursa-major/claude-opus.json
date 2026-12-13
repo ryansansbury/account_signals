@@ -1,0 +1,523 @@
+{
+ "account": "Ursa Major",
+ "model": "claude-opus",
+ "label": "Claude Opus 5.5",
+ "split": "dev",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "7e395fd63fb370ac",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T16:54:28+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Ursa Major had 133 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was Berthoud, CO. The US held 100% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "sd03e126b0e",
+   "title": "Director, Systems Engineering and Mission Assurance",
+   "excerpt": "Headquartered in Berthoud, Colorado, with manufacturing operations in Youngstown, Ohio, Ursa Major is expanding America’s capacity to produce critical weapons and space systems.",
+   "posted": "2026-12-09",
+   "posting_id": "greenhouse:ursamajor:4762319005",
+   "family": "territory"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "se216ee8a41",
+   "title": "Loads and Dynamics Analyst, II",
+   "excerpt": "Loads and Dynamics Analyst, II",
+   "posted": "2026-10-07",
+   "posting_id": "greenhouse:ursamajor:4741621005",
+   "family": "crm"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s64186e5785",
+   "title": "Staff Loads & Dynamics Analysis Engineer",
+   "excerpt": "Staff Loads & Dynamics Analysis Engineer",
+   "posted": "2026-08-05",
+   "posting_id": "greenhouse:ursamajor:4721764005",
+   "family": "crm"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s7e96daa0b8",
+   "title": "Director, Enterprise Systems & Software",
+   "excerpt": "Demonstrated experience overseeing enterprise platforms across PLM (PTC Windchill), ERP (Odoo, SAP, NetSuite), MES (Critical Manufacturing, Apriso), and domain-specific tools (HighQA, Jama, Ignition).",
+   "posted": "2026-10-23",
+   "posting_id": "greenhouse:ursamajor:4746840005",
+   "family": "stack"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s93d08ddc99",
+   "title": "Production Controller",
+   "excerpt": "Proficiency with spreadsheets (Excel or Google Sheets) for capacity, scheduling, and simple reporting.",
+   "posted": "2026-08-06",
+   "posting_id": "greenhouse:ursamajor:4722089005",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "sfe25591fff",
+   "title": "Production Controller",
+   "excerpt": "Proficiency with spreadsheets (Excel or Google Sheets) for capacity, scheduling, and simple reporting.",
+   "posted": "2026-08-06",
+   "posting_id": "greenhouse:ursamajor:4722089005",
+   "family": "stack"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "s1d0bf044bb",
+   "title": "Business Development Specialist",
+   "excerpt": "Business Development Specialist",
+   "posted": "2026-10-20",
+   "posting_id": "greenhouse:ursamajor:4745710005",
+   "family": "pace"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "scbf4f2e02f",
+   "title": "Business Development Representative II",
+   "excerpt": "Business Development Representative II",
+   "posted": "2026-10-20",
+   "posting_id": "greenhouse:ursamajor:4745717005",
+   "family": "pace"
+  },
+  "9": {
+   "kind": "signal",
+   "sid": "sd70fee7065",
+   "title": "2027 Summer Marketing & Communications Intern",
+   "excerpt": "2027 Summer Marketing & Communications Intern",
+   "posted": "2026-10-19",
+   "posting_id": "greenhouse:ursamajor:4744833005",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Ursa Major posted two business development roles on 2026-10-20, a \\\"Business Development Specialist\\\" and a \\\"Business Development Representative II\\\" [7][8].\"}, {\"text\": \"Both postings went up 54 days before the read date [7][8].\"}, {\"text\": \"A \\\"Director, Enterprise Systems & Software\\\" posting from 2026-10-23 asks for experience with \\\"ERP (Odoo, SAP, NetSuite)\\\" but it describes no sales or CRM work [4].\"}], \"priority\": {\"text\": \"The likely priority is selling through the \\\"Business Development Specialist\\\" and \\\"Business Development Representative II\\\" roles posted on 2026-10-20 [7][8].\"}, \"questions\": [\"How is the business development team organized today?\", \"What will the new business development hires own in their first months?\", \"Where does the team track pipeline and forecasts today?\"], \"unknowns\": [\"Which CRM the sales team uses\", \"Size of the current sales team\", \"Who owns pipeline reporting\", \"Typical sales cycle and buyer types\"], \"first_touch\": {\"subject\": \"Business development hiring at Ursa Major\", \"body\": \"Hi {first_name},\\n\\nI saw that Ursa Major posted a \\\"Business Development Specialist\\\" role and a \\\"Business Development Representative II\\\" role in October.\\n\\nI work with teams on pipeline reporting and CRM setup as they add sellers. I'd like to learn how your team works today.\\n\\nHow does your team track pipeline right now?\\n\\n{sender_name}\", \"cites\": [7, 8]}}",
+   "meta": {
+    "ms": 15710,
+    "input_tokens": 2,
+    "output_tokens": 1734,
+    "cache_write_tokens": 7355,
+    "cache_read_tokens": 1546,
+    "model": "claude-opus-5-5",
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.09383720000000001
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Ursa Major posted two business development roles on 2026-10-20, a \"Business Development Specialist\" and a \"Business Development Representative II\" [7][8]."
+     },
+     {
+      "text": "Both postings went up 54 days before the read date [7][8]."
+     },
+     {
+      "text": "A \"Director, Enterprise Systems & Software\" posting from 2026-10-23 asks for experience with \"ERP (Odoo, SAP, NetSuite)\" but it describes no sales or CRM work [4]."
+     }
+    ],
+    "priority": {
+     "text": "The likely priority is selling through the \"Business Development Specialist\" and \"Business Development Representative II\" roles posted on 2026-10-20 [7][8]."
+    },
+    "questions": [
+     "How is the business development team organized today?",
+     "What will the new business development hires own in their first months?",
+     "Where does the team track pipeline and forecasts today?"
+    ],
+    "unknowns": [
+     "Which CRM the sales team uses",
+     "Size of the current sales team",
+     "Who owns pipeline reporting",
+     "Typical sales cycle and buyer types"
+    ],
+    "first_touch": {
+     "subject": "Business development hiring at Ursa Major",
+     "body": "Hi {first_name},\n\nI saw that Ursa Major posted a \"Business Development Specialist\" role and a \"Business Development Representative II\" role in October.\n\nI work with teams on pipeline reporting and CRM setup as they add sellers. I'd like to learn how your team works today.\n\nHow does your team track pipeline right now?\n\n{sender_name}",
+     "cites": [
+      7,
+      8
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Ursa Major posted two business development roles on 2026-10-20, a \"Business Development Specialist\" and a \"Business Development Representative II\" [7][8].",
+      "cites": [
+       7,
+       8
+      ],
+      "problems": [
+       "writing: one comma that reads as a pause"
+      ]
+     },
+     {
+      "field": "why_now",
+      "text": "Both postings went up 54 days before the read date [7][8].",
+      "cites": [
+       7,
+       8
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "A \"Director, Enterprise Systems & Software\" posting from 2026-10-23 asks for experience with \"ERP (Odoo, SAP, NetSuite)\" but it describes no sales or CRM work [4].",
+      "cites": [
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The likely priority is selling through the \"Business Development Specialist\" and \"Business Development Representative II\" roles posted on 2026-10-20 [7][8].",
+      "cites": [
+       7,
+       8
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How is the business development team organized today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What will the new business development hires own in their first months?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Where does the team track pipeline and forecasts today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Which CRM the sales team uses",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Size of the current sales team",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Who owns pipeline reporting",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Typical sales cycle and buyer types",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw that Ursa Major posted a \"Business Development Specialist\" role and a \"Business Development Representative II\" role in October.\n\nI work with teams on pipeline reporting and CRM setup as they add sellers. I'd like to learn how your team works today.\n\nHow does your team track pipeline right now?\n\n{sender_name}",
+      "cites": [
+       7,
+       8
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": false
+   }
+  },
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Ursa Major posted a \\\"Business Development Specialist\\\" role and a \\\"Business Development Representative II\\\" role on 2026-10-20 [7][8].\"}, {\"text\": \"Both postings went up 54 days before the read date [7][8].\"}, {\"text\": \"A \\\"Director, Enterprise Systems & Software\\\" posting from 2026-10-23 asks for experience with \\\"ERP (Odoo, SAP, NetSuite)\\\" but it describes no sales or CRM work [4].\"}], \"priority\": {\"text\": \"The likely priority is business development through the \\\"Business Development Specialist\\\" and \\\"Business Development Representative II\\\" roles posted on 2026-10-20 [7][8].\"}, \"questions\": [\"How is the business development team organized today?\", \"What will the new business development hires own in their first months?\", \"Where does the team track pipeline and forecasts today?\"], \"unknowns\": [\"Which CRM the sales team uses\", \"Size of the current sales team\", \"Who owns pipeline reporting\", \"Typical sales cycle and buyer types\"], \"first_touch\": {\"subject\": \"Business development hiring at Ursa Major\", \"body\": \"Hi {first_name},\\n\\nI saw that Ursa Major posted a \\\"Business Development Specialist\\\" role and a \\\"Business Development Representative II\\\" role in October.\\n\\nI work with teams on pipeline reporting and CRM setup as they add sellers. I'd like to learn how your team works today.\\n\\nHow does your team track pipeline right now?\\n\\n{sender_name}\", \"cites\": [7, 8]}}",
+   "meta": {
+    "ms": 7123,
+    "input_tokens": 2,
+    "output_tokens": 872,
+    "cache_write_tokens": 7985,
+    "cache_read_tokens": 1546,
+    "model": "claude-opus-5-5",
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.08163720000000001
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Ursa Major posted a \"Business Development Specialist\" role and a \"Business Development Representative II\" role on 2026-10-20 [7][8]."
+     },
+     {
+      "text": "Both postings went up 54 days before the read date [7][8]."
+     },
+     {
+      "text": "A \"Director, Enterprise Systems & Software\" posting from 2026-10-23 asks for experience with \"ERP (Odoo, SAP, NetSuite)\" but it describes no sales or CRM work [4]."
+     }
+    ],
+    "priority": {
+     "text": "The likely priority is business development through the \"Business Development Specialist\" and \"Business Development Representative II\" roles posted on 2026-10-20 [7][8]."
+    },
+    "questions": [
+     "How is the business development team organized today?",
+     "What will the new business development hires own in their first months?",
+     "Where does the team track pipeline and forecasts today?"
+    ],
+    "unknowns": [
+     "Which CRM the sales team uses",
+     "Size of the current sales team",
+     "Who owns pipeline reporting",
+     "Typical sales cycle and buyer types"
+    ],
+    "first_touch": {
+     "subject": "Business development hiring at Ursa Major",
+     "body": "Hi {first_name},\n\nI saw that Ursa Major posted a \"Business Development Specialist\" role and a \"Business Development Representative II\" role in October.\n\nI work with teams on pipeline reporting and CRM setup as they add sellers. I'd like to learn how your team works today.\n\nHow does your team track pipeline right now?\n\n{sender_name}",
+     "cites": [
+      7,
+      8
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Ursa Major posted a \"Business Development Specialist\" role and a \"Business Development Representative II\" role on 2026-10-20 [7][8].",
+      "cites": [
+       7,
+       8
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "Both postings went up 54 days before the read date [7][8].",
+      "cites": [
+       7,
+       8
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "A \"Director, Enterprise Systems & Software\" posting from 2026-10-23 asks for experience with \"ERP (Odoo, SAP, NetSuite)\" but it describes no sales or CRM work [4].",
+      "cites": [
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The likely priority is business development through the \"Business Development Specialist\" and \"Business Development Representative II\" roles posted on 2026-10-20 [7][8].",
+      "cites": [
+       7,
+       8
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How is the business development team organized today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What will the new business development hires own in their first months?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Where does the team track pipeline and forecasts today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Which CRM the sales team uses",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Size of the current sales team",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Who owns pipeline reporting",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Typical sales cycle and buyer types",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw that Ursa Major posted a \"Business Development Specialist\" role and a \"Business Development Representative II\" role in October.\n\nI work with teams on pipeline reporting and CRM setup as they add sellers. I'd like to learn how your team works today.\n\nHow does your team track pipeline right now?\n\n{sender_name}",
+      "cites": [
+       7,
+       8
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "Ursa Major posted a \"Business Development Specialist\" role and a \"Business Development Representative II\" role on 2026-10-20 [7][8]."
+    },
+    {
+     "text": "Both postings went up 54 days before the read date [7][8]."
+    },
+    {
+     "text": "A \"Director, Enterprise Systems & Software\" posting from 2026-10-23 asks for experience with \"ERP (Odoo, SAP, NetSuite)\" but it describes no sales or CRM work [4]."
+    }
+   ],
+   "priority": {
+    "text": "The likely priority is business development through the \"Business Development Specialist\" and \"Business Development Representative II\" roles posted on 2026-10-20 [7][8]."
+   },
+   "questions": [
+    "How is the business development team organized today?",
+    "What will the new business development hires own in their first months?",
+    "Where does the team track pipeline and forecasts today?"
+   ],
+   "unknowns": [
+    "Which CRM the sales team uses",
+    "Size of the current sales team",
+    "Who owns pipeline reporting",
+    "Typical sales cycle and buyer types"
+   ],
+   "first_touch": {
+    "subject": "Business development hiring at Ursa Major",
+    "body": "Hi {first_name},\n\nI saw that Ursa Major posted a \"Business Development Specialist\" role and a \"Business Development Representative II\" role in October.\n\nI work with teams on pipeline reporting and CRM setup as they add sellers. I'd like to learn how your team works today.\n\nHow does your team track pipeline right now?\n\n{sender_name}",
+    "cites": [
+     7,
+     8
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "Ursa Major posted a \"Business Development Specialist\" role and a \"Business Development Representative II\" role on 2026-10-20 [7][8].",
+     "cites": [
+      7,
+      8
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "Both postings went up 54 days before the read date [7][8].",
+     "cites": [
+      7,
+      8
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "A \"Director, Enterprise Systems & Software\" posting from 2026-10-23 asks for experience with \"ERP (Odoo, SAP, NetSuite)\" but it describes no sales or CRM work [4].",
+     "cites": [
+      4
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The likely priority is business development through the \"Business Development Specialist\" and \"Business Development Representative II\" roles posted on 2026-10-20 [7][8].",
+     "cites": [
+      7,
+      8
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How is the business development team organized today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What will the new business development hires own in their first months?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Where does the team track pipeline and forecasts today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Which CRM the sales team uses",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Size of the current sales team",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Who owns pipeline reporting",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Typical sales cycle and buyer types",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI saw that Ursa Major posted a \"Business Development Specialist\" role and a \"Business Development Representative II\" role in October.\n\nI work with teams on pipeline reporting and CRM setup as they add sellers. I'd like to learn how your team works today.\n\nHow does your team track pipeline right now?\n\n{sender_name}",
+     "cites": [
+      7,
+      8
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": true,
+  "needs_review": false
+ },
+ "cost_usd": 0.175474,
+ "ms": 22833
+}

@@ -1,0 +1,339 @@
+{
+ "account": "Komodo Health",
+ "model": "claude-haiku",
+ "label": "Claude Haiku 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "aca5f21284c23b84",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:35:19+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Komodo Health had 16 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was San Francisco, CA. The US held 69% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "sdfbe1ae02e",
+   "title": "Web & GTM Engineer",
+   "excerpt": "Web & GTM Engineer",
+   "posted": "2026-11-06",
+   "posting_id": "greenhouse:komodohealth:8933245002",
+   "family": "revops"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "sa5315128d9",
+   "title": "Group Vice President, Sales",
+   "excerpt": "Group Vice President, Sales",
+   "posted": "2026-07-06",
+   "posting_id": "greenhouse:komodohealth:8621393002",
+   "family": "leadership"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s224b871e7a",
+   "title": "Account Executive - AVP, Sales (Tech Partnerships)",
+   "excerpt": "Enter sales, pipeline, and deal activity/details into Salesforce on a timely manner with high accuracy.",
+   "posted": "2026-02-13",
+   "posting_id": "greenhouse:komodohealth:8422588002",
+   "family": "stack"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s235622f399",
+   "title": "Implementations Operations Specialist",
+   "excerpt": "Handled requests through the team’s intake process (Relay, Jira, Linear) within agreed timelines, keeping tickets current through sign-off.",
+   "posted": "2026-08-18",
+   "posting_id": "greenhouse:komodohealth:8725146002",
+   "family": "stack"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s6453a94370",
+   "title": "Group Vice President, Sales",
+   "excerpt": "Familiarity with Salesforce dashboards, pipeline reporting, and forecast management..",
+   "posted": "2026-07-06",
+   "posting_id": "greenhouse:komodohealth:8621393002",
+   "family": "stack"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Four of the 16 open roles on the board appear in these signals [0][1][2][3][4].\"}, {\"text\": \"The most recent signal is the \\\"Web & GTM Engineer\\\" posting published 2026-11-06 and it is 37 days before the read date [1].\"}, {\"text\": \"The \\\"Group Vice President, Sales\\\" posting is 160 days before the read date and was published 2026-07-06 [2][5].\"}], \"priority\": {\"text\": \"The likely priority is the revenue work in Salesforce that covers \\\"pipeline reporting\\\" and \\\"forecast management\\\" [2][5] and the entry of \\\"sales, pipeline, and deal activity/details\\\" [3].\"}, \"questions\": [\"Which team handles the work behind the \\\"Web & GTM Engineer\\\" role?\", \"Who owns the Salesforce work that supports forecasting today?\", \"Who should I speak with about how deal details get recorded in Salesforce?\"], \"unknowns\": [\"Current team size and structure\", \"Whether these roles are still open\", \"Which tools the team uses day to day\"], \"first_touch\": {\"subject\": \"A quick question about your sales postings\", \"body\": \"Hi {first_name},\\n\\nI noticed Komodo Health posted a \\\"Group Vice President, Sales\\\" role in July that asks for \\\"Familiarity with Salesforce dashboards, pipeline reporting, and forecast management\\\". A \\\"Web & GTM Engineer\\\" role went up in November as well.\\n\\nWho on your team should I speak with about the Salesforce side of the sales work?\\n\\n{sender_name}\", \"cites\": [1, 2, 5]}}",
+   "meta": {
+    "ms": 46991,
+    "input_tokens": 2,
+    "output_tokens": 10887,
+    "cache_write_tokens": 7098,
+    "cache_read_tokens": 1546,
+    "model": "claude-haiku-5-5",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.00687876
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Four of the 16 open roles on the board appear in these signals [0][1][2][3][4]."
+     },
+     {
+      "text": "The most recent signal is the \"Web & GTM Engineer\" posting published 2026-11-06 and it is 37 days before the read date [1]."
+     },
+     {
+      "text": "The \"Group Vice President, Sales\" posting is 160 days before the read date and was published 2026-07-06 [2][5]."
+     }
+    ],
+    "priority": {
+     "text": "The likely priority is the revenue work in Salesforce that covers \"pipeline reporting\" and \"forecast management\" [2][5] and the entry of \"sales, pipeline, and deal activity/details\" [3]."
+    },
+    "questions": [
+     "Which team handles the work behind the \"Web & GTM Engineer\" role?",
+     "Who owns the Salesforce work that supports forecasting today?",
+     "Who should I speak with about how deal details get recorded in Salesforce?"
+    ],
+    "unknowns": [
+     "Current team size and structure",
+     "Whether these roles are still open",
+     "Which tools the team uses day to day"
+    ],
+    "first_touch": {
+     "subject": "A quick question about your sales postings",
+     "body": "Hi {first_name},\n\nI noticed Komodo Health posted a \"Group Vice President, Sales\" role in July that asks for \"Familiarity with Salesforce dashboards, pipeline reporting, and forecast management\". A \"Web & GTM Engineer\" role went up in November as well.\n\nWho on your team should I speak with about the Salesforce side of the sales work?\n\n{sender_name}",
+     "cites": [
+      1,
+      2,
+      5
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Four of the 16 open roles on the board appear in these signals [0][1][2][3][4].",
+      "cites": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The most recent signal is the \"Web & GTM Engineer\" posting published 2026-11-06 and it is 37 days before the read date [1].",
+      "cites": [
+       1
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Group Vice President, Sales\" posting is 160 days before the read date and was published 2026-07-06 [2][5].",
+      "cites": [
+       2,
+       5
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The likely priority is the revenue work in Salesforce that covers \"pipeline reporting\" and \"forecast management\" [2][5] and the entry of \"sales, pipeline, and deal activity/details\" [3].",
+      "cites": [
+       2,
+       5,
+       3
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Which team handles the work behind the \"Web & GTM Engineer\" role?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Who owns the Salesforce work that supports forecasting today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Who should I speak with about how deal details get recorded in Salesforce?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Current team size and structure",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether these roles are still open",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Which tools the team uses day to day",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI noticed Komodo Health posted a \"Group Vice President, Sales\" role in July that asks for \"Familiarity with Salesforce dashboards, pipeline reporting, and forecast management\". A \"Web & GTM Engineer\" role went up in November as well.\n\nWho on your team should I speak with about the Salesforce side of the sales work?\n\n{sender_name}",
+      "cites": [
+       1,
+       2,
+       5
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "Four of the 16 open roles on the board appear in these signals [0][1][2][3][4]."
+    },
+    {
+     "text": "The most recent signal is the \"Web & GTM Engineer\" posting published 2026-11-06 and it is 37 days before the read date [1]."
+    },
+    {
+     "text": "The \"Group Vice President, Sales\" posting is 160 days before the read date and was published 2026-07-06 [2][5]."
+    }
+   ],
+   "priority": {
+    "text": "The likely priority is the revenue work in Salesforce that covers \"pipeline reporting\" and \"forecast management\" [2][5] and the entry of \"sales, pipeline, and deal activity/details\" [3]."
+   },
+   "questions": [
+    "Which team handles the work behind the \"Web & GTM Engineer\" role?",
+    "Who owns the Salesforce work that supports forecasting today?",
+    "Who should I speak with about how deal details get recorded in Salesforce?"
+   ],
+   "unknowns": [
+    "Current team size and structure",
+    "Whether these roles are still open",
+    "Which tools the team uses day to day"
+   ],
+   "first_touch": {
+    "subject": "A quick question about your sales postings",
+    "body": "Hi {first_name},\n\nI noticed Komodo Health posted a \"Group Vice President, Sales\" role in July that asks for \"Familiarity with Salesforce dashboards, pipeline reporting, and forecast management\". A \"Web & GTM Engineer\" role went up in November as well.\n\nWho on your team should I speak with about the Salesforce side of the sales work?\n\n{sender_name}",
+    "cites": [
+     1,
+     2,
+     5
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "Four of the 16 open roles on the board appear in these signals [0][1][2][3][4].",
+     "cites": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The most recent signal is the \"Web & GTM Engineer\" posting published 2026-11-06 and it is 37 days before the read date [1].",
+     "cites": [
+      1
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Group Vice President, Sales\" posting is 160 days before the read date and was published 2026-07-06 [2][5].",
+     "cites": [
+      2,
+      5
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The likely priority is the revenue work in Salesforce that covers \"pipeline reporting\" and \"forecast management\" [2][5] and the entry of \"sales, pipeline, and deal activity/details\" [3].",
+     "cites": [
+      2,
+      5,
+      3
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Which team handles the work behind the \"Web & GTM Engineer\" role?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Who owns the Salesforce work that supports forecasting today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Who should I speak with about how deal details get recorded in Salesforce?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Current team size and structure",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Whether these roles are still open",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Which tools the team uses day to day",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI noticed Komodo Health posted a \"Group Vice President, Sales\" role in July that asks for \"Familiarity with Salesforce dashboards, pipeline reporting, and forecast management\". A \"Web & GTM Engineer\" role went up in November as well.\n\nWho on your team should I speak with about the Salesforce side of the sales work?\n\n{sender_name}",
+     "cites": [
+      1,
+      2,
+      5
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.006879,
+ "ms": 46991
+}

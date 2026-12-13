@@ -1,0 +1,330 @@
+{
+ "account": "Divergent Technologies",
+ "model": "claude-haiku",
+ "label": "Claude Haiku 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "7b7ee902e5411479",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:34:32+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Divergent Technologies had 152 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was Torrance, CA. The US held 100% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s1ba90a5c9a",
+   "title": "Senior/Staff/Principal Loads and Dynamics Engineer",
+   "excerpt": "Senior/Staff/Principal Loads and Dynamics Engineer",
+   "posted": "2026-11-19",
+   "posting_id": "greenhouse:divergent:5481180008",
+   "family": "crm"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "s0a9eceefe1",
+   "title": "Staff Business Intelligence Analyst (Finance)",
+   "excerpt": "Staff Business Intelligence Analyst (Finance)",
+   "posted": "2026-08-07",
+   "posting_id": "greenhouse:divergent:5382633008",
+   "family": "analytics"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s3bdbd4dedc",
+   "title": "Program Management Operations Specialist",
+   "excerpt": "Experience with work on the Jira platform (managing user access, maintaining workflows, developing dashboards and reports, troubleshooting technical issues, and ensuring Jira is aligned with organizational processes and operational needs).",
+   "posted": "2026-11-03",
+   "posting_id": "greenhouse:divergent:5468853008",
+   "family": "stack"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s2a1213415a",
+   "title": "Operations Analyst",
+   "excerpt": "Microsoft Fabric or equivalent lakehouse platforms (Databricks, Snowflake): navigation and data extraction .",
+   "posted": "2026-10-22",
+   "posting_id": "greenhouse:divergent:5459805008",
+   "family": "stack"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s638418f28c",
+   "title": "Staff Business Intelligence Analyst (Finance)",
+   "excerpt": "Knowledge of cloud data platforms (Azure, Snowflake, Fabric, etc.) .",
+   "posted": "2026-08-07",
+   "posting_id": "greenhouse:divergent:5382633008",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "scbb0909adc",
+   "title": "Commercial Bid and Quote Manager",
+   "excerpt": "Commercial Bid and Quote Manager",
+   "posted": "2026-11-03",
+   "posting_id": "greenhouse:divergent:5468946008",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"The board had 152 open roles on 2026-12-13 [0].\"}, {\"text\": \"The \\\"Commercial Bid and Quote Manager\\\" role was published on 2026-11-03 [6], and the \\\"Operations Analyst\\\" role was published on 2026-10-22 [4].\"}, {\"text\": \"The \\\"Staff Business Intelligence Analyst (Finance)\\\" role was published on 2026-08-07 [2][5] and its listing names \\\"Snowflake\\\" [5].\"}], \"priority\": {\"text\": \"The likely priority is the commercial bid and quote work that the \\\"Commercial Bid and Quote Manager\\\" posting names [6].\"}, \"questions\": [\"What does the \\\"Commercial Bid and Quote Manager\\\" role own day to day?\", \"Which team does the \\\"Staff Business Intelligence Analyst (Finance)\\\" role report into?\", \"How does your team use Jira in the \\\"Program Management Operations Specialist\\\" role?\"], \"unknowns\": [\"Whether any open role sits on a sales team\", \"Who leads the commercial bid and quote work\"], \"first_touch\": {\"subject\": \"Question on your Commercial Bid and Quote Manager role\", \"body\": \"Hi {first_name},\\n\\nYour board lists a \\\"Commercial Bid and Quote Manager\\\" role that went up in November. It also lists a \\\"Staff Business Intelligence Analyst (Finance)\\\" role from August and an \\\"Operations Analyst\\\" role from October. Both mention \\\"Snowflake\\\" in their wording.\\n\\nWhich of these roles sits closest to your sales team?\\n\\n{sender_name}\", \"cites\": [2, 4, 5, 6]}}",
+   "meta": {
+    "ms": 41348,
+    "input_tokens": 2,
+    "output_tokens": 10087,
+    "cache_write_tokens": 7192,
+    "cache_read_tokens": 1546,
+    "model": "claude-haiku-5-5",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.00649756
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "The board had 152 open roles on 2026-12-13 [0]."
+     },
+     {
+      "text": "The \"Commercial Bid and Quote Manager\" role was published on 2026-11-03 [6], and the \"Operations Analyst\" role was published on 2026-10-22 [4]."
+     },
+     {
+      "text": "The \"Staff Business Intelligence Analyst (Finance)\" role was published on 2026-08-07 [2][5] and its listing names \"Snowflake\" [5]."
+     }
+    ],
+    "priority": {
+     "text": "The likely priority is the commercial bid and quote work that the \"Commercial Bid and Quote Manager\" posting names [6]."
+    },
+    "questions": [
+     "What does the \"Commercial Bid and Quote Manager\" role own day to day?",
+     "Which team does the \"Staff Business Intelligence Analyst (Finance)\" role report into?",
+     "How does your team use Jira in the \"Program Management Operations Specialist\" role?"
+    ],
+    "unknowns": [
+     "Whether any open role sits on a sales team",
+     "Who leads the commercial bid and quote work"
+    ],
+    "first_touch": {
+     "subject": "Question on your Commercial Bid and Quote Manager role",
+     "body": "Hi {first_name},\n\nYour board lists a \"Commercial Bid and Quote Manager\" role that went up in November. It also lists a \"Staff Business Intelligence Analyst (Finance)\" role from August and an \"Operations Analyst\" role from October. Both mention \"Snowflake\" in their wording.\n\nWhich of these roles sits closest to your sales team?\n\n{sender_name}",
+     "cites": [
+      2,
+      4,
+      5,
+      6
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "The board had 152 open roles on 2026-12-13 [0].",
+      "cites": [
+       0
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Commercial Bid and Quote Manager\" role was published on 2026-11-03 [6], and the \"Operations Analyst\" role was published on 2026-10-22 [4].",
+      "cites": [
+       6,
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Staff Business Intelligence Analyst (Finance)\" role was published on 2026-08-07 [2][5] and its listing names \"Snowflake\" [5].",
+      "cites": [
+       2,
+       5,
+       5
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The likely priority is the commercial bid and quote work that the \"Commercial Bid and Quote Manager\" posting names [6].",
+      "cites": [
+       6
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What does the \"Commercial Bid and Quote Manager\" role own day to day?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Which team does the \"Staff Business Intelligence Analyst (Finance)\" role report into?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How does your team use Jira in the \"Program Management Operations Specialist\" role?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether any open role sits on a sales team",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Who leads the commercial bid and quote work",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nYour board lists a \"Commercial Bid and Quote Manager\" role that went up in November. It also lists a \"Staff Business Intelligence Analyst (Finance)\" role from August and an \"Operations Analyst\" role from October. Both mention \"Snowflake\" in their wording.\n\nWhich of these roles sits closest to your sales team?\n\n{sender_name}",
+      "cites": [
+       2,
+       4,
+       5,
+       6
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "The board had 152 open roles on 2026-12-13 [0]."
+    },
+    {
+     "text": "The \"Commercial Bid and Quote Manager\" role was published on 2026-11-03 [6], and the \"Operations Analyst\" role was published on 2026-10-22 [4]."
+    },
+    {
+     "text": "The \"Staff Business Intelligence Analyst (Finance)\" role was published on 2026-08-07 [2][5] and its listing names \"Snowflake\" [5]."
+    }
+   ],
+   "priority": {
+    "text": "The likely priority is the commercial bid and quote work that the \"Commercial Bid and Quote Manager\" posting names [6]."
+   },
+   "questions": [
+    "What does the \"Commercial Bid and Quote Manager\" role own day to day?",
+    "Which team does the \"Staff Business Intelligence Analyst (Finance)\" role report into?",
+    "How does your team use Jira in the \"Program Management Operations Specialist\" role?"
+   ],
+   "unknowns": [
+    "Whether any open role sits on a sales team",
+    "Who leads the commercial bid and quote work"
+   ],
+   "first_touch": {
+    "subject": "Question on your Commercial Bid and Quote Manager role",
+    "body": "Hi {first_name},\n\nYour board lists a \"Commercial Bid and Quote Manager\" role that went up in November. It also lists a \"Staff Business Intelligence Analyst (Finance)\" role from August and an \"Operations Analyst\" role from October. Both mention \"Snowflake\" in their wording.\n\nWhich of these roles sits closest to your sales team?\n\n{sender_name}",
+    "cites": [
+     2,
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "The board had 152 open roles on 2026-12-13 [0].",
+     "cites": [
+      0
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Commercial Bid and Quote Manager\" role was published on 2026-11-03 [6], and the \"Operations Analyst\" role was published on 2026-10-22 [4].",
+     "cites": [
+      6,
+      4
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Staff Business Intelligence Analyst (Finance)\" role was published on 2026-08-07 [2][5] and its listing names \"Snowflake\" [5].",
+     "cites": [
+      2,
+      5,
+      5
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The likely priority is the commercial bid and quote work that the \"Commercial Bid and Quote Manager\" posting names [6].",
+     "cites": [
+      6
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What does the \"Commercial Bid and Quote Manager\" role own day to day?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Which team does the \"Staff Business Intelligence Analyst (Finance)\" role report into?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How does your team use Jira in the \"Program Management Operations Specialist\" role?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Whether any open role sits on a sales team",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Who leads the commercial bid and quote work",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nYour board lists a \"Commercial Bid and Quote Manager\" role that went up in November. It also lists a \"Staff Business Intelligence Analyst (Finance)\" role from August and an \"Operations Analyst\" role from October. Both mention \"Snowflake\" in their wording.\n\nWhich of these roles sits closest to your sales team?\n\n{sender_name}",
+     "cites": [
+      2,
+      4,
+      5,
+      6
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.006498,
+ "ms": 41348
+}

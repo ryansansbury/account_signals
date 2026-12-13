@@ -1,0 +1,521 @@
+{
+ "account": "Zocdoc",
+ "model": "claude-sonnet",
+ "label": "Claude Sonnet 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "59e070ff07b5862d",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:16:16+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Zocdoc had 62 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was New York, NY. The US held 82% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s1c40d2439d",
+   "title": "Senior Manager, Enterprise Sales, Sohar Health",
+   "excerpt": "As Sohar's first dedicated sales hire, you'll have the opportunity to transition the business from founder-led selling to a scalable, repeatable sales motion, while personally driving strategic deals and building a high-performing team.",
+   "posted": "2026-12-01",
+   "posting_id": "greenhouse:zocdoc:8417102",
+   "family": "first_hire"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "s5911b0f17c",
+   "title": "Staff Analytics Engineer",
+   "excerpt": "Staff Analytics Engineer",
+   "posted": "2026-12-07",
+   "posting_id": "greenhouse:zocdoc:8447452",
+   "family": "analytics"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s05c597e55c",
+   "title": "Staff Analytics Engineer",
+   "excerpt": "Staff Analytics Engineer",
+   "posted": "2026-11-11",
+   "posting_id": "greenhouse:zocdoc:8356769",
+   "family": "analytics"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s1ca6696b29",
+   "title": "Staff Analytics Engineer",
+   "excerpt": "Leading efforts to enhance self-serve analytics across the organization through advanced administration, adoption strategies, and training for analytics tools (Looker and Amplitude).",
+   "posted": "2026-12-07",
+   "posting_id": "greenhouse:zocdoc:8447452",
+   "family": "stack"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s285a8548b1",
+   "title": "Analyst, Quality Assurance",
+   "excerpt": "Exposure to Jira querying, SQL, Google Sheets, or App Scripts .",
+   "posted": "2026-09-21",
+   "posting_id": "greenhouse:zocdoc:8213942",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s584f536264",
+   "title": "Analyst, Quality Assurance",
+   "excerpt": "Bonus: experience with AI/ML tools, scripting, dashboards, Snowflake .",
+   "posted": "2026-09-21",
+   "posting_id": "greenhouse:zocdoc:8213942",
+   "family": "stack"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "s28851bb456",
+   "title": "Manager, Mid-Market Sales",
+   "excerpt": "Manager, Mid-Market Sales",
+   "posted": "2026-12-10",
+   "posting_id": "greenhouse:zocdoc:8406672",
+   "family": "pace"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "sb182320972",
+   "title": "Director, Strategic Finance, GTM",
+   "excerpt": "Director, Strategic Finance, GTM",
+   "posted": "2026-12-09",
+   "posting_id": "greenhouse:zocdoc:8441671",
+   "family": "pace"
+  },
+  "9": {
+   "kind": "signal",
+   "sid": "sc94a4c5047",
+   "title": "Senior Account Executive, Enterprise Health Systems",
+   "excerpt": "Senior Account Executive, Enterprise Health Systems",
+   "posted": "2026-12-04",
+   "posting_id": "greenhouse:zocdoc:8442157",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"A posting titled \\\"Senior Manager, Enterprise Sales, Sohar Health\\\" was published on 2026-12-01 and calls the role Sohar's \\\"first dedicated sales hire\\\" [1].\"}, {\"text\": \"It describes a chance to move the business \\\"from founder-led selling to a scalable, repeatable sales motion\\\" [1].\"}, {\"text\": \"Postings titled \\\"Manager, Mid-Market Sales\\\", \\\"Director, Strategic Finance, GTM\\\", and \\\"Senior Account Executive, Enterprise Health Systems\\\" were also published in the last 30 days [7][8][9].\"}], \"priority\": {\"text\": \"The likely priority is selling at Sohar Health, where the posted role involves \\\"driving strategic deals and building a high-performing team\\\" and moving \\\"from founder-led selling to a scalable, repeatable sales motion\\\" [1].\"}, \"questions\": [\"What would a repeatable sales motion look like for Sohar Health?\", \"How are deals and pipeline tracked today?\", \"How do your sales teams approach forecasting and territory planning?\"], \"unknowns\": [\"Current CRM and sales tools\", \"How pipeline and forecasts are run\", \"Who owns revenue operations\", \"How Sohar Health's sales work connects to Zocdoc's\"], \"first_touch\": {\"subject\": \"Sohar Health's \\\"first dedicated sales hire\\\"\", \"body\": \"Hi {first_name},\\n\\nI saw the posting for \\\"Senior Manager, Enterprise Sales, Sohar Health\\\" that went up in December. It describes a move \\\"from founder-led selling to a scalable, repeatable sales motion\\\" for the business. I also noticed a posting for \\\"Manager, Mid-Market Sales\\\" from the same month.\\n\\nI work with a company that sells revenue operations services such as CRM cleanup and pipeline reporting.\\n\\nWhat part of the sales process is getting the most attention right now?\\n\\n{sender_name}\", \"cites\": [1, 7]}}",
+   "meta": {
+    "ms": 14776,
+    "input_tokens": 2,
+    "output_tokens": 2173,
+    "cache_write_tokens": 7335,
+    "cache_read_tokens": 1545,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.051228499999999996
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "A posting titled \"Senior Manager, Enterprise Sales, Sohar Health\" was published on 2026-12-01 and calls the role Sohar's \"first dedicated sales hire\" [1]."
+     },
+     {
+      "text": "It describes a chance to move the business \"from founder-led selling to a scalable, repeatable sales motion\" [1]."
+     },
+     {
+      "text": "Postings titled \"Manager, Mid-Market Sales\", \"Director, Strategic Finance, GTM\", and \"Senior Account Executive, Enterprise Health Systems\" were also published in the last 30 days [7][8][9]."
+     }
+    ],
+    "priority": {
+     "text": "The likely priority is selling at Sohar Health, where the posted role involves \"driving strategic deals and building a high-performing team\" and moving \"from founder-led selling to a scalable, repeatable sales motion\" [1]."
+    },
+    "questions": [
+     "What would a repeatable sales motion look like for Sohar Health?",
+     "How are deals and pipeline tracked today?",
+     "How do your sales teams approach forecasting and territory planning?"
+    ],
+    "unknowns": [
+     "Current CRM and sales tools",
+     "How pipeline and forecasts are run",
+     "Who owns revenue operations",
+     "How Sohar Health's sales work connects to Zocdoc's"
+    ],
+    "first_touch": {
+     "subject": "Sohar Health's \"first dedicated sales hire\"",
+     "body": "Hi {first_name},\n\nI saw the posting for \"Senior Manager, Enterprise Sales, Sohar Health\" that went up in December. It describes a move \"from founder-led selling to a scalable, repeatable sales motion\" for the business. I also noticed a posting for \"Manager, Mid-Market Sales\" from the same month.\n\nI work with a company that sells revenue operations services such as CRM cleanup and pipeline reporting.\n\nWhat part of the sales process is getting the most attention right now?\n\n{sender_name}",
+     "cites": [
+      1,
+      7
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "A posting titled \"Senior Manager, Enterprise Sales, Sohar Health\" was published on 2026-12-01 and calls the role Sohar's \"first dedicated sales hire\" [1].",
+      "cites": [
+       1
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "It describes a chance to move the business \"from founder-led selling to a scalable, repeatable sales motion\" [1].",
+      "cites": [
+       1
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "Postings titled \"Manager, Mid-Market Sales\", \"Director, Strategic Finance, GTM\", and \"Senior Account Executive, Enterprise Health Systems\" were also published in the last 30 days [7][8][9].",
+      "cites": [
+       7,
+       8,
+       9
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The likely priority is selling at Sohar Health, where the posted role involves \"driving strategic deals and building a high-performing team\" and moving \"from founder-led selling to a scalable, repeatable sales motion\" [1].",
+      "cites": [
+       1
+      ],
+      "problems": [
+       "writing: a pause comma before \"where\"",
+       "writing: one comma that reads as a pause"
+      ]
+     },
+     {
+      "field": "question",
+      "text": "What would a repeatable sales motion look like for Sohar Health?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How are deals and pipeline tracked today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How do your sales teams approach forecasting and territory planning?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Current CRM and sales tools",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "How pipeline and forecasts are run",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Who owns revenue operations",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "How Sohar Health's sales work connects to Zocdoc's",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw the posting for \"Senior Manager, Enterprise Sales, Sohar Health\" that went up in December. It describes a move \"from founder-led selling to a scalable, repeatable sales motion\" for the business. I also noticed a posting for \"Manager, Mid-Market Sales\" from the same month.\n\nI work with a company that sells revenue operations services such as CRM cleanup and pipeline reporting.\n\nWhat part of the sales process is getting the most attention right now?\n\n{sender_name}",
+      "cites": [
+       1,
+       7
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": false
+   }
+  },
+  {
+   "reply": "{\"why_now\": [{\"text\": \"A posting titled \\\"Senior Manager, Enterprise Sales, Sohar Health\\\" was published on 2026-12-01 and calls the role Sohar's \\\"first dedicated sales hire\\\" [1].\"}, {\"text\": \"It describes a chance to move the business \\\"from founder-led selling to a scalable, repeatable sales motion\\\" [1].\"}, {\"text\": \"Postings titled \\\"Manager, Mid-Market Sales\\\", \\\"Director, Strategic Finance, GTM\\\", and \\\"Senior Account Executive, Enterprise Health Systems\\\" were also published in the last 30 days [7][8][9].\"}], \"priority\": {\"text\": \"The likely priority is selling at Sohar Health through the posted work of \\\"driving strategic deals and building a high-performing team\\\" and moving \\\"from founder-led selling to a scalable, repeatable sales motion\\\" [1].\"}, \"questions\": [\"What would a repeatable sales motion look like for Sohar Health?\", \"How are deals and pipeline tracked today?\", \"How do your sales teams approach forecasting and territory planning?\"], \"unknowns\": [\"Current CRM and sales tools\", \"How pipeline and forecasts are run\", \"Who owns revenue operations\", \"How Sohar Health's sales work connects to Zocdoc's\"], \"first_touch\": {\"subject\": \"Sohar Health's \\\"first dedicated sales hire\\\"\", \"body\": \"Hi {first_name},\\n\\nI saw the posting for \\\"Senior Manager, Enterprise Sales, Sohar Health\\\" that went up in December. It describes a move \\\"from founder-led selling to a scalable, repeatable sales motion\\\" for the business. I also noticed a posting for \\\"Manager, Mid-Market Sales\\\" from the same month.\\n\\nI work with a company that sells revenue operations services such as CRM cleanup and pipeline reporting.\\n\\nWhat part of the sales process is getting the most attention right now?\\n\\n{sender_name}\", \"cites\": [1, 7]}}",
+   "meta": {
+    "ms": 7308,
+    "input_tokens": 2,
+    "output_tokens": 1163,
+    "cache_write_tokens": 8155,
+    "cache_read_tokens": 1545,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.044408500000000004
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "A posting titled \"Senior Manager, Enterprise Sales, Sohar Health\" was published on 2026-12-01 and calls the role Sohar's \"first dedicated sales hire\" [1]."
+     },
+     {
+      "text": "It describes a chance to move the business \"from founder-led selling to a scalable, repeatable sales motion\" [1]."
+     },
+     {
+      "text": "Postings titled \"Manager, Mid-Market Sales\", \"Director, Strategic Finance, GTM\", and \"Senior Account Executive, Enterprise Health Systems\" were also published in the last 30 days [7][8][9]."
+     }
+    ],
+    "priority": {
+     "text": "The likely priority is selling at Sohar Health through the posted work of \"driving strategic deals and building a high-performing team\" and moving \"from founder-led selling to a scalable, repeatable sales motion\" [1]."
+    },
+    "questions": [
+     "What would a repeatable sales motion look like for Sohar Health?",
+     "How are deals and pipeline tracked today?",
+     "How do your sales teams approach forecasting and territory planning?"
+    ],
+    "unknowns": [
+     "Current CRM and sales tools",
+     "How pipeline and forecasts are run",
+     "Who owns revenue operations",
+     "How Sohar Health's sales work connects to Zocdoc's"
+    ],
+    "first_touch": {
+     "subject": "Sohar Health's \"first dedicated sales hire\"",
+     "body": "Hi {first_name},\n\nI saw the posting for \"Senior Manager, Enterprise Sales, Sohar Health\" that went up in December. It describes a move \"from founder-led selling to a scalable, repeatable sales motion\" for the business. I also noticed a posting for \"Manager, Mid-Market Sales\" from the same month.\n\nI work with a company that sells revenue operations services such as CRM cleanup and pipeline reporting.\n\nWhat part of the sales process is getting the most attention right now?\n\n{sender_name}",
+     "cites": [
+      1,
+      7
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "A posting titled \"Senior Manager, Enterprise Sales, Sohar Health\" was published on 2026-12-01 and calls the role Sohar's \"first dedicated sales hire\" [1].",
+      "cites": [
+       1
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "It describes a chance to move the business \"from founder-led selling to a scalable, repeatable sales motion\" [1].",
+      "cites": [
+       1
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "Postings titled \"Manager, Mid-Market Sales\", \"Director, Strategic Finance, GTM\", and \"Senior Account Executive, Enterprise Health Systems\" were also published in the last 30 days [7][8][9].",
+      "cites": [
+       7,
+       8,
+       9
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The likely priority is selling at Sohar Health through the posted work of \"driving strategic deals and building a high-performing team\" and moving \"from founder-led selling to a scalable, repeatable sales motion\" [1].",
+      "cites": [
+       1
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What would a repeatable sales motion look like for Sohar Health?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How are deals and pipeline tracked today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How do your sales teams approach forecasting and territory planning?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Current CRM and sales tools",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "How pipeline and forecasts are run",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Who owns revenue operations",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "How Sohar Health's sales work connects to Zocdoc's",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw the posting for \"Senior Manager, Enterprise Sales, Sohar Health\" that went up in December. It describes a move \"from founder-led selling to a scalable, repeatable sales motion\" for the business. I also noticed a posting for \"Manager, Mid-Market Sales\" from the same month.\n\nI work with a company that sells revenue operations services such as CRM cleanup and pipeline reporting.\n\nWhat part of the sales process is getting the most attention right now?\n\n{sender_name}",
+      "cites": [
+       1,
+       7
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "A posting titled \"Senior Manager, Enterprise Sales, Sohar Health\" was published on 2026-12-01 and calls the role Sohar's \"first dedicated sales hire\" [1]."
+    },
+    {
+     "text": "It describes a chance to move the business \"from founder-led selling to a scalable, repeatable sales motion\" [1]."
+    },
+    {
+     "text": "Postings titled \"Manager, Mid-Market Sales\", \"Director, Strategic Finance, GTM\", and \"Senior Account Executive, Enterprise Health Systems\" were also published in the last 30 days [7][8][9]."
+    }
+   ],
+   "priority": {
+    "text": "The likely priority is selling at Sohar Health through the posted work of \"driving strategic deals and building a high-performing team\" and moving \"from founder-led selling to a scalable, repeatable sales motion\" [1]."
+   },
+   "questions": [
+    "What would a repeatable sales motion look like for Sohar Health?",
+    "How are deals and pipeline tracked today?",
+    "How do your sales teams approach forecasting and territory planning?"
+   ],
+   "unknowns": [
+    "Current CRM and sales tools",
+    "How pipeline and forecasts are run",
+    "Who owns revenue operations",
+    "How Sohar Health's sales work connects to Zocdoc's"
+   ],
+   "first_touch": {
+    "subject": "Sohar Health's \"first dedicated sales hire\"",
+    "body": "Hi {first_name},\n\nI saw the posting for \"Senior Manager, Enterprise Sales, Sohar Health\" that went up in December. It describes a move \"from founder-led selling to a scalable, repeatable sales motion\" for the business. I also noticed a posting for \"Manager, Mid-Market Sales\" from the same month.\n\nI work with a company that sells revenue operations services such as CRM cleanup and pipeline reporting.\n\nWhat part of the sales process is getting the most attention right now?\n\n{sender_name}",
+    "cites": [
+     1,
+     7
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "A posting titled \"Senior Manager, Enterprise Sales, Sohar Health\" was published on 2026-12-01 and calls the role Sohar's \"first dedicated sales hire\" [1].",
+     "cites": [
+      1
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "It describes a chance to move the business \"from founder-led selling to a scalable, repeatable sales motion\" [1].",
+     "cites": [
+      1
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "Postings titled \"Manager, Mid-Market Sales\", \"Director, Strategic Finance, GTM\", and \"Senior Account Executive, Enterprise Health Systems\" were also published in the last 30 days [7][8][9].",
+     "cites": [
+      7,
+      8,
+      9
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The likely priority is selling at Sohar Health through the posted work of \"driving strategic deals and building a high-performing team\" and moving \"from founder-led selling to a scalable, repeatable sales motion\" [1].",
+     "cites": [
+      1
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What would a repeatable sales motion look like for Sohar Health?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How are deals and pipeline tracked today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How do your sales teams approach forecasting and territory planning?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Current CRM and sales tools",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "How pipeline and forecasts are run",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Who owns revenue operations",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "How Sohar Health's sales work connects to Zocdoc's",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI saw the posting for \"Senior Manager, Enterprise Sales, Sohar Health\" that went up in December. It describes a move \"from founder-led selling to a scalable, repeatable sales motion\" for the business. I also noticed a posting for \"Manager, Mid-Market Sales\" from the same month.\n\nI work with a company that sells revenue operations services such as CRM cleanup and pipeline reporting.\n\nWhat part of the sales process is getting the most attention right now?\n\n{sender_name}",
+     "cites": [
+      1,
+      7
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": true,
+  "needs_review": false
+ },
+ "cost_usd": 0.095637,
+ "ms": 22084
+}

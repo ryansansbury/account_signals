@@ -1,0 +1,532 @@
+{
+ "account": "Tulip Interfaces",
+ "model": "claude-sonnet",
+ "label": "Claude Sonnet 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "50e8e90ad1fded05",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:20:01+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Tulip Interfaces had 59 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was Somerville, MA. The US held 75% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "sd1d6c5bb5b",
+   "title": "Senior Revenue Operations Manager, Sales",
+   "excerpt": "Senior Revenue Operations Manager, Sales",
+   "posted": "2026-08-26",
+   "posting_id": "greenhouse:tulip:7978049003",
+   "family": "revops"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "se5e49af4bb",
+   "title": "Revenue Operations Engineer",
+   "excerpt": "Revenue Operations Engineer",
+   "posted": "2026-08-25",
+   "posting_id": "greenhouse:tulip:7974882003",
+   "family": "revops"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "sb43e4c6820",
+   "title": "Senior Revenue Operations Manager, Sales",
+   "excerpt": "You are deeply curious about the frontier of Revenue Operations, constantly evaluating how AI can be leveraged for territory optimization, pipeline forecasting, and automated prospecting intelligence.",
+   "posted": "2026-08-26",
+   "posting_id": "greenhouse:tulip:7978049003",
+   "family": "forecasting"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "sfb96fba707",
+   "title": "Senior Revenue Operations Manager, Post Sales",
+   "excerpt": "Streamline renewals; build automated forecasting for renewals and contraction risks.",
+   "posted": "2026-03-25",
+   "posting_id": "greenhouse:tulip:7679282003",
+   "family": "forecasting"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s204a0bc373",
+   "title": "GTM AI Engineer",
+   "excerpt": "Deep familiarity with Clay (or a comparable enrichment/automation platform) and the broader GTM tech stack: Salesforce, Gong, ZoomInfo, Looker, and similar.",
+   "posted": "2026-08-25",
+   "posting_id": "greenhouse:tulip:7974885003",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s42958f144a",
+   "title": "Senior Revenue Operations Manager, Sales",
+   "excerpt": "Proven track record of redesigning Salesforce data structures, lead routing logic, and attribution models to support high-growth teams.",
+   "posted": "2026-08-26",
+   "posting_id": "greenhouse:tulip:7978049003",
+   "family": "stack"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "s43da41c50d",
+   "title": "GTM AI Engineer",
+   "excerpt": "Familiarity with data warehouses or BI tools (Redshift, Sigma) is a plus.",
+   "posted": "2026-08-25",
+   "posting_id": "greenhouse:tulip:7974885003",
+   "family": "stack"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "sffc26143d1",
+   "title": "Growth Marketing Manager",
+   "excerpt": "Growth Marketing Manager",
+   "posted": "2026-12-02",
+   "posting_id": "greenhouse:tulip:8223043003",
+   "family": "pace"
+  },
+  "9": {
+   "kind": "signal",
+   "sid": "s3fce8243ef",
+   "title": "Business Development Representative - DACH / Business Development Representative (m/w/d) – Vertrieb DACH",
+   "excerpt": "Business Development Representative - DACH / Business Development Representative (m/w/d) – Vertrieb DACH",
+   "posted": "2026-11-29",
+   "posting_id": "greenhouse:tulip:8218865003",
+   "family": "pace"
+  },
+  "10": {
+   "kind": "signal",
+   "sid": "s9b7d6d7e0d",
+   "title": "Senior Enterprise Account Executive, General Manufacturing",
+   "excerpt": "Senior Enterprise Account Executive, General Manufacturing",
+   "posted": "2026-10-28",
+   "posting_id": "greenhouse:tulip:8047088003",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Tulip Interfaces published its \\\"Revenue Operations Engineer\\\" posting on 2026-08-25 and its \\\"Senior Revenue Operations Manager, Sales\\\" posting on 2026-08-26 [1][2].\"}, {\"text\": \"The \\\"Senior Revenue Operations Manager, Sales\\\" posting asks for a \\\"Proven track record of redesigning Salesforce data structures, lead routing logic, and attribution models to support high-growth teams\\\" [6].\"}, {\"text\": \"The \\\"Senior Revenue Operations Manager, Post Sales\\\" posting from 2026-03-25 says to \\\"Streamline renewals\\\" and \\\"build automated forecasting for renewals and contraction risks\\\" [4].\"}], \"priority\": {\"text\": \"The likely priority is revenue work that includes evaluating how AI can be used for \\\"territory optimization, pipeline forecasting, and automated prospecting intelligence\\\", \\\"redesigning Salesforce data structures, lead routing logic, and attribution models\\\", and building \\\"automated forecasting for renewals and contraction risks\\\" [3][4][6].\"}, \"questions\": [\"How is your team evaluating AI for \\\"territory optimization\\\" and \\\"pipeline forecasting\\\" today?\", \"What would you like to change first in your \\\"Salesforce data structures\\\" or \\\"lead routing logic\\\"?\", \"How do you currently forecast \\\"renewals and contraction risks\\\"?\"], \"unknowns\": [\"Current forecasting process and tools\", \"Which of this work is already underway\", \"Interest in outside help\", \"Budget and timing\"], \"first_touch\": {\"subject\": \"Your revenue operations postings and forecasting\", \"body\": \"Hi {first_name},\\n\\nI read your \\\"Senior Revenue Operations Manager, Sales\\\" posting from August. It describes someone \\\"constantly evaluating how AI can be leveraged for territory optimization, pipeline forecasting, and automated prospecting intelligence.\\\"\\n\\nYour \\\"Senior Revenue Operations Manager, Post Sales\\\" posting from March also says to \\\"build automated forecasting for renewals and contraction risks.\\\"\\n\\nWhich gets more of your attention right now, pipeline forecasting or renewal forecasting?\\n\\n{sender_name}\", \"cites\": [3, 4]}}",
+   "meta": {
+    "ms": 17205,
+    "input_tokens": 2,
+    "output_tokens": 2506,
+    "cache_write_tokens": 7460,
+    "cache_read_tokens": 1545,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.055058499999999996
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Tulip Interfaces published its \"Revenue Operations Engineer\" posting on 2026-08-25 and its \"Senior Revenue Operations Manager, Sales\" posting on 2026-08-26 [1][2]."
+     },
+     {
+      "text": "The \"Senior Revenue Operations Manager, Sales\" posting asks for a \"Proven track record of redesigning Salesforce data structures, lead routing logic, and attribution models to support high-growth teams\" [6]."
+     },
+     {
+      "text": "The \"Senior Revenue Operations Manager, Post Sales\" posting from 2026-03-25 says to \"Streamline renewals\" and \"build automated forecasting for renewals and contraction risks\" [4]."
+     }
+    ],
+    "priority": {
+     "text": "The likely priority is revenue work that includes evaluating how AI can be used for \"territory optimization, pipeline forecasting, and automated prospecting intelligence\", \"redesigning Salesforce data structures, lead routing logic, and attribution models\", and building \"automated forecasting for renewals and contraction risks\" [3][4][6]."
+    },
+    "questions": [
+     "How is your team evaluating AI for \"territory optimization\" and \"pipeline forecasting\" today?",
+     "What would you like to change first in your \"Salesforce data structures\" or \"lead routing logic\"?",
+     "How do you currently forecast \"renewals and contraction risks\"?"
+    ],
+    "unknowns": [
+     "Current forecasting process and tools",
+     "Which of this work is already underway",
+     "Interest in outside help",
+     "Budget and timing"
+    ],
+    "first_touch": {
+     "subject": "Your revenue operations postings and forecasting",
+     "body": "Hi {first_name},\n\nI read your \"Senior Revenue Operations Manager, Sales\" posting from August. It describes someone \"constantly evaluating how AI can be leveraged for territory optimization, pipeline forecasting, and automated prospecting intelligence.\"\n\nYour \"Senior Revenue Operations Manager, Post Sales\" posting from March also says to \"build automated forecasting for renewals and contraction risks.\"\n\nWhich gets more of your attention right now, pipeline forecasting or renewal forecasting?\n\n{sender_name}",
+     "cites": [
+      3,
+      4
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Tulip Interfaces published its \"Revenue Operations Engineer\" posting on 2026-08-25 and its \"Senior Revenue Operations Manager, Sales\" posting on 2026-08-26 [1][2].",
+      "cites": [
+       1,
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Senior Revenue Operations Manager, Sales\" posting asks for a \"Proven track record of redesigning Salesforce data structures, lead routing logic, and attribution models to support high-growth teams\" [6].",
+      "cites": [
+       6
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Senior Revenue Operations Manager, Post Sales\" posting from 2026-03-25 says to \"Streamline renewals\" and \"build automated forecasting for renewals and contraction risks\" [4].",
+      "cites": [
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The likely priority is revenue work that includes evaluating how AI can be used for \"territory optimization, pipeline forecasting, and automated prospecting intelligence\", \"redesigning Salesforce data structures, lead routing logic, and attribution models\", and building \"automated forecasting for renewals and contraction risks\" [3][4][6].",
+      "cites": [
+       3,
+       4,
+       6
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How is your team evaluating AI for \"territory optimization\" and \"pipeline forecasting\" today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What would you like to change first in your \"Salesforce data structures\" or \"lead routing logic\"?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How do you currently forecast \"renewals and contraction risks\"?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Current forecasting process and tools",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Which of this work is already underway",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Interest in outside help",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Budget and timing",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI read your \"Senior Revenue Operations Manager, Sales\" posting from August. It describes someone \"constantly evaluating how AI can be leveraged for territory optimization, pipeline forecasting, and automated prospecting intelligence.\"\n\nYour \"Senior Revenue Operations Manager, Post Sales\" posting from March also says to \"build automated forecasting for renewals and contraction risks.\"\n\nWhich gets more of your attention right now, pipeline forecasting or renewal forecasting?\n\n{sender_name}",
+      "cites": [
+       3,
+       4
+      ],
+      "problems": [
+       "writing: one comma that reads as a pause"
+      ]
+     }
+    ],
+    "problems": [],
+    "ok": false
+   }
+  },
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Tulip Interfaces published its \\\"Revenue Operations Engineer\\\" posting on 2026-08-25 and its \\\"Senior Revenue Operations Manager, Sales\\\" posting on 2026-08-26 [1][2].\"}, {\"text\": \"The \\\"Senior Revenue Operations Manager, Sales\\\" posting asks for a \\\"Proven track record of redesigning Salesforce data structures, lead routing logic, and attribution models to support high-growth teams\\\" [6].\"}, {\"text\": \"The \\\"Senior Revenue Operations Manager, Post Sales\\\" posting from 2026-03-25 says to \\\"Streamline renewals\\\" and \\\"build automated forecasting for renewals and contraction risks\\\" [4].\"}], \"priority\": {\"text\": \"The likely priority is revenue work that includes evaluating how AI can be used for \\\"territory optimization, pipeline forecasting, and automated prospecting intelligence\\\", \\\"redesigning Salesforce data structures, lead routing logic, and attribution models\\\", and building \\\"automated forecasting for renewals and contraction risks\\\" [3][4][6].\"}, \"questions\": [\"How is your team evaluating AI for \\\"territory optimization\\\" and \\\"pipeline forecasting\\\" today?\", \"What would you like to change first in your \\\"Salesforce data structures\\\" or \\\"lead routing logic\\\"?\", \"How do you currently forecast \\\"renewals and contraction risks\\\"?\"], \"unknowns\": [\"Current forecasting process and tools\", \"Which of this work is already underway\", \"Interest in outside help\", \"Budget and timing\"], \"first_touch\": {\"subject\": \"Your revenue operations postings and forecasting\", \"body\": \"Hi {first_name},\\n\\nI read your \\\"Senior Revenue Operations Manager, Sales\\\" posting from August. It describes someone \\\"constantly evaluating how AI can be leveraged for territory optimization, pipeline forecasting, and automated prospecting intelligence.\\\"\\n\\nYour \\\"Senior Revenue Operations Manager, Post Sales\\\" posting from March also says to \\\"build automated forecasting for renewals and contraction risks.\\\"\\n\\nIs pipeline forecasting or renewal forecasting getting more of your attention right now?\\n\\n{sender_name}\", \"cites\": [3, 4]}}",
+   "meta": {
+    "ms": 8102,
+    "input_tokens": 2,
+    "output_tokens": 1278,
+    "cache_write_tokens": 8347,
+    "cache_read_tokens": 1545,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.0463265
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Tulip Interfaces published its \"Revenue Operations Engineer\" posting on 2026-08-25 and its \"Senior Revenue Operations Manager, Sales\" posting on 2026-08-26 [1][2]."
+     },
+     {
+      "text": "The \"Senior Revenue Operations Manager, Sales\" posting asks for a \"Proven track record of redesigning Salesforce data structures, lead routing logic, and attribution models to support high-growth teams\" [6]."
+     },
+     {
+      "text": "The \"Senior Revenue Operations Manager, Post Sales\" posting from 2026-03-25 says to \"Streamline renewals\" and \"build automated forecasting for renewals and contraction risks\" [4]."
+     }
+    ],
+    "priority": {
+     "text": "The likely priority is revenue work that includes evaluating how AI can be used for \"territory optimization, pipeline forecasting, and automated prospecting intelligence\", \"redesigning Salesforce data structures, lead routing logic, and attribution models\", and building \"automated forecasting for renewals and contraction risks\" [3][4][6]."
+    },
+    "questions": [
+     "How is your team evaluating AI for \"territory optimization\" and \"pipeline forecasting\" today?",
+     "What would you like to change first in your \"Salesforce data structures\" or \"lead routing logic\"?",
+     "How do you currently forecast \"renewals and contraction risks\"?"
+    ],
+    "unknowns": [
+     "Current forecasting process and tools",
+     "Which of this work is already underway",
+     "Interest in outside help",
+     "Budget and timing"
+    ],
+    "first_touch": {
+     "subject": "Your revenue operations postings and forecasting",
+     "body": "Hi {first_name},\n\nI read your \"Senior Revenue Operations Manager, Sales\" posting from August. It describes someone \"constantly evaluating how AI can be leveraged for territory optimization, pipeline forecasting, and automated prospecting intelligence.\"\n\nYour \"Senior Revenue Operations Manager, Post Sales\" posting from March also says to \"build automated forecasting for renewals and contraction risks.\"\n\nIs pipeline forecasting or renewal forecasting getting more of your attention right now?\n\n{sender_name}",
+     "cites": [
+      3,
+      4
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Tulip Interfaces published its \"Revenue Operations Engineer\" posting on 2026-08-25 and its \"Senior Revenue Operations Manager, Sales\" posting on 2026-08-26 [1][2].",
+      "cites": [
+       1,
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Senior Revenue Operations Manager, Sales\" posting asks for a \"Proven track record of redesigning Salesforce data structures, lead routing logic, and attribution models to support high-growth teams\" [6].",
+      "cites": [
+       6
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Senior Revenue Operations Manager, Post Sales\" posting from 2026-03-25 says to \"Streamline renewals\" and \"build automated forecasting for renewals and contraction risks\" [4].",
+      "cites": [
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The likely priority is revenue work that includes evaluating how AI can be used for \"territory optimization, pipeline forecasting, and automated prospecting intelligence\", \"redesigning Salesforce data structures, lead routing logic, and attribution models\", and building \"automated forecasting for renewals and contraction risks\" [3][4][6].",
+      "cites": [
+       3,
+       4,
+       6
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How is your team evaluating AI for \"territory optimization\" and \"pipeline forecasting\" today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What would you like to change first in your \"Salesforce data structures\" or \"lead routing logic\"?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How do you currently forecast \"renewals and contraction risks\"?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Current forecasting process and tools",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Which of this work is already underway",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Interest in outside help",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Budget and timing",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI read your \"Senior Revenue Operations Manager, Sales\" posting from August. It describes someone \"constantly evaluating how AI can be leveraged for territory optimization, pipeline forecasting, and automated prospecting intelligence.\"\n\nYour \"Senior Revenue Operations Manager, Post Sales\" posting from March also says to \"build automated forecasting for renewals and contraction risks.\"\n\nIs pipeline forecasting or renewal forecasting getting more of your attention right now?\n\n{sender_name}",
+      "cites": [
+       3,
+       4
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "Tulip Interfaces published its \"Revenue Operations Engineer\" posting on 2026-08-25 and its \"Senior Revenue Operations Manager, Sales\" posting on 2026-08-26 [1][2]."
+    },
+    {
+     "text": "The \"Senior Revenue Operations Manager, Sales\" posting asks for a \"Proven track record of redesigning Salesforce data structures, lead routing logic, and attribution models to support high-growth teams\" [6]."
+    },
+    {
+     "text": "The \"Senior Revenue Operations Manager, Post Sales\" posting from 2026-03-25 says to \"Streamline renewals\" and \"build automated forecasting for renewals and contraction risks\" [4]."
+    }
+   ],
+   "priority": {
+    "text": "The likely priority is revenue work that includes evaluating how AI can be used for \"territory optimization, pipeline forecasting, and automated prospecting intelligence\", \"redesigning Salesforce data structures, lead routing logic, and attribution models\", and building \"automated forecasting for renewals and contraction risks\" [3][4][6]."
+   },
+   "questions": [
+    "How is your team evaluating AI for \"territory optimization\" and \"pipeline forecasting\" today?",
+    "What would you like to change first in your \"Salesforce data structures\" or \"lead routing logic\"?",
+    "How do you currently forecast \"renewals and contraction risks\"?"
+   ],
+   "unknowns": [
+    "Current forecasting process and tools",
+    "Which of this work is already underway",
+    "Interest in outside help",
+    "Budget and timing"
+   ],
+   "first_touch": {
+    "subject": "Your revenue operations postings and forecasting",
+    "body": "Hi {first_name},\n\nI read your \"Senior Revenue Operations Manager, Sales\" posting from August. It describes someone \"constantly evaluating how AI can be leveraged for territory optimization, pipeline forecasting, and automated prospecting intelligence.\"\n\nYour \"Senior Revenue Operations Manager, Post Sales\" posting from March also says to \"build automated forecasting for renewals and contraction risks.\"\n\nIs pipeline forecasting or renewal forecasting getting more of your attention right now?\n\n{sender_name}",
+    "cites": [
+     3,
+     4
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "Tulip Interfaces published its \"Revenue Operations Engineer\" posting on 2026-08-25 and its \"Senior Revenue Operations Manager, Sales\" posting on 2026-08-26 [1][2].",
+     "cites": [
+      1,
+      2
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Senior Revenue Operations Manager, Sales\" posting asks for a \"Proven track record of redesigning Salesforce data structures, lead routing logic, and attribution models to support high-growth teams\" [6].",
+     "cites": [
+      6
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Senior Revenue Operations Manager, Post Sales\" posting from 2026-03-25 says to \"Streamline renewals\" and \"build automated forecasting for renewals and contraction risks\" [4].",
+     "cites": [
+      4
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The likely priority is revenue work that includes evaluating how AI can be used for \"territory optimization, pipeline forecasting, and automated prospecting intelligence\", \"redesigning Salesforce data structures, lead routing logic, and attribution models\", and building \"automated forecasting for renewals and contraction risks\" [3][4][6].",
+     "cites": [
+      3,
+      4,
+      6
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How is your team evaluating AI for \"territory optimization\" and \"pipeline forecasting\" today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What would you like to change first in your \"Salesforce data structures\" or \"lead routing logic\"?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How do you currently forecast \"renewals and contraction risks\"?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Current forecasting process and tools",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Which of this work is already underway",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Interest in outside help",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Budget and timing",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI read your \"Senior Revenue Operations Manager, Sales\" posting from August. It describes someone \"constantly evaluating how AI can be leveraged for territory optimization, pipeline forecasting, and automated prospecting intelligence.\"\n\nYour \"Senior Revenue Operations Manager, Post Sales\" posting from March also says to \"build automated forecasting for renewals and contraction risks.\"\n\nIs pipeline forecasting or renewal forecasting getting more of your attention right now?\n\n{sender_name}",
+     "cites": [
+      3,
+      4
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": true,
+  "needs_review": false
+ },
+ "cost_usd": 0.101385,
+ "ms": 25307
+}

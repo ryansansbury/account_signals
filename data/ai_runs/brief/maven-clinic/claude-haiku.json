@@ -1,0 +1,490 @@
+{
+ "account": "Maven Clinic",
+ "model": "claude-haiku",
+ "label": "Claude Haiku 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "9cd13642d93e0151",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:27:07+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Maven Clinic had 33 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was New York, NY. The US held 100% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s0611887eb3",
+   "title": "Senior Revenue Operations Analyst",
+   "excerpt": "Senior Revenue Operations Analyst",
+   "posted": "2026-12-07",
+   "posting_id": "greenhouse:mavenclinic:8974297002",
+   "family": "revops"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "s61cb1f4dfe",
+   "title": "Director, GTM Operations & Architecture",
+   "excerpt": "Director, GTM Operations & Architecture",
+   "posted": "2026-11-05",
+   "posting_id": "greenhouse:mavenclinic:8932349002",
+   "family": "revops"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s0cef1473f6",
+   "title": "Senior Associate, Network Operations",
+   "excerpt": "Stellar organizational and analytical skill sets with high Excel/Google Sheets fluency.",
+   "posted": "2026-11-16",
+   "posting_id": "greenhouse:mavenclinic:8946493002",
+   "family": "stack"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s1074b18792",
+   "title": "Director, Marketing Operations",
+   "excerpt": "Dashboards: own the B2B analytics stack across CaliberMind, Looker, Data Studio, Salesforce, and GA4, and keep it accurate as definitions change.",
+   "posted": "2026-08-31",
+   "posting_id": "greenhouse:mavenclinic:8760173002",
+   "family": "stack"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s1baf9f5be3",
+   "title": "Strategic Finance Manager",
+   "excerpt": "Experience with Salesforce, Workday/Adaptive, and Looker preferred.",
+   "posted": "2026-11-04",
+   "posting_id": "greenhouse:mavenclinic:8930894002",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s968915550b",
+   "title": "Head of Partnerships",
+   "excerpt": "Head of Partnerships",
+   "posted": "2026-12-09",
+   "posting_id": "greenhouse:mavenclinic:8970573002",
+   "family": "pace"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "sec47419032",
+   "title": "Senior Influencer Marketing Manager",
+   "excerpt": "Senior Influencer Marketing Manager",
+   "posted": "2026-11-19",
+   "posting_id": "greenhouse:mavenclinic:8936990002",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Maven Clinic had 33 open roles on its public job board on 2026-12-13 [0].\"}, {\"text\": \"The \\\"Senior Revenue Operations Analyst\\\" was published 6 days before the read date [1], and the \\\"Director, GTM Operations & Architecture\\\" was published on 2026-11-05 [2].\"}, {\"text\": \"Four postings were published in the last 30 days [1][3][6][7].\"}], \"priority\": {\"text\": \"The account's likely priority is revenue operations work that the \\\"Senior Revenue Operations Analyst\\\" [1] and the \\\"Director, GTM Operations & Architecture\\\" [2] postings describe.\"}, \"questions\": [\"Which team handles revenue operations today?\", \"What does the \\\"Director, GTM Operations & Architecture\\\" role plan to change about the current go-to-market systems?\", \"Which systems does the sales team use day to day, beyond the ones named in the postings?\"], \"unknowns\": [\"Who owns revenue operations today\", \"Whether the open roles are new headcount or backfills\", \"The current sales systems and reporting setup\"], \"first_touch\": {\"subject\": \"Revenue operations roles at Maven Clinic\", \"body\": \"Hi {first_name},\\n\\nI noticed Maven Clinic posted a \\\"Senior Revenue Operations Analyst\\\" role in December and a \\\"Director, GTM Operations & Architecture\\\" role in November.\\n\\nDoes a dedicated team handle revenue operations today?\\n\\n{sender_name}\", \"cites\": [1, 2]}}",
+   "meta": {
+    "ms": 22167,
+    "input_tokens": 2,
+    "output_tokens": 5168,
+    "cache_write_tokens": 7158,
+    "cache_read_tokens": 1546,
+    "model": "claude-haiku-5-5",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.00403126
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Maven Clinic had 33 open roles on its public job board on 2026-12-13 [0]."
+     },
+     {
+      "text": "The \"Senior Revenue Operations Analyst\" was published 6 days before the read date [1], and the \"Director, GTM Operations & Architecture\" was published on 2026-11-05 [2]."
+     },
+     {
+      "text": "Four postings were published in the last 30 days [1][3][6][7]."
+     }
+    ],
+    "priority": {
+     "text": "The account's likely priority is revenue operations work that the \"Senior Revenue Operations Analyst\" [1] and the \"Director, GTM Operations & Architecture\" [2] postings describe."
+    },
+    "questions": [
+     "Which team handles revenue operations today?",
+     "What does the \"Director, GTM Operations & Architecture\" role plan to change about the current go-to-market systems?",
+     "Which systems does the sales team use day to day, beyond the ones named in the postings?"
+    ],
+    "unknowns": [
+     "Who owns revenue operations today",
+     "Whether the open roles are new headcount or backfills",
+     "The current sales systems and reporting setup"
+    ],
+    "first_touch": {
+     "subject": "Revenue operations roles at Maven Clinic",
+     "body": "Hi {first_name},\n\nI noticed Maven Clinic posted a \"Senior Revenue Operations Analyst\" role in December and a \"Director, GTM Operations & Architecture\" role in November.\n\nDoes a dedicated team handle revenue operations today?\n\n{sender_name}",
+     "cites": [
+      1,
+      2
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Maven Clinic had 33 open roles on its public job board on 2026-12-13 [0].",
+      "cites": [
+       0
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Senior Revenue Operations Analyst\" was published 6 days before the read date [1], and the \"Director, GTM Operations & Architecture\" was published on 2026-11-05 [2].",
+      "cites": [
+       1,
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "Four postings were published in the last 30 days [1][3][6][7].",
+      "cites": [
+       1,
+       3,
+       6,
+       7
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The account's likely priority is revenue operations work that the \"Senior Revenue Operations Analyst\" [1] and the \"Director, GTM Operations & Architecture\" [2] postings describe.",
+      "cites": [
+       1,
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Which team handles revenue operations today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What does the \"Director, GTM Operations & Architecture\" role plan to change about the current go-to-market systems?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Which systems does the sales team use day to day, beyond the ones named in the postings?",
+      "cites": [],
+      "problems": [
+       "writing: one comma that reads as a pause"
+      ]
+     },
+     {
+      "field": "unknown",
+      "text": "Who owns revenue operations today",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether the open roles are new headcount or backfills",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "The current sales systems and reporting setup",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI noticed Maven Clinic posted a \"Senior Revenue Operations Analyst\" role in December and a \"Director, GTM Operations & Architecture\" role in November.\n\nDoes a dedicated team handle revenue operations today?\n\n{sender_name}",
+      "cites": [
+       1,
+       2
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": false
+   }
+  },
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Maven Clinic had 33 open roles on its public job board on 2026-12-13 [0].\"}, {\"text\": \"The \\\"Senior Revenue Operations Analyst\\\" was published 6 days before the read date [1], and the \\\"Director, GTM Operations & Architecture\\\" was published on 2026-11-05 [2].\"}, {\"text\": \"Four postings were published in the last 30 days [1][3][6][7].\"}], \"priority\": {\"text\": \"The account's likely priority is revenue operations work that the \\\"Senior Revenue Operations Analyst\\\" [1] and the \\\"Director, GTM Operations & Architecture\\\" [2] postings describe.\"}, \"questions\": [\"Which team handles revenue operations today?\", \"What does the \\\"Director, GTM Operations & Architecture\\\" role plan to change about the current go-to-market systems?\", \"Which systems does the sales team use day to day apart from the ones named in the postings?\"], \"unknowns\": [\"Who owns revenue operations today\", \"Whether the open roles are new headcount or backfills\", \"The current sales systems and reporting setup\"], \"first_touch\": {\"subject\": \"Revenue operations roles at Maven Clinic\", \"body\": \"Hi {first_name},\\n\\nI noticed Maven Clinic posted a \\\"Senior Revenue Operations Analyst\\\" role in December and a \\\"Director, GTM Operations & Architecture\\\" role in November.\\n\\nDoes a dedicated team handle revenue operations today?\\n\\n{sender_name}\", \"cites\": [1, 2]}}",
+   "meta": {
+    "ms": 14385,
+    "input_tokens": 2,
+    "output_tokens": 3480,
+    "cache_write_tokens": 7773,
+    "cache_read_tokens": 1546,
+    "model": "claude-haiku-5-5",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.0033102599999999998
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Maven Clinic had 33 open roles on its public job board on 2026-12-13 [0]."
+     },
+     {
+      "text": "The \"Senior Revenue Operations Analyst\" was published 6 days before the read date [1], and the \"Director, GTM Operations & Architecture\" was published on 2026-11-05 [2]."
+     },
+     {
+      "text": "Four postings were published in the last 30 days [1][3][6][7]."
+     }
+    ],
+    "priority": {
+     "text": "The account's likely priority is revenue operations work that the \"Senior Revenue Operations Analyst\" [1] and the \"Director, GTM Operations & Architecture\" [2] postings describe."
+    },
+    "questions": [
+     "Which team handles revenue operations today?",
+     "What does the \"Director, GTM Operations & Architecture\" role plan to change about the current go-to-market systems?",
+     "Which systems does the sales team use day to day apart from the ones named in the postings?"
+    ],
+    "unknowns": [
+     "Who owns revenue operations today",
+     "Whether the open roles are new headcount or backfills",
+     "The current sales systems and reporting setup"
+    ],
+    "first_touch": {
+     "subject": "Revenue operations roles at Maven Clinic",
+     "body": "Hi {first_name},\n\nI noticed Maven Clinic posted a \"Senior Revenue Operations Analyst\" role in December and a \"Director, GTM Operations & Architecture\" role in November.\n\nDoes a dedicated team handle revenue operations today?\n\n{sender_name}",
+     "cites": [
+      1,
+      2
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Maven Clinic had 33 open roles on its public job board on 2026-12-13 [0].",
+      "cites": [
+       0
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Senior Revenue Operations Analyst\" was published 6 days before the read date [1], and the \"Director, GTM Operations & Architecture\" was published on 2026-11-05 [2].",
+      "cites": [
+       1,
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "Four postings were published in the last 30 days [1][3][6][7].",
+      "cites": [
+       1,
+       3,
+       6,
+       7
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The account's likely priority is revenue operations work that the \"Senior Revenue Operations Analyst\" [1] and the \"Director, GTM Operations & Architecture\" [2] postings describe.",
+      "cites": [
+       1,
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Which team handles revenue operations today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What does the \"Director, GTM Operations & Architecture\" role plan to change about the current go-to-market systems?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Which systems does the sales team use day to day apart from the ones named in the postings?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Who owns revenue operations today",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether the open roles are new headcount or backfills",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "The current sales systems and reporting setup",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI noticed Maven Clinic posted a \"Senior Revenue Operations Analyst\" role in December and a \"Director, GTM Operations & Architecture\" role in November.\n\nDoes a dedicated team handle revenue operations today?\n\n{sender_name}",
+      "cites": [
+       1,
+       2
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "Maven Clinic had 33 open roles on its public job board on 2026-12-13 [0]."
+    },
+    {
+     "text": "The \"Senior Revenue Operations Analyst\" was published 6 days before the read date [1], and the \"Director, GTM Operations & Architecture\" was published on 2026-11-05 [2]."
+    },
+    {
+     "text": "Four postings were published in the last 30 days [1][3][6][7]."
+    }
+   ],
+   "priority": {
+    "text": "The account's likely priority is revenue operations work that the \"Senior Revenue Operations Analyst\" [1] and the \"Director, GTM Operations & Architecture\" [2] postings describe."
+   },
+   "questions": [
+    "Which team handles revenue operations today?",
+    "What does the \"Director, GTM Operations & Architecture\" role plan to change about the current go-to-market systems?",
+    "Which systems does the sales team use day to day apart from the ones named in the postings?"
+   ],
+   "unknowns": [
+    "Who owns revenue operations today",
+    "Whether the open roles are new headcount or backfills",
+    "The current sales systems and reporting setup"
+   ],
+   "first_touch": {
+    "subject": "Revenue operations roles at Maven Clinic",
+    "body": "Hi {first_name},\n\nI noticed Maven Clinic posted a \"Senior Revenue Operations Analyst\" role in December and a \"Director, GTM Operations & Architecture\" role in November.\n\nDoes a dedicated team handle revenue operations today?\n\n{sender_name}",
+    "cites": [
+     1,
+     2
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "Maven Clinic had 33 open roles on its public job board on 2026-12-13 [0].",
+     "cites": [
+      0
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Senior Revenue Operations Analyst\" was published 6 days before the read date [1], and the \"Director, GTM Operations & Architecture\" was published on 2026-11-05 [2].",
+     "cites": [
+      1,
+      2
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "Four postings were published in the last 30 days [1][3][6][7].",
+     "cites": [
+      1,
+      3,
+      6,
+      7
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The account's likely priority is revenue operations work that the \"Senior Revenue Operations Analyst\" [1] and the \"Director, GTM Operations & Architecture\" [2] postings describe.",
+     "cites": [
+      1,
+      2
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Which team handles revenue operations today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What does the \"Director, GTM Operations & Architecture\" role plan to change about the current go-to-market systems?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Which systems does the sales team use day to day apart from the ones named in the postings?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Who owns revenue operations today",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Whether the open roles are new headcount or backfills",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "The current sales systems and reporting setup",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI noticed Maven Clinic posted a \"Senior Revenue Operations Analyst\" role in December and a \"Director, GTM Operations & Architecture\" role in November.\n\nDoes a dedicated team handle revenue operations today?\n\n{sender_name}",
+     "cites": [
+      1,
+      2
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": true,
+  "needs_review": false
+ },
+ "cost_usd": 0.007342,
+ "ms": 36552
+}

@@ -1,0 +1,383 @@
+{
+ "account": "PagerDuty",
+ "model": "claude-opus",
+ "label": "Claude Opus 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "5ddcedb93bcd2da8",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:12:01+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "PagerDuty had 46 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was San Francisco, CA. The US held 65% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s0403ff5395",
+   "title": "Senior FP&A Manager, Go To Market (GTM)",
+   "excerpt": "You will own the analytical backbone of how we plan, forecast, and measure our sales engine - this includes ARR and revenue forecasting, expense management, variance analysis and headcount planning.",
+   "posted": "2026-08-10",
+   "posting_id": "greenhouse:pagerduty:6131057004",
+   "family": "forecasting"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "s2f320e256f",
+   "title": "Sales Strategy and Operations Manager",
+   "excerpt": "Your mission is threefold: design and execute commission plans that drive the right sales behaviors, build the analytics framework to measure performance, and run a highly predictable weekly and quarterly sales forecasting cadence.",
+   "posted": "2026-06-02",
+   "posting_id": "greenhouse:pagerduty:5835317004",
+   "family": "forecasting"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s7b4aa1bc86",
+   "title": "Sales Strategy and Operations Manager",
+   "excerpt": "Sales Strategy and Operations Manager",
+   "posted": "2026-06-02",
+   "posting_id": "greenhouse:pagerduty:5835317004",
+   "family": "salesops"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s2094092aa1",
+   "title": "Sales Strategy and Operations Manager",
+   "excerpt": "Data visualization experience (Tableau, Looker, or PowerBI) is highly preferred.",
+   "posted": "2026-06-02",
+   "posting_id": "greenhouse:pagerduty:5835317004",
+   "family": "stack"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s3a696bf906",
+   "title": "Senior Developer Marketing Specialist",
+   "excerpt": "Strong reporting and analytical skills; experience with Salesforce, Marketo and web analytics tools.",
+   "posted": "2026-12-03",
+   "posting_id": "greenhouse:pagerduty:6217195004",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s3ba27a279d",
+   "title": "Sales Strategy and Operations Manager",
+   "excerpt": "High proficiency in Excel/Google Sheets for financial modeling and compensation plan simulations.",
+   "posted": "2026-06-02",
+   "posting_id": "greenhouse:pagerduty:5835317004",
+   "family": "stack"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "sc7d04a5047",
+   "title": "Enterprise Account Executive - US Federal",
+   "excerpt": "Enterprise Account Executive - US Federal",
+   "posted": "2026-11-25",
+   "posting_id": "greenhouse:pagerduty:6253535004",
+   "family": "pace"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "s4db79e3cfa",
+   "title": "Enterprise Account Executive (Denver)",
+   "excerpt": "Enterprise Account Executive (Denver)",
+   "posted": "2026-11-23",
+   "posting_id": "greenhouse:pagerduty:6266950004",
+   "family": "pace"
+  },
+  "9": {
+   "kind": "signal",
+   "sid": "s425b8d183d",
+   "title": "Senior Manager, Performance Marketing",
+   "excerpt": "Senior Manager, Performance Marketing",
+   "posted": "2026-11-20",
+   "posting_id": "greenhouse:pagerduty:6253607004",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"The \\\"Sales Strategy and Operations Manager\\\" posting from 2026-06-02 asks the hire to \\\"design and execute commission plans that drive the right sales behaviors\\\" and \\\"run a highly predictable weekly and quarterly sales forecasting cadence\\\" [2].\"}, {\"text\": \"The \\\"Senior FP&A Manager, Go To Market (GTM)\\\" posting from 2026-08-10 covers \\\"ARR and revenue forecasting\\\" for the \\\"sales engine\\\" [1].\"}, {\"text\": \"Two \\\"Enterprise Account Executive\\\" postings went up in the last 30 days [7][8].\"}], \"priority\": {\"text\": \"PagerDuty's likely priority is forecasting its \\\"sales engine\\\" through a \\\"highly predictable weekly and quarterly sales forecasting cadence\\\" and \\\"ARR and revenue forecasting\\\" while it designs \\\"commission plans that drive the right sales behaviors\\\" [1][2].\"}, \"questions\": [\"How does your weekly and quarterly forecasting cadence run today?\", \"What tools does the team use to report on pipeline and forecasts?\", \"How do you plan to set up commission plans for the new account executive roles?\"], \"unknowns\": [\"Which CRM the sales team runs on\", \"Whether the forecasting roles are filled\", \"Size of the sales team\", \"Who owns territory planning\"], \"first_touch\": {\"subject\": \"Your sales forecasting cadence\", \"body\": \"Hi {first_name},\\n\\nI saw the \\\"Sales Strategy and Operations Manager\\\" posting from June. It talks about a \\\"highly predictable weekly and quarterly sales forecasting cadence\\\" and \\\"commission plans that drive the right sales behaviors\\\". The \\\"Senior FP&A Manager, Go To Market (GTM)\\\" posting from August also covers \\\"ARR and revenue forecasting\\\". In November you posted two \\\"Enterprise Account Executive\\\" roles as well.\\n\\nWe work with revenue teams on forecasting, pipeline reporting, and territory planning.\\n\\nHow does your team run the weekly forecast today?\\n\\n{sender_name}\", \"cites\": [1, 2, 7, 8]}}",
+   "meta": {
+    "ms": 26095,
+    "input_tokens": 2,
+    "output_tokens": 3062,
+    "cache_write_tokens": 7389,
+    "cache_read_tokens": 1546,
+    "model": "claude-opus-5-5",
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.1206692
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "The \"Sales Strategy and Operations Manager\" posting from 2026-06-02 asks the hire to \"design and execute commission plans that drive the right sales behaviors\" and \"run a highly predictable weekly and quarterly sales forecasting cadence\" [2]."
+     },
+     {
+      "text": "The \"Senior FP&A Manager, Go To Market (GTM)\" posting from 2026-08-10 covers \"ARR and revenue forecasting\" for the \"sales engine\" [1]."
+     },
+     {
+      "text": "Two \"Enterprise Account Executive\" postings went up in the last 30 days [7][8]."
+     }
+    ],
+    "priority": {
+     "text": "PagerDuty's likely priority is forecasting its \"sales engine\" through a \"highly predictable weekly and quarterly sales forecasting cadence\" and \"ARR and revenue forecasting\" while it designs \"commission plans that drive the right sales behaviors\" [1][2]."
+    },
+    "questions": [
+     "How does your weekly and quarterly forecasting cadence run today?",
+     "What tools does the team use to report on pipeline and forecasts?",
+     "How do you plan to set up commission plans for the new account executive roles?"
+    ],
+    "unknowns": [
+     "Which CRM the sales team runs on",
+     "Whether the forecasting roles are filled",
+     "Size of the sales team",
+     "Who owns territory planning"
+    ],
+    "first_touch": {
+     "subject": "Your sales forecasting cadence",
+     "body": "Hi {first_name},\n\nI saw the \"Sales Strategy and Operations Manager\" posting from June. It talks about a \"highly predictable weekly and quarterly sales forecasting cadence\" and \"commission plans that drive the right sales behaviors\". The \"Senior FP&A Manager, Go To Market (GTM)\" posting from August also covers \"ARR and revenue forecasting\". In November you posted two \"Enterprise Account Executive\" roles as well.\n\nWe work with revenue teams on forecasting, pipeline reporting, and territory planning.\n\nHow does your team run the weekly forecast today?\n\n{sender_name}",
+     "cites": [
+      1,
+      2,
+      7,
+      8
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "The \"Sales Strategy and Operations Manager\" posting from 2026-06-02 asks the hire to \"design and execute commission plans that drive the right sales behaviors\" and \"run a highly predictable weekly and quarterly sales forecasting cadence\" [2].",
+      "cites": [
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Senior FP&A Manager, Go To Market (GTM)\" posting from 2026-08-10 covers \"ARR and revenue forecasting\" for the \"sales engine\" [1].",
+      "cites": [
+       1
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "Two \"Enterprise Account Executive\" postings went up in the last 30 days [7][8].",
+      "cites": [
+       7,
+       8
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "PagerDuty's likely priority is forecasting its \"sales engine\" through a \"highly predictable weekly and quarterly sales forecasting cadence\" and \"ARR and revenue forecasting\" while it designs \"commission plans that drive the right sales behaviors\" [1][2].",
+      "cites": [
+       1,
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How does your weekly and quarterly forecasting cadence run today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What tools does the team use to report on pipeline and forecasts?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How do you plan to set up commission plans for the new account executive roles?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Which CRM the sales team runs on",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether the forecasting roles are filled",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Size of the sales team",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Who owns territory planning",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw the \"Sales Strategy and Operations Manager\" posting from June. It talks about a \"highly predictable weekly and quarterly sales forecasting cadence\" and \"commission plans that drive the right sales behaviors\". The \"Senior FP&A Manager, Go To Market (GTM)\" posting from August also covers \"ARR and revenue forecasting\". In November you posted two \"Enterprise Account Executive\" roles as well.\n\nWe work with revenue teams on forecasting, pipeline reporting, and territory planning.\n\nHow does your team run the weekly forecast today?\n\n{sender_name}",
+      "cites": [
+       1,
+       2,
+       7,
+       8
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "The \"Sales Strategy and Operations Manager\" posting from 2026-06-02 asks the hire to \"design and execute commission plans that drive the right sales behaviors\" and \"run a highly predictable weekly and quarterly sales forecasting cadence\" [2]."
+    },
+    {
+     "text": "The \"Senior FP&A Manager, Go To Market (GTM)\" posting from 2026-08-10 covers \"ARR and revenue forecasting\" for the \"sales engine\" [1]."
+    },
+    {
+     "text": "Two \"Enterprise Account Executive\" postings went up in the last 30 days [7][8]."
+    }
+   ],
+   "priority": {
+    "text": "PagerDuty's likely priority is forecasting its \"sales engine\" through a \"highly predictable weekly and quarterly sales forecasting cadence\" and \"ARR and revenue forecasting\" while it designs \"commission plans that drive the right sales behaviors\" [1][2]."
+   },
+   "questions": [
+    "How does your weekly and quarterly forecasting cadence run today?",
+    "What tools does the team use to report on pipeline and forecasts?",
+    "How do you plan to set up commission plans for the new account executive roles?"
+   ],
+   "unknowns": [
+    "Which CRM the sales team runs on",
+    "Whether the forecasting roles are filled",
+    "Size of the sales team",
+    "Who owns territory planning"
+   ],
+   "first_touch": {
+    "subject": "Your sales forecasting cadence",
+    "body": "Hi {first_name},\n\nI saw the \"Sales Strategy and Operations Manager\" posting from June. It talks about a \"highly predictable weekly and quarterly sales forecasting cadence\" and \"commission plans that drive the right sales behaviors\". The \"Senior FP&A Manager, Go To Market (GTM)\" posting from August also covers \"ARR and revenue forecasting\". In November you posted two \"Enterprise Account Executive\" roles as well.\n\nWe work with revenue teams on forecasting, pipeline reporting, and territory planning.\n\nHow does your team run the weekly forecast today?\n\n{sender_name}",
+    "cites": [
+     1,
+     2,
+     7,
+     8
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "The \"Sales Strategy and Operations Manager\" posting from 2026-06-02 asks the hire to \"design and execute commission plans that drive the right sales behaviors\" and \"run a highly predictable weekly and quarterly sales forecasting cadence\" [2].",
+     "cites": [
+      2
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Senior FP&A Manager, Go To Market (GTM)\" posting from 2026-08-10 covers \"ARR and revenue forecasting\" for the \"sales engine\" [1].",
+     "cites": [
+      1
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "Two \"Enterprise Account Executive\" postings went up in the last 30 days [7][8].",
+     "cites": [
+      7,
+      8
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "PagerDuty's likely priority is forecasting its \"sales engine\" through a \"highly predictable weekly and quarterly sales forecasting cadence\" and \"ARR and revenue forecasting\" while it designs \"commission plans that drive the right sales behaviors\" [1][2].",
+     "cites": [
+      1,
+      2
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How does your weekly and quarterly forecasting cadence run today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What tools does the team use to report on pipeline and forecasts?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How do you plan to set up commission plans for the new account executive roles?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Which CRM the sales team runs on",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Whether the forecasting roles are filled",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Size of the sales team",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Who owns territory planning",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI saw the \"Sales Strategy and Operations Manager\" posting from June. It talks about a \"highly predictable weekly and quarterly sales forecasting cadence\" and \"commission plans that drive the right sales behaviors\". The \"Senior FP&A Manager, Go To Market (GTM)\" posting from August also covers \"ARR and revenue forecasting\". In November you posted two \"Enterprise Account Executive\" roles as well.\n\nWe work with revenue teams on forecasting, pipeline reporting, and territory planning.\n\nHow does your team run the weekly forecast today?\n\n{sender_name}",
+     "cites": [
+      1,
+      2,
+      7,
+      8
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.120669,
+ "ms": 26095
+}

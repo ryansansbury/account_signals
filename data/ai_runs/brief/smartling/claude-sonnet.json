@@ -1,0 +1,335 @@
+{
+ "account": "Smartling",
+ "model": "claude-sonnet",
+ "label": "Claude Sonnet 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "5fbc14ef03f6de1a",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:16:29+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Smartling had 10 open roles on its public job board on 2026-12-13. The US held 70% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s5028beada8",
+   "title": "Director of Revenue Operations",
+   "excerpt": "Director of Revenue Operations",
+   "posted": "2026-11-23",
+   "posting_id": "greenhouse:smartling:8412475",
+   "family": "revops"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "s2dd9345c27",
+   "title": "Director of Revenue Operations",
+   "excerpt": "Own the forecast and revenue reporting: run the weekly cadence and give leadership an honest read on pipeline, risk, and upside.",
+   "posted": "2026-11-23",
+   "posting_id": "greenhouse:smartling:8412475",
+   "family": "forecasting"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s45d39c0fe8",
+   "title": "Business Development Representative",
+   "excerpt": "Salesforce.com, LinkedIn, Outreach .",
+   "posted": "2026-08-20",
+   "posting_id": "greenhouse:smartling:8144979",
+   "family": "stack"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s58aa1f1fcb",
+   "title": "Director of Revenue Operations",
+   "excerpt": "Experience with Contract management (DocuSign CLM) or deal desk tools.",
+   "posted": "2026-11-23",
+   "posting_id": "greenhouse:smartling:8412475",
+   "family": "stack"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s58ed7ef548",
+   "title": "Business Development Representative",
+   "excerpt": "Diligently record and manage prospect and company information in Salesforce .",
+   "posted": "2025-09-15",
+   "posting_id": "greenhouse:smartling:7252577",
+   "family": "stack"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Smartling published a \\\"Director of Revenue Operations\\\" posting on 2026-11-23 [1].\"}, {\"text\": \"The posting includes \\\"Own the forecast and revenue reporting\\\" and \\\"give leadership an honest read on pipeline, risk, and upside\\\" [2].\"}, {\"text\": \"It also mentions experience with \\\"Contract management (DocuSign CLM) or deal desk tools\\\" [4].\"}], \"priority\": {\"text\": \"The likely priority is to \\\"Own the forecast and revenue reporting\\\" and \\\"run the weekly cadence\\\" [2].\"}, \"questions\": [\"How does your weekly forecast cadence work today?\", \"What would you like the person in the \\\"Director of Revenue Operations\\\" role to take on first?\", \"How do contract management and deal desk work fit into this role?\"], \"unknowns\": [\"Current forecasting process and tools\", \"Who owns revenue reporting today\", \"Hiring timeline for the director role\", \"Interest in outside help\"], \"first_touch\": {\"subject\": \"A question about your forecast cadence\", \"body\": \"Hi {first_name},\\n\\nI saw the \\\"Director of Revenue Operations\\\" posting from November. It includes the line \\\"Own the forecast and revenue reporting\\\" and mentions a weekly cadence. I work at a company that provides forecasting and pipeline reporting services.\\n\\nHow does that weekly forecast run today?\\n\\n{sender_name}\", \"cites\": [1, 2]}}",
+   "meta": {
+    "ms": 13167,
+    "input_tokens": 2,
+    "output_tokens": 1776,
+    "cache_write_tokens": 7045,
+    "cache_read_tokens": 1545,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.0460985
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Smartling published a \"Director of Revenue Operations\" posting on 2026-11-23 [1]."
+     },
+     {
+      "text": "The posting includes \"Own the forecast and revenue reporting\" and \"give leadership an honest read on pipeline, risk, and upside\" [2]."
+     },
+     {
+      "text": "It also mentions experience with \"Contract management (DocuSign CLM) or deal desk tools\" [4]."
+     }
+    ],
+    "priority": {
+     "text": "The likely priority is to \"Own the forecast and revenue reporting\" and \"run the weekly cadence\" [2]."
+    },
+    "questions": [
+     "How does your weekly forecast cadence work today?",
+     "What would you like the person in the \"Director of Revenue Operations\" role to take on first?",
+     "How do contract management and deal desk work fit into this role?"
+    ],
+    "unknowns": [
+     "Current forecasting process and tools",
+     "Who owns revenue reporting today",
+     "Hiring timeline for the director role",
+     "Interest in outside help"
+    ],
+    "first_touch": {
+     "subject": "A question about your forecast cadence",
+     "body": "Hi {first_name},\n\nI saw the \"Director of Revenue Operations\" posting from November. It includes the line \"Own the forecast and revenue reporting\" and mentions a weekly cadence. I work at a company that provides forecasting and pipeline reporting services.\n\nHow does that weekly forecast run today?\n\n{sender_name}",
+     "cites": [
+      1,
+      2
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Smartling published a \"Director of Revenue Operations\" posting on 2026-11-23 [1].",
+      "cites": [
+       1
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The posting includes \"Own the forecast and revenue reporting\" and \"give leadership an honest read on pipeline, risk, and upside\" [2].",
+      "cites": [
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "It also mentions experience with \"Contract management (DocuSign CLM) or deal desk tools\" [4].",
+      "cites": [
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The likely priority is to \"Own the forecast and revenue reporting\" and \"run the weekly cadence\" [2].",
+      "cites": [
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How does your weekly forecast cadence work today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What would you like the person in the \"Director of Revenue Operations\" role to take on first?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How do contract management and deal desk work fit into this role?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Current forecasting process and tools",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Who owns revenue reporting today",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Hiring timeline for the director role",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Interest in outside help",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw the \"Director of Revenue Operations\" posting from November. It includes the line \"Own the forecast and revenue reporting\" and mentions a weekly cadence. I work at a company that provides forecasting and pipeline reporting services.\n\nHow does that weekly forecast run today?\n\n{sender_name}",
+      "cites": [
+       1,
+       2
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "Smartling published a \"Director of Revenue Operations\" posting on 2026-11-23 [1]."
+    },
+    {
+     "text": "The posting includes \"Own the forecast and revenue reporting\" and \"give leadership an honest read on pipeline, risk, and upside\" [2]."
+    },
+    {
+     "text": "It also mentions experience with \"Contract management (DocuSign CLM) or deal desk tools\" [4]."
+    }
+   ],
+   "priority": {
+    "text": "The likely priority is to \"Own the forecast and revenue reporting\" and \"run the weekly cadence\" [2]."
+   },
+   "questions": [
+    "How does your weekly forecast cadence work today?",
+    "What would you like the person in the \"Director of Revenue Operations\" role to take on first?",
+    "How do contract management and deal desk work fit into this role?"
+   ],
+   "unknowns": [
+    "Current forecasting process and tools",
+    "Who owns revenue reporting today",
+    "Hiring timeline for the director role",
+    "Interest in outside help"
+   ],
+   "first_touch": {
+    "subject": "A question about your forecast cadence",
+    "body": "Hi {first_name},\n\nI saw the \"Director of Revenue Operations\" posting from November. It includes the line \"Own the forecast and revenue reporting\" and mentions a weekly cadence. I work at a company that provides forecasting and pipeline reporting services.\n\nHow does that weekly forecast run today?\n\n{sender_name}",
+    "cites": [
+     1,
+     2
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "Smartling published a \"Director of Revenue Operations\" posting on 2026-11-23 [1].",
+     "cites": [
+      1
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The posting includes \"Own the forecast and revenue reporting\" and \"give leadership an honest read on pipeline, risk, and upside\" [2].",
+     "cites": [
+      2
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "It also mentions experience with \"Contract management (DocuSign CLM) or deal desk tools\" [4].",
+     "cites": [
+      4
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The likely priority is to \"Own the forecast and revenue reporting\" and \"run the weekly cadence\" [2].",
+     "cites": [
+      2
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How does your weekly forecast cadence work today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What would you like the person in the \"Director of Revenue Operations\" role to take on first?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How do contract management and deal desk work fit into this role?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Current forecasting process and tools",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Who owns revenue reporting today",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Hiring timeline for the director role",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Interest in outside help",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI saw the \"Director of Revenue Operations\" posting from November. It includes the line \"Own the forecast and revenue reporting\" and mentions a weekly cadence. I work at a company that provides forecasting and pipeline reporting services.\n\nHow does that weekly forecast run today?\n\n{sender_name}",
+     "cites": [
+      1,
+      2
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.046099,
+ "ms": 13167
+}

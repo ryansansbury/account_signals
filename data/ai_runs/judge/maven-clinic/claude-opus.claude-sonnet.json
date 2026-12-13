@@ -1,0 +1,61 @@
+{
+ "account": "Maven Clinic",
+ "split": "briefs",
+ "brief_model": "claude-opus",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "9cd13642d93e0151",
+ "input_hash": "557b275673d1c28c",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:39:51+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 6474,
+    "input_tokens": 2,
+    "output_tokens": 905,
+    "cache_write_tokens": 25911,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.1127782
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The title and the 2026-12-07 publication date match source [1]."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The title and the 2026-11-05 publication date match source [2]."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The full posting behind [4] has the quoted phrase and lists both Salesforce and Looker in that stack."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "A hedged priority on revenue operations is a fair reading of the two recent postings in [1] and [2]."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The titles, posting months, tool names and quoted phrase match the postings behind [1], [2] and [4]."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.112778,
+ "ms": 6474
+}

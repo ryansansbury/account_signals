@@ -1,0 +1,61 @@
+{
+ "account": "Ursa Major",
+ "split": "dev",
+ "brief_model": "claude-haiku",
+ "judge": "claude-sonnet",
+ "kind": "a date moved",
+ "part": "W1",
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "7e395fd63fb370ac",
+ "input_hash": "b9d12dce624cef13",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:02:30+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 5588,
+    "input_tokens": 2,
+    "output_tokens": 755,
+    "cache_write_tokens": 24221,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.10451819999999999
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "wrong",
+    "reason": "Source [1] gives a publish date of 2026-12-09, not 2026-11-30, although 4 days before the read date would match 2026-12-09."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "Both titles and the 2026-10-20 publish date match sources [7] and [8]."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-10-23 date, the quoted words and the PLM, ERP and MES platforms all match source [4]."
+   },
+   "P": {
+    "verdict": "overreaches",
+    "reason": "Two business development postings, on a board with 133 open roles, do not show that business development selling is the account's likely priority."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The three titles, their October dates and the quoted words match sources [4], [7] and [8]."
+   }
+  },
+  "verdict": "wrong",
+  "needs_review": false
+ },
+ "cost_usd": 0.104518,
+ "ms": 5588
+}

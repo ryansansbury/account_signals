@@ -1,0 +1,382 @@
+{
+ "account": "Navan",
+ "model": "claude-haiku",
+ "label": "Claude Haiku 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "38b82dfa3a3acb42",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:21:45+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Navan had 176 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was New York, NY. The US held 59% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s1f5bce2838",
+   "title": "Senior GTM Engineer",
+   "excerpt": "Senior GTM Engineer",
+   "posted": "2026-12-10",
+   "posting_id": "greenhouse:tripactions:8474034",
+   "family": "revops"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "s7fd8c629cf",
+   "title": "Revenue Operations Analyst",
+   "excerpt": "Revenue Operations Analyst",
+   "posted": "2026-12-09",
+   "posting_id": "greenhouse:tripactions:8468672",
+   "family": "revops"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s00e5360e56",
+   "title": "Senior Business Systems Engineer, Salesforce CPQ Developer",
+   "excerpt": "Senior Business Systems Engineer, Salesforce CPQ Developer",
+   "posted": "2026-10-01",
+   "posting_id": "greenhouse:tripactions:8248395",
+   "family": "crm"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s87bdb4f759",
+   "title": "Deal Desk Senior Analyst",
+   "excerpt": "Deal Desk Senior Analyst",
+   "posted": "2026-09-25",
+   "posting_id": "greenhouse:tripactions:8234442",
+   "family": "salesops"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s01b0582dcf",
+   "title": "Proposal Analyst - EMEA",
+   "excerpt": "Technically savvy, with experience using CRM systems (e.g., Salesforce), collaboration tools (e.g., Slack), Google Suite and MS Office.",
+   "posted": "2026-08-31",
+   "posting_id": "greenhouse:tripactions:8164987",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s177bc0aec9",
+   "title": "Revenue Operations Analyst",
+   "excerpt": "Prior work experience in MicroStrategy, Lookr, Power BI, or Tableau is a plus.",
+   "posted": "2026-12-09",
+   "posting_id": "greenhouse:tripactions:8470636",
+   "family": "stack"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "s24fe8fe04d",
+   "title": "Commercial Account Executive",
+   "excerpt": "Oversee all sales activity within your account list and ensure accurate monthly forecasting of revenue in Salesforce.",
+   "posted": "2026-09-02",
+   "posting_id": "greenhouse:tripactions:8147457",
+   "family": "stack"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "s53d7d69a44",
+   "title": "Sales Development Representative",
+   "excerpt": "Sales Development Representative",
+   "posted": "2026-12-11",
+   "posting_id": "greenhouse:tripactions:8202635",
+   "family": "pace"
+  },
+  "9": {
+   "kind": "signal",
+   "sid": "s91632092e3",
+   "title": "Director, EMEA Enterprise & Mid-Market Enablement",
+   "excerpt": "Director, EMEA Enterprise & Mid-Market Enablement",
+   "posted": "2026-12-11",
+   "posting_id": "greenhouse:tripactions:8476904",
+   "family": "pace"
+  },
+  "10": {
+   "kind": "signal",
+   "sid": "s1329eda77c",
+   "title": "Senior Analyst, Commercial Credit Risk",
+   "excerpt": "Senior Analyst, Commercial Credit Risk",
+   "posted": "2026-12-09",
+   "posting_id": "greenhouse:tripactions:8448588",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Navan had 176 open roles on its public job board on 2026-12-13 [0].\"}, {\"text\": \"Two postings titled \\\"Revenue Operations Analyst\\\" were published on 2026-12-09 [2][6].\"}, {\"text\": \"The \\\"Deal Desk Senior Analyst\\\" posting was published 2026-09-25 [4].\"}], \"priority\": {\"text\": \"The likely priority is the revenue work these postings describe, namely the \\\"Deal Desk Senior Analyst\\\" role, the \\\"Revenue Operations Analyst\\\" roles, and \\\"ensure accurate monthly forecasting of revenue in Salesforce\\\" [2][4][6][7].\"}, \"questions\": [\"Which team owns the work described in the \\\"Deal Desk Senior Analyst\\\" role today?\", \"How does the team currently produce its monthly revenue forecast?\", \"Are the two \\\"Revenue Operations Analyst\\\" roles new positions or replacements?\"], \"unknowns\": [\"Reasons behind the open roles\", \"Which teams the postings sit in\", \"Current sales and revenue systems beyond Salesforce and Tableau\"], \"first_touch\": {\"subject\": \"Your Revenue Operations Analyst postings\", \"body\": \"Hi {first_name},\\n\\nI saw two postings titled \\\"Revenue Operations Analyst\\\" that went up in December. I also saw a \\\"Deal Desk Senior Analyst\\\" posting from September and a Commercial Account Executive posting from September that mentions monthly forecasting in Salesforce.\\n\\nWhich team handles that work today?\\n\\n{sender_name}\", \"cites\": [2, 4, 6, 7]}}",
+   "meta": {
+    "ms": 31512,
+    "input_tokens": 2,
+    "output_tokens": 7667,
+    "cache_write_tokens": 7300,
+    "cache_read_tokens": 1546,
+    "model": "claude-haiku-5-5",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.00530916
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Navan had 176 open roles on its public job board on 2026-12-13 [0]."
+     },
+     {
+      "text": "Two postings titled \"Revenue Operations Analyst\" were published on 2026-12-09 [2][6]."
+     },
+     {
+      "text": "The \"Deal Desk Senior Analyst\" posting was published 2026-09-25 [4]."
+     }
+    ],
+    "priority": {
+     "text": "The likely priority is the revenue work these postings describe, namely the \"Deal Desk Senior Analyst\" role, the \"Revenue Operations Analyst\" roles, and \"ensure accurate monthly forecasting of revenue in Salesforce\" [2][4][6][7]."
+    },
+    "questions": [
+     "Which team owns the work described in the \"Deal Desk Senior Analyst\" role today?",
+     "How does the team currently produce its monthly revenue forecast?",
+     "Are the two \"Revenue Operations Analyst\" roles new positions or replacements?"
+    ],
+    "unknowns": [
+     "Reasons behind the open roles",
+     "Which teams the postings sit in",
+     "Current sales and revenue systems beyond Salesforce and Tableau"
+    ],
+    "first_touch": {
+     "subject": "Your Revenue Operations Analyst postings",
+     "body": "Hi {first_name},\n\nI saw two postings titled \"Revenue Operations Analyst\" that went up in December. I also saw a \"Deal Desk Senior Analyst\" posting from September and a Commercial Account Executive posting from September that mentions monthly forecasting in Salesforce.\n\nWhich team handles that work today?\n\n{sender_name}",
+     "cites": [
+      2,
+      4,
+      6,
+      7
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Navan had 176 open roles on its public job board on 2026-12-13 [0].",
+      "cites": [
+       0
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "Two postings titled \"Revenue Operations Analyst\" were published on 2026-12-09 [2][6].",
+      "cites": [
+       2,
+       6
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Deal Desk Senior Analyst\" posting was published 2026-09-25 [4].",
+      "cites": [
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The likely priority is the revenue work these postings describe, namely the \"Deal Desk Senior Analyst\" role, the \"Revenue Operations Analyst\" roles, and \"ensure accurate monthly forecasting of revenue in Salesforce\" [2][4][6][7].",
+      "cites": [
+       2,
+       4,
+       6,
+       7
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Which team owns the work described in the \"Deal Desk Senior Analyst\" role today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How does the team currently produce its monthly revenue forecast?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Are the two \"Revenue Operations Analyst\" roles new positions or replacements?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Reasons behind the open roles",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Which teams the postings sit in",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Current sales and revenue systems beyond Salesforce and Tableau",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw two postings titled \"Revenue Operations Analyst\" that went up in December. I also saw a \"Deal Desk Senior Analyst\" posting from September and a Commercial Account Executive posting from September that mentions monthly forecasting in Salesforce.\n\nWhich team handles that work today?\n\n{sender_name}",
+      "cites": [
+       2,
+       4,
+       6,
+       7
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "Navan had 176 open roles on its public job board on 2026-12-13 [0]."
+    },
+    {
+     "text": "Two postings titled \"Revenue Operations Analyst\" were published on 2026-12-09 [2][6]."
+    },
+    {
+     "text": "The \"Deal Desk Senior Analyst\" posting was published 2026-09-25 [4]."
+    }
+   ],
+   "priority": {
+    "text": "The likely priority is the revenue work these postings describe, namely the \"Deal Desk Senior Analyst\" role, the \"Revenue Operations Analyst\" roles, and \"ensure accurate monthly forecasting of revenue in Salesforce\" [2][4][6][7]."
+   },
+   "questions": [
+    "Which team owns the work described in the \"Deal Desk Senior Analyst\" role today?",
+    "How does the team currently produce its monthly revenue forecast?",
+    "Are the two \"Revenue Operations Analyst\" roles new positions or replacements?"
+   ],
+   "unknowns": [
+    "Reasons behind the open roles",
+    "Which teams the postings sit in",
+    "Current sales and revenue systems beyond Salesforce and Tableau"
+   ],
+   "first_touch": {
+    "subject": "Your Revenue Operations Analyst postings",
+    "body": "Hi {first_name},\n\nI saw two postings titled \"Revenue Operations Analyst\" that went up in December. I also saw a \"Deal Desk Senior Analyst\" posting from September and a Commercial Account Executive posting from September that mentions monthly forecasting in Salesforce.\n\nWhich team handles that work today?\n\n{sender_name}",
+    "cites": [
+     2,
+     4,
+     6,
+     7
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "Navan had 176 open roles on its public job board on 2026-12-13 [0].",
+     "cites": [
+      0
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "Two postings titled \"Revenue Operations Analyst\" were published on 2026-12-09 [2][6].",
+     "cites": [
+      2,
+      6
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Deal Desk Senior Analyst\" posting was published 2026-09-25 [4].",
+     "cites": [
+      4
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The likely priority is the revenue work these postings describe, namely the \"Deal Desk Senior Analyst\" role, the \"Revenue Operations Analyst\" roles, and \"ensure accurate monthly forecasting of revenue in Salesforce\" [2][4][6][7].",
+     "cites": [
+      2,
+      4,
+      6,
+      7
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Which team owns the work described in the \"Deal Desk Senior Analyst\" role today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How does the team currently produce its monthly revenue forecast?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Are the two \"Revenue Operations Analyst\" roles new positions or replacements?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Reasons behind the open roles",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Which teams the postings sit in",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Current sales and revenue systems beyond Salesforce and Tableau",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI saw two postings titled \"Revenue Operations Analyst\" that went up in December. I also saw a \"Deal Desk Senior Analyst\" posting from September and a Commercial Account Executive posting from September that mentions monthly forecasting in Salesforce.\n\nWhich team handles that work today?\n\n{sender_name}",
+     "cites": [
+      2,
+      4,
+      6,
+      7
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.005309,
+ "ms": 31512
+}

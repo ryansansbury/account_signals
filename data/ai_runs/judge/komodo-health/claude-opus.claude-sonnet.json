@@ -1,0 +1,61 @@
+{
+ "account": "Komodo Health",
+ "split": "briefs",
+ "brief_model": "claude-opus",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "aca5f21284c23b84",
+ "input_hash": "6097f078b65fc218",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:39:09+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 6824,
+    "input_tokens": 2,
+    "output_tokens": 949,
+    "cache_write_tokens": 17256,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.07859820000000001
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-07-06 date and the quoted Salesforce familiarity line match the posting, which lists it as a prioritized nice-to-have."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-02-13 date and the quoted Salesforce duty match the posting."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "From 2026-11-06 to the 2026-12-13 read date is 37 days."
+   },
+   "P": {
+    "verdict": "overreaches",
+    "reason": "The quotes match, but a nice-to-have skill in one posting and a routine data-entry duty in another don't show that Salesforce pipeline work is a likely company priority."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The posting titles, their July and November dates and the quoted Salesforce line match the sources, with no further claim about the account's needs."
+   }
+  },
+  "verdict": "overreaches",
+  "needs_review": false
+ },
+ "cost_usd": 0.078598,
+ "ms": 6824
+}

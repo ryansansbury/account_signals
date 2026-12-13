@@ -1,0 +1,61 @@
+{
+ "account": "Xometry",
+ "split": "briefs",
+ "brief_model": "claude-haiku",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "8dcc8889ef4bf0fc",
+ "input_hash": "870574ed6e7e8aa5",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:42:35+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 7265,
+    "input_tokens": 2,
+    "output_tokens": 970,
+    "cache_write_tokens": 24272,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.1068722
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The board source gives 144 open roles on 2026-12-13."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The four distinct cited postings carry dates from 2026-10-16 to 2026-11-13, and each involves revenue-related work."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The quoted sentence and posting title match the full text of the revenue accounting posting."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "Both quoted phrases match the sales operations postings, and the priority is worded as a fair inference from them."
+   },
+   "E": {
+    "verdict": "overreaches",
+    "reason": "The titles, months and quotes match, but the cited sources show only two sales operations postings, not \"a few\"."
+   }
+  },
+  "verdict": "overreaches",
+  "needs_review": false
+ },
+ "cost_usd": 0.106872,
+ "ms": 7265
+}

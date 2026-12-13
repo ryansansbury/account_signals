@@ -1,0 +1,552 @@
+{
+ "account": "Dataiku",
+ "model": "claude-haiku",
+ "label": "Claude Haiku 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "d4d9cff3241fc128",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:25:52+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Dataiku had 29 open roles on its public job board on 2026-12-13. The US held 77% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s9dc2724b49",
+   "title": "Salesforce Administrator",
+   "excerpt": "Salesforce Administrator",
+   "posted": "2026-12-08",
+   "posting_id": "greenhouse:dataiku:6281521004",
+   "family": "crm"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "s84451b3c16",
+   "title": "Analytics Engineer",
+   "excerpt": "Analytics Engineer",
+   "posted": "2026-12-02",
+   "posting_id": "greenhouse:dataiku:6271324004",
+   "family": "analytics"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s97793f38da",
+   "title": "Business Development Representative",
+   "excerpt": "You'll open doors across the US, both with greenfield accounts and within our existing customers, spark interest in how AI can drive real business outcomes, and build a qualified pipeline with our Account Executives.",
+   "posted": "2026-11-23",
+   "posting_id": "greenhouse:dataiku:6266597004",
+   "family": "territory"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s29968117aa",
+   "title": "Salesforce Administrator",
+   "excerpt": "It is tightly connected to NetSuite, Dataiku DSS and Workato, so every change matters.",
+   "posted": "2026-12-08",
+   "posting_id": "greenhouse:dataiku:6281521004",
+   "family": "stack"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s2c4e778f84",
+   "title": "Sr Data Platform Engineer",
+   "excerpt": "The technical day-to-day will primarily be within the Data Platform built using Snowflake, Dataiku & GitHub.",
+   "posted": "2026-11-24",
+   "posting_id": "greenhouse:dataiku:6270038004",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s334cfd5bf2",
+   "title": "Salesforce Administrator",
+   "excerpt": "It is tightly connected to NetSuite, Dataiku DSS and Workato, so every change matters.",
+   "posted": "2026-12-08",
+   "posting_id": "greenhouse:dataiku:6281521004",
+   "family": "stack"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "s2e88d76167",
+   "title": "Enterprise Account Executive",
+   "excerpt": "Enterprise Account Executive",
+   "posted": "2026-12-11",
+   "posting_id": "greenhouse:dataiku:6288501004",
+   "family": "pace"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "s01bbe08112",
+   "title": "Strategic Account Executive",
+   "excerpt": "Strategic Account Executive",
+   "posted": "2026-12-10",
+   "posting_id": "greenhouse:dataiku:6288507004",
+   "family": "pace"
+  },
+  "9": {
+   "kind": "signal",
+   "sid": "s0d71363e67",
+   "title": "Sr Sales Engineer I (West)",
+   "excerpt": "Sr Sales Engineer I (West)",
+   "posted": "2026-12-10",
+   "posting_id": "greenhouse:dataiku:6275319004",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Three of the 29 open roles on the board are sales postings published in the last 30 days [0][7][8][9].\"}, {\"text\": \"A \\\"Business Development Representative\\\" posting published 2026-11-23 describes work \\\"across the US\\\" and building a \\\"qualified pipeline\\\" with \\\"Account Executives\\\" [3].\"}, {\"text\": \"A \\\"Salesforce Administrator\\\" posting published 2026-12-08 says \\\"It is tightly connected to NetSuite, Dataiku DSS and Workato, so every change matters\\\" [1][4][6].\"}], \"priority\": {\"text\": \"The account's likely priority is the revenue work these postings describe, such as sales hiring and a \\\"qualified pipeline\\\" with \\\"Account Executives\\\" [3][7][8][9] and CRM administration in a \\\"Salesforce Administrator\\\" role [1][4][6].\"}, \"questions\": [\"Which of the open sales roles is the one tied to the US territory?\", \"How is the Salesforce setup connected to NetSuite, Dataiku DSS and Workato today?\", \"How does the team plan to build its pipeline with its \\\"Account Executives\\\"?\"], \"unknowns\": [\"Team size and sales targets\", \"Whether these roles are new or replacements\", \"Who runs the Salesforce setup day to day\"], \"first_touch\": {\"subject\": \"Sales hiring and the Salesforce setup\", \"body\": \"Hi {first_name},\\n\\nI was reading the open roles on your job board. Your \\\"Business Development Representative\\\" posting from November talks about building a \\\"qualified pipeline\\\" with \\\"Account Executives\\\". Roles like \\\"Enterprise Account Executive\\\", \\\"Strategic Account Executive\\\", and \\\"Sr Sales Engineer I (West)\\\" are up now too. Your \\\"Salesforce Administrator\\\" posting from December says it is \\\"tightly connected to NetSuite, Dataiku DSS and Workato, so every change matters\\\".\\n\\nWhich of these roles does your team expect to fill first?\\n\\n{sender_name}\", \"cites\": [1, 3, 4, 7, 8, 9]}}",
+   "meta": {
+    "ms": 36752,
+    "input_tokens": 2,
+    "output_tokens": 8828,
+    "cache_write_tokens": 7271,
+    "cache_read_tokens": 1546,
+    "model": "claude-haiku-5-5",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.00588386
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Three of the 29 open roles on the board are sales postings published in the last 30 days [0][7][8][9]."
+     },
+     {
+      "text": "A \"Business Development Representative\" posting published 2026-11-23 describes work \"across the US\" and building a \"qualified pipeline\" with \"Account Executives\" [3]."
+     },
+     {
+      "text": "A \"Salesforce Administrator\" posting published 2026-12-08 says \"It is tightly connected to NetSuite, Dataiku DSS and Workato, so every change matters\" [1][4][6]."
+     }
+    ],
+    "priority": {
+     "text": "The account's likely priority is the revenue work these postings describe, such as sales hiring and a \"qualified pipeline\" with \"Account Executives\" [3][7][8][9] and CRM administration in a \"Salesforce Administrator\" role [1][4][6]."
+    },
+    "questions": [
+     "Which of the open sales roles is the one tied to the US territory?",
+     "How is the Salesforce setup connected to NetSuite, Dataiku DSS and Workato today?",
+     "How does the team plan to build its pipeline with its \"Account Executives\"?"
+    ],
+    "unknowns": [
+     "Team size and sales targets",
+     "Whether these roles are new or replacements",
+     "Who runs the Salesforce setup day to day"
+    ],
+    "first_touch": {
+     "subject": "Sales hiring and the Salesforce setup",
+     "body": "Hi {first_name},\n\nI was reading the open roles on your job board. Your \"Business Development Representative\" posting from November talks about building a \"qualified pipeline\" with \"Account Executives\". Roles like \"Enterprise Account Executive\", \"Strategic Account Executive\", and \"Sr Sales Engineer I (West)\" are up now too. Your \"Salesforce Administrator\" posting from December says it is \"tightly connected to NetSuite, Dataiku DSS and Workato, so every change matters\".\n\nWhich of these roles does your team expect to fill first?\n\n{sender_name}",
+     "cites": [
+      1,
+      3,
+      4,
+      7,
+      8,
+      9
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Three of the 29 open roles on the board are sales postings published in the last 30 days [0][7][8][9].",
+      "cites": [
+       0,
+       7,
+       8,
+       9
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "A \"Business Development Representative\" posting published 2026-11-23 describes work \"across the US\" and building a \"qualified pipeline\" with \"Account Executives\" [3].",
+      "cites": [
+       3
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "A \"Salesforce Administrator\" posting published 2026-12-08 says \"It is tightly connected to NetSuite, Dataiku DSS and Workato, so every change matters\" [1][4][6].",
+      "cites": [
+       1,
+       4,
+       6
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The account's likely priority is the revenue work these postings describe, such as sales hiring and a \"qualified pipeline\" with \"Account Executives\" [3][7][8][9] and CRM administration in a \"Salesforce Administrator\" role [1][4][6].",
+      "cites": [
+       3,
+       7,
+       8,
+       9,
+       1,
+       4,
+       6
+      ],
+      "problems": [
+       "writing: one comma that reads as a pause"
+      ]
+     },
+     {
+      "field": "question",
+      "text": "Which of the open sales roles is the one tied to the US territory?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How is the Salesforce setup connected to NetSuite, Dataiku DSS and Workato today?",
+      "cites": [],
+      "problems": [
+       "writing: one comma that reads as a pause"
+      ]
+     },
+     {
+      "field": "question",
+      "text": "How does the team plan to build its pipeline with its \"Account Executives\"?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Team size and sales targets",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether these roles are new or replacements",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Who runs the Salesforce setup day to day",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI was reading the open roles on your job board. Your \"Business Development Representative\" posting from November talks about building a \"qualified pipeline\" with \"Account Executives\". Roles like \"Enterprise Account Executive\", \"Strategic Account Executive\", and \"Sr Sales Engineer I (West)\" are up now too. Your \"Salesforce Administrator\" posting from December says it is \"tightly connected to NetSuite, Dataiku DSS and Workato, so every change matters\".\n\nWhich of these roles does your team expect to fill first?\n\n{sender_name}",
+      "cites": [
+       1,
+       3,
+       4,
+       7,
+       8,
+       9
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": false
+   }
+  },
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Three of the 29 open roles on the board are sales postings published in the last 30 days [0][7][8][9].\"}, {\"text\": \"A \\\"Business Development Representative\\\" posting published 2026-11-23 describes work \\\"across the US\\\" and building a \\\"qualified pipeline\\\" with \\\"Account Executives\\\" [3].\"}, {\"text\": \"A \\\"Salesforce Administrator\\\" posting published 2026-12-08 says \\\"It is tightly connected to NetSuite, Dataiku DSS and Workato, so every change matters\\\" [1][4][6].\"}], \"priority\": {\"text\": \"The account's likely priority is revenue work such as sales hiring, a \\\"qualified pipeline\\\" with \\\"Account Executives\\\" [3][7][8][9], and CRM administration in a \\\"Salesforce Administrator\\\" role [1][4][6].\"}, \"questions\": [\"Which of the open sales roles is the one tied to the US territory?\", \"How does the team's Salesforce setup work with NetSuite and Workato today?\", \"How does the team plan to build its pipeline with its \\\"Account Executives\\\"?\"], \"unknowns\": [\"Team size and sales targets\", \"Whether these roles are new or replacements\", \"Who runs the Salesforce setup day to day\"], \"first_touch\": {\"subject\": \"Sales hiring and the Salesforce setup\", \"body\": \"Hi {first_name},\\n\\nI was reading the open roles on your job board. Your \\\"Business Development Representative\\\" posting from November talks about building a \\\"qualified pipeline\\\" with \\\"Account Executives\\\". Roles like \\\"Enterprise Account Executive\\\", \\\"Strategic Account Executive\\\", and \\\"Sr Sales Engineer I (West)\\\" are up now too. Your \\\"Salesforce Administrator\\\" posting from December says it is \\\"tightly connected to NetSuite, Dataiku DSS and Workato, so every change matters\\\".\\n\\nWhich of these roles does your team expect to fill first?\\n\\n{sender_name}\", \"cites\": [1, 3, 4, 7, 8, 9]}}",
+   "meta": {
+    "ms": 17648,
+    "input_tokens": 2,
+    "output_tokens": 4180,
+    "cache_write_tokens": 8123,
+    "cache_read_tokens": 1546,
+    "model": "claude-haiku-5-5",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.00373026
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Three of the 29 open roles on the board are sales postings published in the last 30 days [0][7][8][9]."
+     },
+     {
+      "text": "A \"Business Development Representative\" posting published 2026-11-23 describes work \"across the US\" and building a \"qualified pipeline\" with \"Account Executives\" [3]."
+     },
+     {
+      "text": "A \"Salesforce Administrator\" posting published 2026-12-08 says \"It is tightly connected to NetSuite, Dataiku DSS and Workato, so every change matters\" [1][4][6]."
+     }
+    ],
+    "priority": {
+     "text": "The account's likely priority is revenue work such as sales hiring, a \"qualified pipeline\" with \"Account Executives\" [3][7][8][9], and CRM administration in a \"Salesforce Administrator\" role [1][4][6]."
+    },
+    "questions": [
+     "Which of the open sales roles is the one tied to the US territory?",
+     "How does the team's Salesforce setup work with NetSuite and Workato today?",
+     "How does the team plan to build its pipeline with its \"Account Executives\"?"
+    ],
+    "unknowns": [
+     "Team size and sales targets",
+     "Whether these roles are new or replacements",
+     "Who runs the Salesforce setup day to day"
+    ],
+    "first_touch": {
+     "subject": "Sales hiring and the Salesforce setup",
+     "body": "Hi {first_name},\n\nI was reading the open roles on your job board. Your \"Business Development Representative\" posting from November talks about building a \"qualified pipeline\" with \"Account Executives\". Roles like \"Enterprise Account Executive\", \"Strategic Account Executive\", and \"Sr Sales Engineer I (West)\" are up now too. Your \"Salesforce Administrator\" posting from December says it is \"tightly connected to NetSuite, Dataiku DSS and Workato, so every change matters\".\n\nWhich of these roles does your team expect to fill first?\n\n{sender_name}",
+     "cites": [
+      1,
+      3,
+      4,
+      7,
+      8,
+      9
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Three of the 29 open roles on the board are sales postings published in the last 30 days [0][7][8][9].",
+      "cites": [
+       0,
+       7,
+       8,
+       9
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "A \"Business Development Representative\" posting published 2026-11-23 describes work \"across the US\" and building a \"qualified pipeline\" with \"Account Executives\" [3].",
+      "cites": [
+       3
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "A \"Salesforce Administrator\" posting published 2026-12-08 says \"It is tightly connected to NetSuite, Dataiku DSS and Workato, so every change matters\" [1][4][6].",
+      "cites": [
+       1,
+       4,
+       6
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The account's likely priority is revenue work such as sales hiring, a \"qualified pipeline\" with \"Account Executives\" [3][7][8][9], and CRM administration in a \"Salesforce Administrator\" role [1][4][6].",
+      "cites": [
+       3,
+       7,
+       8,
+       9,
+       1,
+       4,
+       6
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Which of the open sales roles is the one tied to the US territory?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How does the team's Salesforce setup work with NetSuite and Workato today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How does the team plan to build its pipeline with its \"Account Executives\"?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Team size and sales targets",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether these roles are new or replacements",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Who runs the Salesforce setup day to day",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI was reading the open roles on your job board. Your \"Business Development Representative\" posting from November talks about building a \"qualified pipeline\" with \"Account Executives\". Roles like \"Enterprise Account Executive\", \"Strategic Account Executive\", and \"Sr Sales Engineer I (West)\" are up now too. Your \"Salesforce Administrator\" posting from December says it is \"tightly connected to NetSuite, Dataiku DSS and Workato, so every change matters\".\n\nWhich of these roles does your team expect to fill first?\n\n{sender_name}",
+      "cites": [
+       1,
+       3,
+       4,
+       7,
+       8,
+       9
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "Three of the 29 open roles on the board are sales postings published in the last 30 days [0][7][8][9]."
+    },
+    {
+     "text": "A \"Business Development Representative\" posting published 2026-11-23 describes work \"across the US\" and building a \"qualified pipeline\" with \"Account Executives\" [3]."
+    },
+    {
+     "text": "A \"Salesforce Administrator\" posting published 2026-12-08 says \"It is tightly connected to NetSuite, Dataiku DSS and Workato, so every change matters\" [1][4][6]."
+    }
+   ],
+   "priority": {
+    "text": "The account's likely priority is revenue work such as sales hiring, a \"qualified pipeline\" with \"Account Executives\" [3][7][8][9], and CRM administration in a \"Salesforce Administrator\" role [1][4][6]."
+   },
+   "questions": [
+    "Which of the open sales roles is the one tied to the US territory?",
+    "How does the team's Salesforce setup work with NetSuite and Workato today?",
+    "How does the team plan to build its pipeline with its \"Account Executives\"?"
+   ],
+   "unknowns": [
+    "Team size and sales targets",
+    "Whether these roles are new or replacements",
+    "Who runs the Salesforce setup day to day"
+   ],
+   "first_touch": {
+    "subject": "Sales hiring and the Salesforce setup",
+    "body": "Hi {first_name},\n\nI was reading the open roles on your job board. Your \"Business Development Representative\" posting from November talks about building a \"qualified pipeline\" with \"Account Executives\". Roles like \"Enterprise Account Executive\", \"Strategic Account Executive\", and \"Sr Sales Engineer I (West)\" are up now too. Your \"Salesforce Administrator\" posting from December says it is \"tightly connected to NetSuite, Dataiku DSS and Workato, so every change matters\".\n\nWhich of these roles does your team expect to fill first?\n\n{sender_name}",
+    "cites": [
+     1,
+     3,
+     4,
+     7,
+     8,
+     9
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "Three of the 29 open roles on the board are sales postings published in the last 30 days [0][7][8][9].",
+     "cites": [
+      0,
+      7,
+      8,
+      9
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "A \"Business Development Representative\" posting published 2026-11-23 describes work \"across the US\" and building a \"qualified pipeline\" with \"Account Executives\" [3].",
+     "cites": [
+      3
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "A \"Salesforce Administrator\" posting published 2026-12-08 says \"It is tightly connected to NetSuite, Dataiku DSS and Workato, so every change matters\" [1][4][6].",
+     "cites": [
+      1,
+      4,
+      6
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The account's likely priority is revenue work such as sales hiring, a \"qualified pipeline\" with \"Account Executives\" [3][7][8][9], and CRM administration in a \"Salesforce Administrator\" role [1][4][6].",
+     "cites": [
+      3,
+      7,
+      8,
+      9,
+      1,
+      4,
+      6
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Which of the open sales roles is the one tied to the US territory?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How does the team's Salesforce setup work with NetSuite and Workato today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How does the team plan to build its pipeline with its \"Account Executives\"?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Team size and sales targets",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Whether these roles are new or replacements",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Who runs the Salesforce setup day to day",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI was reading the open roles on your job board. Your \"Business Development Representative\" posting from November talks about building a \"qualified pipeline\" with \"Account Executives\". Roles like \"Enterprise Account Executive\", \"Strategic Account Executive\", and \"Sr Sales Engineer I (West)\" are up now too. Your \"Salesforce Administrator\" posting from December says it is \"tightly connected to NetSuite, Dataiku DSS and Workato, so every change matters\".\n\nWhich of these roles does your team expect to fill first?\n\n{sender_name}",
+     "cites": [
+      1,
+      3,
+      4,
+      7,
+      8,
+      9
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": true,
+  "needs_review": false
+ },
+ "cost_usd": 0.009614,
+ "ms": 54400
+}

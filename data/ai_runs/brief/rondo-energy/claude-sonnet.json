@@ -1,0 +1,304 @@
+{
+ "account": "Rondo Energy",
+ "model": "claude-sonnet",
+ "label": "Claude Sonnet 5.5",
+ "split": "dev",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "c1ec6aa267a5abcb",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T16:57:56+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Rondo Energy had 12 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was Alameda, CA. The US held 58% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s5dde86afef",
+   "title": "People Operations & Mobility Specialist",
+   "excerpt": "Support entity setups and p rovider -to-entity transitions as Rondo expands into new countries.",
+   "posted": "2026-10-29",
+   "posting_id": "greenhouse:rondoenergy:4725911006",
+   "family": "territory"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "s5c5f6ce3c9",
+   "title": "Director of Sales and Business Development, Middle East",
+   "excerpt": "You will support the region's flagship industrial and NOC pursuits, and you will take the lead on your own accounts, primarily in the power sector, where Rondo's power-to-power storage and power generation applications open a new market.",
+   "posted": "2026-10-01",
+   "posting_id": "greenhouse:rondoenergy:4718583006",
+   "family": "territory"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Rondo Energy published a posting for a \\\"Director of Sales and Business Development, Middle East\\\" on 2026-10-01 [2].\"}, {\"text\": \"The posting says \\\"you will take the lead on your own accounts, primarily in the power sector\\\" [2].\"}, {\"text\": \"A \\\"People Operations & Mobility Specialist\\\" posting dated 2026-10-29 includes support for entity setups \\\"as Rondo expands into new countries\\\" [1].\"}], \"priority\": {\"text\": \"The likely revenue priority is selling in the Middle East to support \\\"the region's flagship industrial and NOC pursuits\\\" and to lead \\\"your own accounts, primarily in the power sector\\\" [2].\"}, \"questions\": [\"How are you organizing the Middle East pursuits and accounts today?\", \"What would you like to see in your Middle East pipeline reporting over the coming year?\", \"How do you expect sales work to change as Rondo expands into new countries?\"], \"unknowns\": [\"Whether the Middle East sales role is filled\", \"Which CRM the sales team uses\", \"Who owns forecasting and pipeline reporting\", \"Size of the Middle East sales team\"], \"first_touch\": {\"subject\": \"Your Middle East sales posting\", \"body\": \"Hi {first_name},\\n\\nI saw your posting for a \\\"Director of Sales and Business Development, Middle East\\\" that went up in October. It describes support for \\\"the region's flagship industrial and NOC pursuits\\\" and a lead on \\\"your own accounts, primarily in the power sector\\\".\\n\\nWe help sales teams with CRM cleanup, pipeline reporting, and territory planning.\\n\\nHow are you keeping track of those pursuits today?\\n\\n{sender_name}\", \"cites\": [2]}}",
+   "meta": {
+    "ms": 12522,
+    "input_tokens": 2,
+    "output_tokens": 1725,
+    "cache_write_tokens": 6916,
+    "cache_read_tokens": 1545,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.0450725
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Rondo Energy published a posting for a \"Director of Sales and Business Development, Middle East\" on 2026-10-01 [2]."
+     },
+     {
+      "text": "The posting says \"you will take the lead on your own accounts, primarily in the power sector\" [2]."
+     },
+     {
+      "text": "A \"People Operations & Mobility Specialist\" posting dated 2026-10-29 includes support for entity setups \"as Rondo expands into new countries\" [1]."
+     }
+    ],
+    "priority": {
+     "text": "The likely revenue priority is selling in the Middle East to support \"the region's flagship industrial and NOC pursuits\" and to lead \"your own accounts, primarily in the power sector\" [2]."
+    },
+    "questions": [
+     "How are you organizing the Middle East pursuits and accounts today?",
+     "What would you like to see in your Middle East pipeline reporting over the coming year?",
+     "How do you expect sales work to change as Rondo expands into new countries?"
+    ],
+    "unknowns": [
+     "Whether the Middle East sales role is filled",
+     "Which CRM the sales team uses",
+     "Who owns forecasting and pipeline reporting",
+     "Size of the Middle East sales team"
+    ],
+    "first_touch": {
+     "subject": "Your Middle East sales posting",
+     "body": "Hi {first_name},\n\nI saw your posting for a \"Director of Sales and Business Development, Middle East\" that went up in October. It describes support for \"the region's flagship industrial and NOC pursuits\" and a lead on \"your own accounts, primarily in the power sector\".\n\nWe help sales teams with CRM cleanup, pipeline reporting, and territory planning.\n\nHow are you keeping track of those pursuits today?\n\n{sender_name}",
+     "cites": [
+      2
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Rondo Energy published a posting for a \"Director of Sales and Business Development, Middle East\" on 2026-10-01 [2].",
+      "cites": [
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The posting says \"you will take the lead on your own accounts, primarily in the power sector\" [2].",
+      "cites": [
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "A \"People Operations & Mobility Specialist\" posting dated 2026-10-29 includes support for entity setups \"as Rondo expands into new countries\" [1].",
+      "cites": [
+       1
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The likely revenue priority is selling in the Middle East to support \"the region's flagship industrial and NOC pursuits\" and to lead \"your own accounts, primarily in the power sector\" [2].",
+      "cites": [
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How are you organizing the Middle East pursuits and accounts today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What would you like to see in your Middle East pipeline reporting over the coming year?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How do you expect sales work to change as Rondo expands into new countries?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether the Middle East sales role is filled",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Which CRM the sales team uses",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Who owns forecasting and pipeline reporting",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Size of the Middle East sales team",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw your posting for a \"Director of Sales and Business Development, Middle East\" that went up in October. It describes support for \"the region's flagship industrial and NOC pursuits\" and a lead on \"your own accounts, primarily in the power sector\".\n\nWe help sales teams with CRM cleanup, pipeline reporting, and territory planning.\n\nHow are you keeping track of those pursuits today?\n\n{sender_name}",
+      "cites": [
+       2
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "Rondo Energy published a posting for a \"Director of Sales and Business Development, Middle East\" on 2026-10-01 [2]."
+    },
+    {
+     "text": "The posting says \"you will take the lead on your own accounts, primarily in the power sector\" [2]."
+    },
+    {
+     "text": "A \"People Operations & Mobility Specialist\" posting dated 2026-10-29 includes support for entity setups \"as Rondo expands into new countries\" [1]."
+    }
+   ],
+   "priority": {
+    "text": "The likely revenue priority is selling in the Middle East to support \"the region's flagship industrial and NOC pursuits\" and to lead \"your own accounts, primarily in the power sector\" [2]."
+   },
+   "questions": [
+    "How are you organizing the Middle East pursuits and accounts today?",
+    "What would you like to see in your Middle East pipeline reporting over the coming year?",
+    "How do you expect sales work to change as Rondo expands into new countries?"
+   ],
+   "unknowns": [
+    "Whether the Middle East sales role is filled",
+    "Which CRM the sales team uses",
+    "Who owns forecasting and pipeline reporting",
+    "Size of the Middle East sales team"
+   ],
+   "first_touch": {
+    "subject": "Your Middle East sales posting",
+    "body": "Hi {first_name},\n\nI saw your posting for a \"Director of Sales and Business Development, Middle East\" that went up in October. It describes support for \"the region's flagship industrial and NOC pursuits\" and a lead on \"your own accounts, primarily in the power sector\".\n\nWe help sales teams with CRM cleanup, pipeline reporting, and territory planning.\n\nHow are you keeping track of those pursuits today?\n\n{sender_name}",
+    "cites": [
+     2
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "Rondo Energy published a posting for a \"Director of Sales and Business Development, Middle East\" on 2026-10-01 [2].",
+     "cites": [
+      2
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The posting says \"you will take the lead on your own accounts, primarily in the power sector\" [2].",
+     "cites": [
+      2
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "A \"People Operations & Mobility Specialist\" posting dated 2026-10-29 includes support for entity setups \"as Rondo expands into new countries\" [1].",
+     "cites": [
+      1
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The likely revenue priority is selling in the Middle East to support \"the region's flagship industrial and NOC pursuits\" and to lead \"your own accounts, primarily in the power sector\" [2].",
+     "cites": [
+      2
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How are you organizing the Middle East pursuits and accounts today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What would you like to see in your Middle East pipeline reporting over the coming year?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How do you expect sales work to change as Rondo expands into new countries?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Whether the Middle East sales role is filled",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Which CRM the sales team uses",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Who owns forecasting and pipeline reporting",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Size of the Middle East sales team",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI saw your posting for a \"Director of Sales and Business Development, Middle East\" that went up in October. It describes support for \"the region's flagship industrial and NOC pursuits\" and a lead on \"your own accounts, primarily in the power sector\".\n\nWe help sales teams with CRM cleanup, pipeline reporting, and territory planning.\n\nHow are you keeping track of those pursuits today?\n\n{sender_name}",
+     "cites": [
+      2
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.045073,
+ "ms": 12522
+}

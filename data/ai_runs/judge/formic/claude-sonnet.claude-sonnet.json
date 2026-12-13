@@ -1,0 +1,61 @@
+{
+ "account": "Formic",
+ "split": "briefs",
+ "brief_model": "claude-sonnet",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "e6a38aeeef8349f1",
+ "input_hash": "fb7728b11f66178e",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:39:01+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 5986,
+    "input_tokens": 2,
+    "output_tokens": 862,
+    "cache_write_tokens": 33662,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.14335219999999999
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-11-18 date and the quoted phrase all match the Head of Sales posting."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-10-30 date and the quoted requirement match the Automation Sales Manager posting."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The GTM Engineer title and the 2026-07-27 date match the source."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "A sales priority is a fair reading of the Head of Sales posting, which covers forecasting and CRM discipline and contains the quoted phrase."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "Both titles, both months and both quotes match the cited postings."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.143352,
+ "ms": 5986
+}

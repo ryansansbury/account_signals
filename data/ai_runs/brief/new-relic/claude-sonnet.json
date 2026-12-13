@@ -1,0 +1,392 @@
+{
+ "account": "New Relic",
+ "model": "claude-sonnet",
+ "label": "Claude Sonnet 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "c08d1baa088b8dac",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:14:11+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "New Relic had 41 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was Portland, OR. The US held 34% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "se7e82f6165",
+   "title": "Senior Salesforce Developer, Service Cloud",
+   "excerpt": "Senior Salesforce Developer, Service Cloud",
+   "posted": "2026-12-09",
+   "posting_id": "greenhouse:newrelic:5484599008",
+   "family": "crm"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "s57e3ec6436",
+   "title": "Revenue Operations Manager",
+   "excerpt": "Revenue Operations Manager",
+   "posted": "2026-11-16",
+   "posting_id": "greenhouse:newrelic:5469526008",
+   "family": "revops"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "sc361e861bb",
+   "title": "Revenue Operations Manager",
+   "excerpt": "Obsesses over scalable design, territory strategy, and revenue forecasting.",
+   "posted": "2026-11-16",
+   "posting_id": "greenhouse:newrelic:5469526008",
+   "family": "forecasting"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "sc355664943",
+   "title": "Senior Revenue Operations Manager- Order To Cash",
+   "excerpt": "Senior Revenue Operations Manager- Order To Cash",
+   "posted": "2026-10-22",
+   "posting_id": "greenhouse:newrelic:5430127008",
+   "family": "revops"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s2992006c89",
+   "title": "Director, Field Marketing - Americas",
+   "excerpt": "You have rich experience in managing field marketing teams, in B2B enterprise Software as a Service (SaaS) and account based marketing (ABM) and solution led selling, as well as a good understanding of Salesforce CRM and Marketo Marketing Automation platforms.",
+   "posted": "2026-08-03",
+   "posting_id": "greenhouse:newrelic:5368778008",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s458f975649",
+   "title": "Revenue Operations Manager",
+   "excerpt": "You will transition from being the first line of support to the strategic visionary, guiding our field teams, defining our data governance, owning the roadmap for our tech stack (Salesforce, 6sense, LinkedIn Sales Navigator, Salesloft, etc.).",
+   "posted": "2026-11-16",
+   "posting_id": "greenhouse:newrelic:5469526008",
+   "family": "stack"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "s49d314bea1",
+   "title": "Revenue Operations Manager",
+   "excerpt": "You will transition from being the first line of support to the strategic visionary, guiding our field teams, defining our data governance, owning the roadmap for our tech stack (Salesforce, 6sense, LinkedIn Sales Navigator, Salesloft, etc.).",
+   "posted": "2026-11-16",
+   "posting_id": "greenhouse:newrelic:5469526008",
+   "family": "stack"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "s8800a8e7b2",
+   "title": "Manager, GTM Planning, Systems & Automation",
+   "excerpt": "Manager, GTM Planning, Systems & Automation",
+   "posted": "2026-12-10",
+   "posting_id": "greenhouse:newrelic:5506721008",
+   "family": "pace"
+  },
+  "9": {
+   "kind": "signal",
+   "sid": "s4684e7228a",
+   "title": "Account Executive - Enterprise Sales",
+   "excerpt": "Account Executive - Enterprise Sales",
+   "posted": "2026-12-01",
+   "posting_id": "greenhouse:newrelic:5497331008",
+   "family": "pace"
+  },
+  "10": {
+   "kind": "signal",
+   "sid": "se40eac4b1a",
+   "title": "Account Executive - Enterprise Sales",
+   "excerpt": "Account Executive - Enterprise Sales",
+   "posted": "2026-12-01",
+   "posting_id": "greenhouse:newrelic:5497332008",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"The \\\"Revenue Operations Manager\\\" posting published 2026-11-16 describes \\\"owning the roadmap for our tech stack (Salesforce, 6sense, LinkedIn Sales Navigator, Salesloft, etc.)\\\" [6].\"}, {\"text\": \"The same posting says the role \\\"Obsesses over scalable design, territory strategy, and revenue forecasting\\\" [3].\"}, {\"text\": \"\\\"Manager, GTM Planning, Systems & Automation\\\" was published 2026-12-10, and \\\"Senior Revenue Operations Manager- Order To Cash\\\" was published 2026-10-22 [8][4].\"}], \"priority\": {\"text\": \"The likely priority is revenue operations work on \\\"territory strategy\\\", \\\"revenue forecasting\\\", \\\"defining our data governance\\\", and \\\"owning the roadmap for our tech stack\\\" [3][6].\", \"cites\": [3, 6]}, \"questions\": [\"How do you approach \\\"territory strategy\\\" and \\\"revenue forecasting\\\" today?\", \"What would you like the roadmap for your tech stack to cover first?\", \"What will the \\\"Senior Revenue Operations Manager- Order To Cash\\\" role take on first?\"], \"unknowns\": [\"How forecasting works today\", \"Timeline for the tech stack roadmap\", \"Budget for outside help\", \"Who makes the buying decision\"], \"first_touch\": {\"subject\": \"Your \\\"Revenue Operations Manager\\\" posting\", \"body\": \"Hi {first_name},\\n\\nI saw your \\\"Revenue Operations Manager\\\" posting from November. It mentions \\\"owning the roadmap for our tech stack\\\" and says the role \\\"Obsesses over scalable design, territory strategy, and revenue forecasting\\\".\\n\\nWe work on revenue operations services such as forecasting and territory planning.\\n\\nWhich of those areas is highest on your list right now?\\n\\n{sender_name}\", \"cites\": [3, 6]}}",
+   "meta": {
+    "ms": 15330,
+    "input_tokens": 2,
+    "output_tokens": 2239,
+    "cache_write_tokens": 7472,
+    "cache_read_tokens": 1545,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.0524365
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "The \"Revenue Operations Manager\" posting published 2026-11-16 describes \"owning the roadmap for our tech stack (Salesforce, 6sense, LinkedIn Sales Navigator, Salesloft, etc.)\" [6]."
+     },
+     {
+      "text": "The same posting says the role \"Obsesses over scalable design, territory strategy, and revenue forecasting\" [3]."
+     },
+     {
+      "text": "\"Manager, GTM Planning, Systems & Automation\" was published 2026-12-10, and \"Senior Revenue Operations Manager- Order To Cash\" was published 2026-10-22 [8][4]."
+     }
+    ],
+    "priority": {
+     "text": "The likely priority is revenue operations work on \"territory strategy\", \"revenue forecasting\", \"defining our data governance\", and \"owning the roadmap for our tech stack\" [3][6].",
+     "cites": [
+      3,
+      6
+     ]
+    },
+    "questions": [
+     "How do you approach \"territory strategy\" and \"revenue forecasting\" today?",
+     "What would you like the roadmap for your tech stack to cover first?",
+     "What will the \"Senior Revenue Operations Manager- Order To Cash\" role take on first?"
+    ],
+    "unknowns": [
+     "How forecasting works today",
+     "Timeline for the tech stack roadmap",
+     "Budget for outside help",
+     "Who makes the buying decision"
+    ],
+    "first_touch": {
+     "subject": "Your \"Revenue Operations Manager\" posting",
+     "body": "Hi {first_name},\n\nI saw your \"Revenue Operations Manager\" posting from November. It mentions \"owning the roadmap for our tech stack\" and says the role \"Obsesses over scalable design, territory strategy, and revenue forecasting\".\n\nWe work on revenue operations services such as forecasting and territory planning.\n\nWhich of those areas is highest on your list right now?\n\n{sender_name}",
+     "cites": [
+      3,
+      6
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "The \"Revenue Operations Manager\" posting published 2026-11-16 describes \"owning the roadmap for our tech stack (Salesforce, 6sense, LinkedIn Sales Navigator, Salesloft, etc.)\" [6].",
+      "cites": [
+       6
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The same posting says the role \"Obsesses over scalable design, territory strategy, and revenue forecasting\" [3].",
+      "cites": [
+       3
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "\"Manager, GTM Planning, Systems & Automation\" was published 2026-12-10, and \"Senior Revenue Operations Manager- Order To Cash\" was published 2026-10-22 [8][4].",
+      "cites": [
+       8,
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The likely priority is revenue operations work on \"territory strategy\", \"revenue forecasting\", \"defining our data governance\", and \"owning the roadmap for our tech stack\" [3][6].",
+      "cites": [
+       3,
+       6
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How do you approach \"territory strategy\" and \"revenue forecasting\" today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What would you like the roadmap for your tech stack to cover first?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What will the \"Senior Revenue Operations Manager- Order To Cash\" role take on first?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "How forecasting works today",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Timeline for the tech stack roadmap",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Budget for outside help",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Who makes the buying decision",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw your \"Revenue Operations Manager\" posting from November. It mentions \"owning the roadmap for our tech stack\" and says the role \"Obsesses over scalable design, territory strategy, and revenue forecasting\".\n\nWe work on revenue operations services such as forecasting and territory planning.\n\nWhich of those areas is highest on your list right now?\n\n{sender_name}",
+      "cites": [
+       3,
+       6
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "The \"Revenue Operations Manager\" posting published 2026-11-16 describes \"owning the roadmap for our tech stack (Salesforce, 6sense, LinkedIn Sales Navigator, Salesloft, etc.)\" [6]."
+    },
+    {
+     "text": "The same posting says the role \"Obsesses over scalable design, territory strategy, and revenue forecasting\" [3]."
+    },
+    {
+     "text": "\"Manager, GTM Planning, Systems & Automation\" was published 2026-12-10, and \"Senior Revenue Operations Manager- Order To Cash\" was published 2026-10-22 [8][4]."
+    }
+   ],
+   "priority": {
+    "text": "The likely priority is revenue operations work on \"territory strategy\", \"revenue forecasting\", \"defining our data governance\", and \"owning the roadmap for our tech stack\" [3][6].",
+    "cites": [
+     3,
+     6
+    ]
+   },
+   "questions": [
+    "How do you approach \"territory strategy\" and \"revenue forecasting\" today?",
+    "What would you like the roadmap for your tech stack to cover first?",
+    "What will the \"Senior Revenue Operations Manager- Order To Cash\" role take on first?"
+   ],
+   "unknowns": [
+    "How forecasting works today",
+    "Timeline for the tech stack roadmap",
+    "Budget for outside help",
+    "Who makes the buying decision"
+   ],
+   "first_touch": {
+    "subject": "Your \"Revenue Operations Manager\" posting",
+    "body": "Hi {first_name},\n\nI saw your \"Revenue Operations Manager\" posting from November. It mentions \"owning the roadmap for our tech stack\" and says the role \"Obsesses over scalable design, territory strategy, and revenue forecasting\".\n\nWe work on revenue operations services such as forecasting and territory planning.\n\nWhich of those areas is highest on your list right now?\n\n{sender_name}",
+    "cites": [
+     3,
+     6
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "The \"Revenue Operations Manager\" posting published 2026-11-16 describes \"owning the roadmap for our tech stack (Salesforce, 6sense, LinkedIn Sales Navigator, Salesloft, etc.)\" [6].",
+     "cites": [
+      6
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The same posting says the role \"Obsesses over scalable design, territory strategy, and revenue forecasting\" [3].",
+     "cites": [
+      3
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "\"Manager, GTM Planning, Systems & Automation\" was published 2026-12-10, and \"Senior Revenue Operations Manager- Order To Cash\" was published 2026-10-22 [8][4].",
+     "cites": [
+      8,
+      4
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The likely priority is revenue operations work on \"territory strategy\", \"revenue forecasting\", \"defining our data governance\", and \"owning the roadmap for our tech stack\" [3][6].",
+     "cites": [
+      3,
+      6
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How do you approach \"territory strategy\" and \"revenue forecasting\" today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What would you like the roadmap for your tech stack to cover first?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What will the \"Senior Revenue Operations Manager- Order To Cash\" role take on first?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "How forecasting works today",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Timeline for the tech stack roadmap",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Budget for outside help",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Who makes the buying decision",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI saw your \"Revenue Operations Manager\" posting from November. It mentions \"owning the roadmap for our tech stack\" and says the role \"Obsesses over scalable design, territory strategy, and revenue forecasting\".\n\nWe work on revenue operations services such as forecasting and territory planning.\n\nWhich of those areas is highest on your list right now?\n\n{sender_name}",
+     "cites": [
+      3,
+      6
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.052436,
+ "ms": 15330
+}

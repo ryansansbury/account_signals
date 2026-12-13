@@ -1,0 +1,61 @@
+{
+ "account": "New Relic",
+ "split": "briefs",
+ "brief_model": "claude-opus",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "c08d1baa088b8dac",
+ "input_hash": "97aa65319de94383",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:40:51+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 7605,
+    "input_tokens": 2,
+    "output_tokens": 1000,
+    "cache_write_tokens": 22608,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.1005162
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-11-16 date and the quoted line all match the posting."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The quoted tech stack wording and the tools listed match the same posting word for word."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The GTM role dated 2026-12-10 and the two Account Executive roles dated 2026-12-01 all fall within 14 days of the read date."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "The quoted phrases are in the Revenue Operations Manager posting, and the hedged inference is limited to that role."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The quotes, tools, role titles, count of Account Executive roles and November and December dates match the cited postings."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.100516,
+ "ms": 7605
+}

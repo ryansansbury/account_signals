@@ -1,0 +1,61 @@
+{
+ "account": "Omada Health",
+ "split": "briefs",
+ "brief_model": "claude-haiku",
+ "judge": "claude-opus",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "b18b48cf6baad15d",
+ "input_hash": "c9cc3bce891382d5",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Opus 5.5",
+ "recorded_at": "2026-12-13T17:40:54+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 5041,
+    "input_tokens": 2,
+    "output_tokens": 580,
+    "cache_write_tokens": 35907,
+    "cache_read_tokens": 803,
+    "model": "claude-opus-5-5",
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.29902460000000003
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "Source [0] gives 27 open roles on 2026-12-13."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "Source [0] says the US held 100% of the roles that named a place."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "Both titles and their dates of 2026-11-11 and 2026-08-25 match sources [1] and [2]."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "The revenue role titles in [1] and [2] and the exact Salesforce quote in [4] fairly support a likely focus on revenue work."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The three titles match [2], [8] and [9], with dates in August (2026-08-25) and November (2026-11-23, 2026-11-18)."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.299025,
+ "ms": 5041
+}

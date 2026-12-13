@@ -1,0 +1,61 @@
+{
+ "account": "Lightmatter",
+ "split": "briefs",
+ "brief_model": "claude-haiku",
+ "judge": "claude-opus",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "1a025417b739ce67",
+ "input_hash": "f26d95d904756bb8",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Opus 5.5",
+ "recorded_at": "2026-12-13T17:39:14+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 5008,
+    "input_tokens": 2,
+    "output_tokens": 569,
+    "cache_write_tokens": 15989,
+    "cache_read_tokens": 803,
+    "model": "claude-opus-5-5",
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.1394606
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The posting is dated 2026-11-19, which is 24 days before the 2026-12-13 read date."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The posting is dated 2026-11-12, which is 31 days before the 2026-12-13 read date."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The cited sources cover four distinct postings, dated 2026-11-19 and three times 2026-11-12, so all fall in the stated range."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "Both quotes match the cited postings, and two roles owning forecasting fairly support forecasting as a likely priority."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "Both postings are dated November 2026, both quotes match the cited sources, and both postings cover forecasting."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.139461,
+ "ms": 5008
+}

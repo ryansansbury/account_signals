@@ -1,0 +1,61 @@
+{
+ "account": "Twilio",
+ "split": "briefs",
+ "brief_model": "claude-haiku",
+ "judge": "claude-opus",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "3e2e2c5ac425d16d",
+ "input_hash": "50109aa5a82064f5",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Opus 5.5",
+ "recorded_at": "2026-12-13T17:42:11+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 6962,
+    "input_tokens": 2,
+    "output_tokens": 727,
+    "cache_write_tokens": 26826,
+    "cache_read_tokens": 803,
+    "model": "claude-opus-5-5",
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.22931659999999998
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The count of 110 open roles on 2026-12-13 matches source [0]."
+   },
+   "W2": {
+    "verdict": "wrong",
+    "reason": "The three cited postings are within 30 days, but so are others listed (dated 2026-12-07, 2026-11-24 and 2026-11-26), so the count of three doesn't match."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-12-07 date and the \"Revenue Engine Mastery\" phrase all match sources [1] and [2]."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "The quoted phrases appear in the cited postings, and reading revenue planning and compensation work as a likely priority is a fair inference."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The two titles and their December and November publish dates match sources [1] and [3], and source [0] supports the public job board."
+   }
+  },
+  "verdict": "wrong",
+  "needs_review": false
+ },
+ "cost_usd": 0.229317,
+ "ms": 6962
+}

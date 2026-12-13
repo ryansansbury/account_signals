@@ -1,0 +1,120 @@
+{
+ "splits": {
+  "briefs": {
+   "claude-haiku": {
+    "briefs": 25,
+    "first_valid_json": 25,
+    "first_passed": 16,
+    "repaired": 9,
+    "needs_review": 1,
+    "first_citation_problems": 0,
+    "first_unsupported": 0,
+    "final_unsupported": 0,
+    "final_rule_problems": 0,
+    "final_writing_problems": 1,
+    "unsupported_by_kind": {},
+    "cost_per_brief": 0.007122,
+    "seconds_per_brief": 42.3,
+    "tokens_in_per_brief": 3,
+    "tokens_out_per_brief": 10108,
+    "clears_bars": true
+   },
+   "claude-opus": {
+    "briefs": 25,
+    "first_valid_json": 25,
+    "first_passed": 22,
+    "repaired": 3,
+    "needs_review": 0,
+    "first_citation_problems": 0,
+    "first_unsupported": 0,
+    "final_unsupported": 0,
+    "final_rule_problems": 0,
+    "final_writing_problems": 0,
+    "unsupported_by_kind": {},
+    "cost_per_brief": 0.121231,
+    "seconds_per_brief": 23.7,
+    "tokens_in_per_brief": 2,
+    "tokens_out_per_brief": 2739,
+    "clears_bars": true
+   },
+   "claude-sonnet": {
+    "briefs": 25,
+    "first_valid_json": 25,
+    "first_passed": 21,
+    "repaired": 4,
+    "needs_review": 0,
+    "first_citation_problems": 0,
+    "first_unsupported": 1,
+    "final_unsupported": 0,
+    "final_rule_problems": 0,
+    "final_writing_problems": 0,
+    "unsupported_by_kind": {
+     "recency": 1
+    },
+    "cost_per_brief": 0.059357,
+    "seconds_per_brief": 17.2,
+    "tokens_in_per_brief": 2,
+    "tokens_out_per_brief": 2468,
+    "clears_bars": true
+   }
+  },
+  "dev": {
+   "claude-haiku": {
+    "briefs": 6,
+    "first_valid_json": 6,
+    "first_passed": 4,
+    "repaired": 2,
+    "needs_review": 0,
+    "first_citation_problems": 0,
+    "first_unsupported": 0,
+    "final_unsupported": 0,
+    "final_rule_problems": 0,
+    "final_writing_problems": 0,
+    "unsupported_by_kind": {},
+    "cost_per_brief": 0.006201,
+    "seconds_per_brief": 35.1,
+    "tokens_in_per_brief": 3,
+    "tokens_out_per_brief": 8274,
+    "clears_bars": true
+   },
+   "claude-opus": {
+    "briefs": 6,
+    "first_valid_json": 6,
+    "first_passed": 3,
+    "repaired": 3,
+    "needs_review": 0,
+    "first_citation_problems": 0,
+    "first_unsupported": 0,
+    "final_unsupported": 0,
+    "final_rule_problems": 0,
+    "final_writing_problems": 0,
+    "unsupported_by_kind": {},
+    "cost_per_brief": 0.144364,
+    "seconds_per_brief": 23.3,
+    "tokens_in_per_brief": 3,
+    "tokens_out_per_brief": 2631,
+    "clears_bars": true
+   },
+   "claude-sonnet": {
+    "briefs": 6,
+    "first_valid_json": 6,
+    "first_passed": 5,
+    "repaired": 1,
+    "needs_review": 0,
+    "first_citation_problems": 0,
+    "first_unsupported": 0,
+    "final_unsupported": 0,
+    "final_rule_problems": 0,
+    "final_writing_problems": 0,
+    "unsupported_by_kind": {},
+    "cost_per_brief": 0.05928,
+    "seconds_per_brief": 17.2,
+    "tokens_in_per_brief": 2,
+    "tokens_out_per_brief": 2390,
+    "clears_bars": true
+   }
+  }
+ },
+ "route": "claude-haiku",
+ "route_reason": "cheapest model that clears the bars on dev"
+}

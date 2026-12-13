@@ -1,0 +1,61 @@
+{
+ "account": "Sprout Social",
+ "split": "briefs",
+ "brief_model": "claude-haiku",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "9003c5065fc31792",
+ "input_hash": "6fbeab4d145f4015",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:41:51+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 5779,
+    "input_tokens": 2,
+    "output_tokens": 826,
+    "cache_write_tokens": 26220,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.1132242
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-11-09 date and the Gong Forecasting quote match the posting."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-11-19 date and the Salesforce IT quote match the posting."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-12-02 date and the quoted CRM requirement match the posting."
+   },
+   "P": {
+    "verdict": "overreaches",
+    "reason": "The CRM line is a candidate skill requirement in a channel partner role, which does not show that CRM configuration is a likely account priority."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The titles, months and quotes in the email match the cited postings."
+   }
+  },
+  "verdict": "overreaches",
+  "needs_review": false
+ },
+ "cost_usd": 0.113224,
+ "ms": 5779
+}

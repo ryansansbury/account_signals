@@ -1,0 +1,389 @@
+{
+ "account": "Dataiku",
+ "model": "claude-sonnet",
+ "label": "Claude Sonnet 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "d4d9cff3241fc128",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:15:00+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Dataiku had 29 open roles on its public job board on 2026-12-13. The US held 77% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s9dc2724b49",
+   "title": "Salesforce Administrator",
+   "excerpt": "Salesforce Administrator",
+   "posted": "2026-12-08",
+   "posting_id": "greenhouse:dataiku:6281521004",
+   "family": "crm"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "s84451b3c16",
+   "title": "Analytics Engineer",
+   "excerpt": "Analytics Engineer",
+   "posted": "2026-12-02",
+   "posting_id": "greenhouse:dataiku:6271324004",
+   "family": "analytics"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s97793f38da",
+   "title": "Business Development Representative",
+   "excerpt": "You'll open doors across the US, both with greenfield accounts and within our existing customers, spark interest in how AI can drive real business outcomes, and build a qualified pipeline with our Account Executives.",
+   "posted": "2026-11-23",
+   "posting_id": "greenhouse:dataiku:6266597004",
+   "family": "territory"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s29968117aa",
+   "title": "Salesforce Administrator",
+   "excerpt": "It is tightly connected to NetSuite, Dataiku DSS and Workato, so every change matters.",
+   "posted": "2026-12-08",
+   "posting_id": "greenhouse:dataiku:6281521004",
+   "family": "stack"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s2c4e778f84",
+   "title": "Sr Data Platform Engineer",
+   "excerpt": "The technical day-to-day will primarily be within the Data Platform built using Snowflake, Dataiku & GitHub.",
+   "posted": "2026-11-24",
+   "posting_id": "greenhouse:dataiku:6270038004",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s334cfd5bf2",
+   "title": "Salesforce Administrator",
+   "excerpt": "It is tightly connected to NetSuite, Dataiku DSS and Workato, so every change matters.",
+   "posted": "2026-12-08",
+   "posting_id": "greenhouse:dataiku:6281521004",
+   "family": "stack"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "s2e88d76167",
+   "title": "Enterprise Account Executive",
+   "excerpt": "Enterprise Account Executive",
+   "posted": "2026-12-11",
+   "posting_id": "greenhouse:dataiku:6288501004",
+   "family": "pace"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "s01bbe08112",
+   "title": "Strategic Account Executive",
+   "excerpt": "Strategic Account Executive",
+   "posted": "2026-12-10",
+   "posting_id": "greenhouse:dataiku:6288507004",
+   "family": "pace"
+  },
+  "9": {
+   "kind": "signal",
+   "sid": "s0d71363e67",
+   "title": "Sr Sales Engineer I (West)",
+   "excerpt": "Sr Sales Engineer I (West)",
+   "posted": "2026-12-10",
+   "posting_id": "greenhouse:dataiku:6275319004",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"The \\\"Salesforce Administrator\\\" posting published on 2026-12-08 says \\\"It is tightly connected to NetSuite, Dataiku DSS and Workato, so every change matters.\\\" [1][4][6]\"}, {\"text\": \"The \\\"Business Development Representative\\\" posting from 2026-11-23 asks the hire to \\\"build a qualified pipeline with our Account Executives\\\" [3].\"}, {\"text\": \"The \\\"Enterprise Account Executive\\\", \\\"Strategic Account Executive\\\", and \\\"Sr Sales Engineer I (West)\\\" postings were published from 2026-12-10 to 2026-12-11 [7][8][9].\"}], \"priority\": {\"text\": \"The likely priority is selling and CRM work, based on a posting that aims to \\\"build a qualified pipeline with our Account Executives\\\" and on the titles \\\"Salesforce Administrator\\\", \\\"Enterprise Account Executive\\\", and \\\"Strategic Account Executive\\\" [1][3][7][8].\"}, \"questions\": [\"What will the person in the \\\"Salesforce Administrator\\\" role work on first?\", \"How do changes get tested and released across the connected systems today?\", \"How do your \\\"Business Development Representative\\\" hires and Account Executives work together to build pipeline?\"], \"unknowns\": [\"Owner of CRM and revenue operations decisions\", \"Current CRM projects and their timing\", \"How pipeline and forecasts are reported\", \"Use of outside service partners\"], \"first_touch\": {\"subject\": \"Your Salesforce Administrator posting\", \"body\": \"Hi {first_name},\\n\\nI saw your \\\"Salesforce Administrator\\\" posting from December. It says \\\"It is tightly connected to NetSuite, Dataiku DSS and Workato, so every change matters.\\\"\\n\\nYour \\\"Business Development Representative\\\" posting from November also describes work to \\\"build a qualified pipeline with our Account Executives\\\".\\n\\nHow do you handle changes across those connected tools today?\\n\\n{sender_name}\", \"cites\": [1, 3, 4]}}",
+   "meta": {
+    "ms": 14698,
+    "input_tokens": 2,
+    "output_tokens": 2081,
+    "cache_write_tokens": 7249,
+    "cache_read_tokens": 1545,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.049964499999999995
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "The \"Salesforce Administrator\" posting published on 2026-12-08 says \"It is tightly connected to NetSuite, Dataiku DSS and Workato, so every change matters.\" [1][4][6]"
+     },
+     {
+      "text": "The \"Business Development Representative\" posting from 2026-11-23 asks the hire to \"build a qualified pipeline with our Account Executives\" [3]."
+     },
+     {
+      "text": "The \"Enterprise Account Executive\", \"Strategic Account Executive\", and \"Sr Sales Engineer I (West)\" postings were published from 2026-12-10 to 2026-12-11 [7][8][9]."
+     }
+    ],
+    "priority": {
+     "text": "The likely priority is selling and CRM work, based on a posting that aims to \"build a qualified pipeline with our Account Executives\" and on the titles \"Salesforce Administrator\", \"Enterprise Account Executive\", and \"Strategic Account Executive\" [1][3][7][8]."
+    },
+    "questions": [
+     "What will the person in the \"Salesforce Administrator\" role work on first?",
+     "How do changes get tested and released across the connected systems today?",
+     "How do your \"Business Development Representative\" hires and Account Executives work together to build pipeline?"
+    ],
+    "unknowns": [
+     "Owner of CRM and revenue operations decisions",
+     "Current CRM projects and their timing",
+     "How pipeline and forecasts are reported",
+     "Use of outside service partners"
+    ],
+    "first_touch": {
+     "subject": "Your Salesforce Administrator posting",
+     "body": "Hi {first_name},\n\nI saw your \"Salesforce Administrator\" posting from December. It says \"It is tightly connected to NetSuite, Dataiku DSS and Workato, so every change matters.\"\n\nYour \"Business Development Representative\" posting from November also describes work to \"build a qualified pipeline with our Account Executives\".\n\nHow do you handle changes across those connected tools today?\n\n{sender_name}",
+     "cites": [
+      1,
+      3,
+      4
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "The \"Salesforce Administrator\" posting published on 2026-12-08 says \"It is tightly connected to NetSuite, Dataiku DSS and Workato, so every change matters.\" [1][4][6]",
+      "cites": [
+       1,
+       4,
+       6
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Business Development Representative\" posting from 2026-11-23 asks the hire to \"build a qualified pipeline with our Account Executives\" [3].",
+      "cites": [
+       3
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Enterprise Account Executive\", \"Strategic Account Executive\", and \"Sr Sales Engineer I (West)\" postings were published from 2026-12-10 to 2026-12-11 [7][8][9].",
+      "cites": [
+       7,
+       8,
+       9
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The likely priority is selling and CRM work, based on a posting that aims to \"build a qualified pipeline with our Account Executives\" and on the titles \"Salesforce Administrator\", \"Enterprise Account Executive\", and \"Strategic Account Executive\" [1][3][7][8].",
+      "cites": [
+       1,
+       3,
+       7,
+       8
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What will the person in the \"Salesforce Administrator\" role work on first?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How do changes get tested and released across the connected systems today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How do your \"Business Development Representative\" hires and Account Executives work together to build pipeline?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Owner of CRM and revenue operations decisions",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Current CRM projects and their timing",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "How pipeline and forecasts are reported",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Use of outside service partners",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw your \"Salesforce Administrator\" posting from December. It says \"It is tightly connected to NetSuite, Dataiku DSS and Workato, so every change matters.\"\n\nYour \"Business Development Representative\" posting from November also describes work to \"build a qualified pipeline with our Account Executives\".\n\nHow do you handle changes across those connected tools today?\n\n{sender_name}",
+      "cites": [
+       1,
+       3,
+       4
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "The \"Salesforce Administrator\" posting published on 2026-12-08 says \"It is tightly connected to NetSuite, Dataiku DSS and Workato, so every change matters.\" [1][4][6]"
+    },
+    {
+     "text": "The \"Business Development Representative\" posting from 2026-11-23 asks the hire to \"build a qualified pipeline with our Account Executives\" [3]."
+    },
+    {
+     "text": "The \"Enterprise Account Executive\", \"Strategic Account Executive\", and \"Sr Sales Engineer I (West)\" postings were published from 2026-12-10 to 2026-12-11 [7][8][9]."
+    }
+   ],
+   "priority": {
+    "text": "The likely priority is selling and CRM work, based on a posting that aims to \"build a qualified pipeline with our Account Executives\" and on the titles \"Salesforce Administrator\", \"Enterprise Account Executive\", and \"Strategic Account Executive\" [1][3][7][8]."
+   },
+   "questions": [
+    "What will the person in the \"Salesforce Administrator\" role work on first?",
+    "How do changes get tested and released across the connected systems today?",
+    "How do your \"Business Development Representative\" hires and Account Executives work together to build pipeline?"
+   ],
+   "unknowns": [
+    "Owner of CRM and revenue operations decisions",
+    "Current CRM projects and their timing",
+    "How pipeline and forecasts are reported",
+    "Use of outside service partners"
+   ],
+   "first_touch": {
+    "subject": "Your Salesforce Administrator posting",
+    "body": "Hi {first_name},\n\nI saw your \"Salesforce Administrator\" posting from December. It says \"It is tightly connected to NetSuite, Dataiku DSS and Workato, so every change matters.\"\n\nYour \"Business Development Representative\" posting from November also describes work to \"build a qualified pipeline with our Account Executives\".\n\nHow do you handle changes across those connected tools today?\n\n{sender_name}",
+    "cites": [
+     1,
+     3,
+     4
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "The \"Salesforce Administrator\" posting published on 2026-12-08 says \"It is tightly connected to NetSuite, Dataiku DSS and Workato, so every change matters.\" [1][4][6]",
+     "cites": [
+      1,
+      4,
+      6
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Business Development Representative\" posting from 2026-11-23 asks the hire to \"build a qualified pipeline with our Account Executives\" [3].",
+     "cites": [
+      3
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Enterprise Account Executive\", \"Strategic Account Executive\", and \"Sr Sales Engineer I (West)\" postings were published from 2026-12-10 to 2026-12-11 [7][8][9].",
+     "cites": [
+      7,
+      8,
+      9
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The likely priority is selling and CRM work, based on a posting that aims to \"build a qualified pipeline with our Account Executives\" and on the titles \"Salesforce Administrator\", \"Enterprise Account Executive\", and \"Strategic Account Executive\" [1][3][7][8].",
+     "cites": [
+      1,
+      3,
+      7,
+      8
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What will the person in the \"Salesforce Administrator\" role work on first?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How do changes get tested and released across the connected systems today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How do your \"Business Development Representative\" hires and Account Executives work together to build pipeline?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Owner of CRM and revenue operations decisions",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Current CRM projects and their timing",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "How pipeline and forecasts are reported",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Use of outside service partners",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI saw your \"Salesforce Administrator\" posting from December. It says \"It is tightly connected to NetSuite, Dataiku DSS and Workato, so every change matters.\"\n\nYour \"Business Development Representative\" posting from November also describes work to \"build a qualified pipeline with our Account Executives\".\n\nHow do you handle changes across those connected tools today?\n\n{sender_name}",
+     "cites": [
+      1,
+      3,
+      4
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.049964,
+ "ms": 14698
+}

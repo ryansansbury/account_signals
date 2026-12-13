@@ -1,0 +1,369 @@
+{
+ "account": "Netradyne",
+ "model": "claude-haiku",
+ "label": "Claude Haiku 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "e6fd1bc529fd2db7",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:36:03+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Netradyne had 31 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was San Diego, CA. The US held 23% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "se909eb6151",
+   "title": "Manager, Deal Desk – Pricing, Deal Strategy & Analytics",
+   "excerpt": "Manager, Deal Desk – Pricing, Deal Strategy & Analytics",
+   "posted": "2026-11-09",
+   "posting_id": "greenhouse:netradyne:4752939005",
+   "family": "salesops"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "s8d32e190a7",
+   "title": "Head of Sales - UK & Ireland",
+   "excerpt": "Own forecasting and pipeline management, ensuring accurate visibility of performance, opportunities and risks.",
+   "posted": "2026-09-08",
+   "posting_id": "greenhouse:netradyne:4731685005",
+   "family": "forecasting"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "sc17aac968e",
+   "title": "Head of Sales - UK & Ireland",
+   "excerpt": "Head of Sales - UK & Ireland",
+   "posted": "2026-09-08",
+   "posting_id": "greenhouse:netradyne:4731685005",
+   "family": "leadership"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s02a382eede",
+   "title": "Senior Security Analyst",
+   "excerpt": "Identity and SaaS security: non-human identities, OAuth abuse, Microsoft 365, Salesforce, NetSuite, Workday.",
+   "posted": "2026-12-09",
+   "posting_id": "greenhouse:netradyne:4762001005",
+   "family": "stack"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s5b120b9477",
+   "title": "Assistant Manager – Financial Reporting, Inventory and Intercompany Accounting",
+   "excerpt": "· Proficient in Microsoft Excel; hands-on with NetSuite (preferred).",
+   "posted": "2026-09-02",
+   "posting_id": "greenhouse:netradyne:4728633005",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s7fe4da3399",
+   "title": "Strategic Enterprise Sales Development Representative",
+   "excerpt": "· Maintain accurate account intelligence, stakeholder coverage, and next steps in Salesforce.",
+   "posted": "2026-11-06",
+   "posting_id": "greenhouse:netradyne:4751747005",
+   "family": "stack"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "sca20beed1c",
+   "title": "Customer Success Manager",
+   "excerpt": "Customer Success Manager",
+   "posted": "2026-11-12",
+   "posting_id": "greenhouse:netradyne:4749370005",
+   "family": "pace"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "s2746441780",
+   "title": "Emerging Enterprise Account Executive",
+   "excerpt": "Emerging Enterprise Account Executive",
+   "posted": "2026-11-06",
+   "posting_id": "greenhouse:netradyne:4751745005",
+   "family": "pace"
+  },
+  "9": {
+   "kind": "signal",
+   "sid": "sad5a3bf383",
+   "title": "Enterprise Customer Success Manager",
+   "excerpt": "Enterprise Customer Success Manager",
+   "posted": "2026-11-04",
+   "posting_id": "greenhouse:netradyne:4750354005",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Netradyne's public job board listed 31 open roles on 2026-12-13 [0].\"}, {\"text\": \"Six postings were published on or after 2026-11-04 [1][4][6][7][8][9].\"}, {\"text\": \"A sales role published 2026-09-08 includes the line \\\"Own forecasting and pipeline management\\\" [2].\"}], \"priority\": {\"text\": \"These postings describe revenue work, and the likely priority is \\\"forecasting and pipeline management\\\" and keeping \\\"account intelligence\\\" current in \\\"Salesforce\\\" [2][6].\"}, \"questions\": [\"Who on your team owns \\\"forecasting and pipeline management\\\" today?\", \"How does the team keep account details current in Salesforce?\", \"Which open sales roles matter most to fill first?\"], \"unknowns\": [\"Size of the sales team\", \"Which of the 31 open roles are sales roles\", \"How forecasting is handled today\"], \"first_touch\": {\"subject\": \"A question about your sales roles\", \"body\": \"Hi {first_name},\\n\\nI was reading the open roles on your public job board. A sales role posted in September lists \\\"Own forecasting and pipeline management\\\" as part of the work. A sales development role posted in November expects the holder to maintain \\\"accurate account intelligence\\\" in \\\"Salesforce.\\\"\\n\\nWho on your team handles forecasting today?\\n\\n{sender_name}\", \"cites\": [2, 6]}}",
+   "meta": {
+    "ms": 43174,
+    "input_tokens": 2,
+    "output_tokens": 9904,
+    "cache_write_tokens": 7326,
+    "cache_read_tokens": 1546,
+    "model": "claude-haiku-5-5",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.0064328599999999994
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Netradyne's public job board listed 31 open roles on 2026-12-13 [0]."
+     },
+     {
+      "text": "Six postings were published on or after 2026-11-04 [1][4][6][7][8][9]."
+     },
+     {
+      "text": "A sales role published 2026-09-08 includes the line \"Own forecasting and pipeline management\" [2]."
+     }
+    ],
+    "priority": {
+     "text": "These postings describe revenue work, and the likely priority is \"forecasting and pipeline management\" and keeping \"account intelligence\" current in \"Salesforce\" [2][6]."
+    },
+    "questions": [
+     "Who on your team owns \"forecasting and pipeline management\" today?",
+     "How does the team keep account details current in Salesforce?",
+     "Which open sales roles matter most to fill first?"
+    ],
+    "unknowns": [
+     "Size of the sales team",
+     "Which of the 31 open roles are sales roles",
+     "How forecasting is handled today"
+    ],
+    "first_touch": {
+     "subject": "A question about your sales roles",
+     "body": "Hi {first_name},\n\nI was reading the open roles on your public job board. A sales role posted in September lists \"Own forecasting and pipeline management\" as part of the work. A sales development role posted in November expects the holder to maintain \"accurate account intelligence\" in \"Salesforce.\"\n\nWho on your team handles forecasting today?\n\n{sender_name}",
+     "cites": [
+      2,
+      6
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Netradyne's public job board listed 31 open roles on 2026-12-13 [0].",
+      "cites": [
+       0
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "Six postings were published on or after 2026-11-04 [1][4][6][7][8][9].",
+      "cites": [
+       1,
+       4,
+       6,
+       7,
+       8,
+       9
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "A sales role published 2026-09-08 includes the line \"Own forecasting and pipeline management\" [2].",
+      "cites": [
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "These postings describe revenue work, and the likely priority is \"forecasting and pipeline management\" and keeping \"account intelligence\" current in \"Salesforce\" [2][6].",
+      "cites": [
+       2,
+       6
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Who on your team owns \"forecasting and pipeline management\" today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How does the team keep account details current in Salesforce?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Which open sales roles matter most to fill first?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Size of the sales team",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Which of the 31 open roles are sales roles",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "How forecasting is handled today",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI was reading the open roles on your public job board. A sales role posted in September lists \"Own forecasting and pipeline management\" as part of the work. A sales development role posted in November expects the holder to maintain \"accurate account intelligence\" in \"Salesforce.\"\n\nWho on your team handles forecasting today?\n\n{sender_name}",
+      "cites": [
+       2,
+       6
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "Netradyne's public job board listed 31 open roles on 2026-12-13 [0]."
+    },
+    {
+     "text": "Six postings were published on or after 2026-11-04 [1][4][6][7][8][9]."
+    },
+    {
+     "text": "A sales role published 2026-09-08 includes the line \"Own forecasting and pipeline management\" [2]."
+    }
+   ],
+   "priority": {
+    "text": "These postings describe revenue work, and the likely priority is \"forecasting and pipeline management\" and keeping \"account intelligence\" current in \"Salesforce\" [2][6]."
+   },
+   "questions": [
+    "Who on your team owns \"forecasting and pipeline management\" today?",
+    "How does the team keep account details current in Salesforce?",
+    "Which open sales roles matter most to fill first?"
+   ],
+   "unknowns": [
+    "Size of the sales team",
+    "Which of the 31 open roles are sales roles",
+    "How forecasting is handled today"
+   ],
+   "first_touch": {
+    "subject": "A question about your sales roles",
+    "body": "Hi {first_name},\n\nI was reading the open roles on your public job board. A sales role posted in September lists \"Own forecasting and pipeline management\" as part of the work. A sales development role posted in November expects the holder to maintain \"accurate account intelligence\" in \"Salesforce.\"\n\nWho on your team handles forecasting today?\n\n{sender_name}",
+    "cites": [
+     2,
+     6
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "Netradyne's public job board listed 31 open roles on 2026-12-13 [0].",
+     "cites": [
+      0
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "Six postings were published on or after 2026-11-04 [1][4][6][7][8][9].",
+     "cites": [
+      1,
+      4,
+      6,
+      7,
+      8,
+      9
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "A sales role published 2026-09-08 includes the line \"Own forecasting and pipeline management\" [2].",
+     "cites": [
+      2
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "These postings describe revenue work, and the likely priority is \"forecasting and pipeline management\" and keeping \"account intelligence\" current in \"Salesforce\" [2][6].",
+     "cites": [
+      2,
+      6
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Who on your team owns \"forecasting and pipeline management\" today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How does the team keep account details current in Salesforce?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Which open sales roles matter most to fill first?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Size of the sales team",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Which of the 31 open roles are sales roles",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "How forecasting is handled today",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI was reading the open roles on your public job board. A sales role posted in September lists \"Own forecasting and pipeline management\" as part of the work. A sales development role posted in November expects the holder to maintain \"accurate account intelligence\" in \"Salesforce.\"\n\nWho on your team handles forecasting today?\n\n{sender_name}",
+     "cites": [
+      2,
+      6
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.006433,
+ "ms": 43174
+}

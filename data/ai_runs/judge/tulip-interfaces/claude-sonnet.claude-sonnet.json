@@ -1,0 +1,61 @@
+{
+ "account": "Tulip Interfaces",
+ "split": "briefs",
+ "brief_model": "claude-sonnet",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "50e8e90ad1fded05",
+ "input_hash": "75b3afd76d8f1203",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:42:09+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 5581,
+    "input_tokens": 2,
+    "output_tokens": 780,
+    "cache_write_tokens": 25724,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.1107802
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "Both titles and their publish dates, 2026-08-25 and 2026-08-26, match sources [2] and [1]."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The quoted requirement appears word for word in the Sales posting."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-03-25 date and both quoted phrases match the Post Sales posting."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "The quoted phrases match the two cited postings, and calling this work a likely priority is a fair, hedged reading of them."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The titles, months and both quotes match the Sales and Post Sales postings."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.11078,
+ "ms": 5581
+}

@@ -1,0 +1,61 @@
+{
+ "account": "Loadsmart",
+ "split": "briefs",
+ "brief_model": "claude-sonnet",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "518aafceb6de30d7",
+ "input_hash": "2e88325ac06923b7",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:39:33+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 5188,
+    "input_tokens": 2,
+    "output_tokens": 735,
+    "cache_write_tokens": 18939,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.0831902
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-10-06 date and the Salesloft quote all match the GTM Engineer posting."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "Both titles and their dates, 2026-09-22 and 2026-11-18, match the source lines."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-11-10 date and the funnel analytics quote match the posting."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "The hedged priority is a fair reading of a posting that asks the hire to advance the outbound motion and run Salesloft sequences."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The October and November timing, both quotes, and the deliverability and A/B testing details match the cited postings."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.08319,
+ "ms": 5188
+}

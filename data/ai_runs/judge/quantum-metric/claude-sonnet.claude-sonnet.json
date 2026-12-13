@@ -1,0 +1,61 @@
+{
+ "account": "Quantum Metric",
+ "split": "briefs",
+ "brief_model": "claude-sonnet",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "f1bdb5384362f74d",
+ "input_hash": "89f13634624a1e8d",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:41:25+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 5484,
+    "input_tokens": 2,
+    "output_tokens": 776,
+    "cache_write_tokens": 17743,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.07881619999999999
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-11-09 date and the quoted greenfield territory wording all match posting [1]."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-08-06 date, the greenfield territory wording and the CRM quote all match the posting behind [2][4]."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-12-02 date and the Salesforce quote match posting [3]."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "Two cited sales postings describe full life-cycle greenfield enterprise selling, so calling it the likely priority is a fair, hedged inference, and the Salesforce quote matches [3]."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The posting titles, months, shared greenfield description and Salesforce requirement all match sources [1], [2] and [3]."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.078816,
+ "ms": 5484
+}

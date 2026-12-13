@@ -1,0 +1,547 @@
+{
+ "account": "Motive",
+ "model": "claude-haiku",
+ "label": "Claude Haiku 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "0f22e8a0a35c865f",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:21:13+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Motive had 164 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was San Francisco, CA. The US held 72% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s9eca3854bd",
+   "title": "Senior Director, GTM Strategy & Operations",
+   "excerpt": "Senior Director, GTM Strategy & Operations",
+   "posted": "2026-12-10",
+   "posting_id": "greenhouse:gomotive:8981880002",
+   "family": "revops"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "s68e5d2392e",
+   "title": "Business Strategy & Operations Analyst II (RevOps)",
+   "excerpt": "Business Strategy & Operations Analyst II (RevOps)",
+   "posted": "2026-12-02",
+   "posting_id": "greenhouse:gomotive:8776674002",
+   "family": "revops"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "sd10a958be6",
+   "title": "Vice President, Sales Operations",
+   "excerpt": "Vice President, Sales Operations",
+   "posted": "2026-12-10",
+   "posting_id": "greenhouse:gomotive:8981985002",
+   "family": "salesops"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s31129fbf6b",
+   "title": "Vice President, Sales Operations",
+   "excerpt": "Give managers a consistent view of pipeline coverage, conversion, forecast accuracy, and seller productivity, using the definitions maintained by GTM Strategy & Operations.",
+   "posted": "2026-12-10",
+   "posting_id": "greenhouse:gomotive:8981985002",
+   "family": "forecasting"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s4535fad6e9",
+   "title": "Manager/Senior Manager FP&A- GTM",
+   "excerpt": "Own the monthly, quarterly, and annual forecasting processes for assigned GTM functions, ensuring clear assumptions, strong governance, and timely delivery.",
+   "posted": "2026-10-29",
+   "posting_id": "greenhouse:gomotive:8922857002",
+   "family": "forecasting"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s64bd7e2a8b",
+   "title": "Program Manager, Deal Desk Operations",
+   "excerpt": "Program Manager, Deal Desk Operations",
+   "posted": "2026-09-18",
+   "posting_id": "greenhouse:gomotive:8693228002",
+   "family": "salesops"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "sa89ea53cf0",
+   "title": "Account Executive, Strategic",
+   "excerpt": "Motive is searching for an Account Executive that will be instrumental in building the sales organization from the ground up in our newest regional market, Mexico.",
+   "posted": "2026-08-21",
+   "posting_id": "greenhouse:gomotive:8706368002",
+   "family": "first_hire"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "s11c0732399",
+   "title": "Lifecycle Marketing Manager, Expansion",
+   "excerpt": "Working knowledge of digital marketing technologies including CRMs (Marketo, SFDC, Pendo experience preferred), pixel tracking, attribution, and campaign tracking.",
+   "posted": "2026-10-27",
+   "posting_id": "greenhouse:gomotive:8917108002",
+   "family": "stack"
+  },
+  "9": {
+   "kind": "signal",
+   "sid": "s16414973aa",
+   "title": "Account Executive, SMB New Logo – Spanish Speaking",
+   "excerpt": "Manage pipeline rigorously in CRM (e.g., Salesforce): maintain accurate stages, close dates, and forecasts; follow agreed SMB New Logo sales playbooks and processes.",
+   "posted": "2026-01-08",
+   "posting_id": "greenhouse:gomotive:8344647002",
+   "family": "stack"
+  },
+  "10": {
+   "kind": "signal",
+   "sid": "s175002963b",
+   "title": "Senior Regional Partnership Manager",
+   "excerpt": "Analytical Rigor: Proficiency in using CRM tools (Salesforce) to track partner leads, deal registration, and revenue attribution.",
+   "posted": "2026-10-07",
+   "posting_id": "greenhouse:gomotive:8738124002",
+   "family": "stack"
+  },
+  "11": {
+   "kind": "signal",
+   "sid": "sa53c11830f",
+   "title": "Enterprise Account Executive- Quebec",
+   "excerpt": "Enterprise Account Executive- Quebec",
+   "posted": "2026-12-11",
+   "posting_id": "greenhouse:gomotive:8945709002",
+   "family": "pace"
+  },
+  "12": {
+   "kind": "signal",
+   "sid": "sbf845b7e68",
+   "title": "Manager, SDR",
+   "excerpt": "Manager, SDR",
+   "posted": "2026-12-08",
+   "posting_id": "greenhouse:gomotive:8971244002",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Five postings went up in the last 30 days and all of them are dated between 2026-12-02 and 2026-12-11 [1][2][3][11][12].\"}, {\"text\": \"The \\\"Vice President, Sales Operations\\\" posting was published on 2026-12-10 and asks for a consistent view of \\\"pipeline coverage, conversion, forecast accuracy, and seller productivity\\\" [3][4].\"}, {\"text\": \"A posting dated 2026-10-29 is 45 days before the read date and asks the hire to own \\\"the monthly, quarterly, and annual forecasting processes\\\" for GTM functions [5].\"}], \"priority\": {\"text\": \"The account's likely priority is the revenue work these postings describe, namely \\\"pipeline coverage, conversion, forecast accuracy, and seller productivity\\\" and \\\"the monthly, quarterly, and annual forecasting processes\\\" [3][4][5].\"}, \"questions\": [\"Who owns the definitions for pipeline coverage and forecast accuracy today?\", \"How is the forecast run each month, quarter, and year?\", \"Where does the pipeline data live and who keeps it accurate?\"], \"unknowns\": [\"Team size and budget for the sales operations work\", \"Which CRM and forecasting tools are in use today\", \"Whether the open roles are filled or still hiring\"], \"first_touch\": {\"subject\": \"Forecasting and pipeline work in your GTM postings\", \"body\": \"Hi {first_name},\\n\\nI noticed Motive posted a \\\"Vice President, Sales Operations\\\" role in December that asks for a consistent view of \\\"pipeline coverage, conversion, forecast accuracy, and seller productivity.\\\" A posting from October asks the hire to own \\\"the monthly, quarterly, and annual forecasting processes\\\" for GTM functions.\\n\\nWho owns the definitions for those metrics today?\\n\\n{sender_name}\", \"cites\": [3, 4, 5]}}",
+   "meta": {
+    "ms": 44771,
+    "input_tokens": 2,
+    "output_tokens": 10575,
+    "cache_write_tokens": 7631,
+    "cache_read_tokens": 1546,
+    "model": "claude-haiku-5-5",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.00682936
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Five postings went up in the last 30 days and all of them are dated between 2026-12-02 and 2026-12-11 [1][2][3][11][12]."
+     },
+     {
+      "text": "The \"Vice President, Sales Operations\" posting was published on 2026-12-10 and asks for a consistent view of \"pipeline coverage, conversion, forecast accuracy, and seller productivity\" [3][4]."
+     },
+     {
+      "text": "A posting dated 2026-10-29 is 45 days before the read date and asks the hire to own \"the monthly, quarterly, and annual forecasting processes\" for GTM functions [5]."
+     }
+    ],
+    "priority": {
+     "text": "The account's likely priority is the revenue work these postings describe, namely \"pipeline coverage, conversion, forecast accuracy, and seller productivity\" and \"the monthly, quarterly, and annual forecasting processes\" [3][4][5]."
+    },
+    "questions": [
+     "Who owns the definitions for pipeline coverage and forecast accuracy today?",
+     "How is the forecast run each month, quarter, and year?",
+     "Where does the pipeline data live and who keeps it accurate?"
+    ],
+    "unknowns": [
+     "Team size and budget for the sales operations work",
+     "Which CRM and forecasting tools are in use today",
+     "Whether the open roles are filled or still hiring"
+    ],
+    "first_touch": {
+     "subject": "Forecasting and pipeline work in your GTM postings",
+     "body": "Hi {first_name},\n\nI noticed Motive posted a \"Vice President, Sales Operations\" role in December that asks for a consistent view of \"pipeline coverage, conversion, forecast accuracy, and seller productivity.\" A posting from October asks the hire to own \"the monthly, quarterly, and annual forecasting processes\" for GTM functions.\n\nWho owns the definitions for those metrics today?\n\n{sender_name}",
+     "cites": [
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Five postings went up in the last 30 days and all of them are dated between 2026-12-02 and 2026-12-11 [1][2][3][11][12].",
+      "cites": [
+       1,
+       2,
+       3,
+       11,
+       12
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Vice President, Sales Operations\" posting was published on 2026-12-10 and asks for a consistent view of \"pipeline coverage, conversion, forecast accuracy, and seller productivity\" [3][4].",
+      "cites": [
+       3,
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "A posting dated 2026-10-29 is 45 days before the read date and asks the hire to own \"the monthly, quarterly, and annual forecasting processes\" for GTM functions [5].",
+      "cites": [
+       5
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The account's likely priority is the revenue work these postings describe, namely \"pipeline coverage, conversion, forecast accuracy, and seller productivity\" and \"the monthly, quarterly, and annual forecasting processes\" [3][4][5].",
+      "cites": [
+       3,
+       4,
+       5
+      ],
+      "problems": [
+       "writing: one comma that reads as a pause"
+      ]
+     },
+     {
+      "field": "question",
+      "text": "Who owns the definitions for pipeline coverage and forecast accuracy today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How is the forecast run each month, quarter, and year?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Where does the pipeline data live and who keeps it accurate?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Team size and budget for the sales operations work",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Which CRM and forecasting tools are in use today",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether the open roles are filled or still hiring",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI noticed Motive posted a \"Vice President, Sales Operations\" role in December that asks for a consistent view of \"pipeline coverage, conversion, forecast accuracy, and seller productivity.\" A posting from October asks the hire to own \"the monthly, quarterly, and annual forecasting processes\" for GTM functions.\n\nWho owns the definitions for those metrics today?\n\n{sender_name}",
+      "cites": [
+       3,
+       4,
+       5
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": false
+   }
+  },
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Five postings went up in the last 30 days and all of them are dated between 2026-12-02 and 2026-12-11 [1][2][3][11][12].\"}, {\"text\": \"The \\\"Vice President, Sales Operations\\\" posting was published on 2026-12-10 and asks for a consistent view of \\\"pipeline coverage, conversion, forecast accuracy, and seller productivity\\\" [3][4].\"}, {\"text\": \"A posting dated 2026-10-29 is 45 days before the read date and asks the hire to own \\\"the monthly, quarterly, and annual forecasting processes\\\" for GTM functions [5].\"}], \"priority\": {\"text\": \"The account's likely priority is the revenue work these postings describe on \\\"pipeline coverage, conversion, forecast accuracy, and seller productivity\\\" and on \\\"the monthly, quarterly, and annual forecasting processes\\\" [3][4][5].\"}, \"questions\": [\"Who owns the definitions for pipeline coverage and forecast accuracy today?\", \"How is the forecast run each month, quarter, and year?\", \"Where does the pipeline data live and who keeps it accurate?\"], \"unknowns\": [\"Team size and budget for the sales operations work\", \"Which CRM and forecasting tools are in use today\", \"Whether the open roles are filled or still hiring\"], \"first_touch\": {\"subject\": \"Forecasting and pipeline work in your GTM postings\", \"body\": \"Hi {first_name},\\n\\nI noticed Motive posted a \\\"Vice President, Sales Operations\\\" role in December that asks for a consistent view of \\\"pipeline coverage, conversion, forecast accuracy, and seller productivity.\\\" A posting from October asks the hire to own \\\"the monthly, quarterly, and annual forecasting processes\\\" for GTM functions.\\n\\nWho owns the definitions for those metrics today?\\n\\n{sender_name}\", \"cites\": [3, 4, 5]}}",
+   "meta": {
+    "ms": 12934,
+    "input_tokens": 2,
+    "output_tokens": 3349,
+    "cache_write_tokens": 8379,
+    "cache_read_tokens": 1546,
+    "model": "claude-haiku-5-5",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.0033659599999999994
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Five postings went up in the last 30 days and all of them are dated between 2026-12-02 and 2026-12-11 [1][2][3][11][12]."
+     },
+     {
+      "text": "The \"Vice President, Sales Operations\" posting was published on 2026-12-10 and asks for a consistent view of \"pipeline coverage, conversion, forecast accuracy, and seller productivity\" [3][4]."
+     },
+     {
+      "text": "A posting dated 2026-10-29 is 45 days before the read date and asks the hire to own \"the monthly, quarterly, and annual forecasting processes\" for GTM functions [5]."
+     }
+    ],
+    "priority": {
+     "text": "The account's likely priority is the revenue work these postings describe on \"pipeline coverage, conversion, forecast accuracy, and seller productivity\" and on \"the monthly, quarterly, and annual forecasting processes\" [3][4][5]."
+    },
+    "questions": [
+     "Who owns the definitions for pipeline coverage and forecast accuracy today?",
+     "How is the forecast run each month, quarter, and year?",
+     "Where does the pipeline data live and who keeps it accurate?"
+    ],
+    "unknowns": [
+     "Team size and budget for the sales operations work",
+     "Which CRM and forecasting tools are in use today",
+     "Whether the open roles are filled or still hiring"
+    ],
+    "first_touch": {
+     "subject": "Forecasting and pipeline work in your GTM postings",
+     "body": "Hi {first_name},\n\nI noticed Motive posted a \"Vice President, Sales Operations\" role in December that asks for a consistent view of \"pipeline coverage, conversion, forecast accuracy, and seller productivity.\" A posting from October asks the hire to own \"the monthly, quarterly, and annual forecasting processes\" for GTM functions.\n\nWho owns the definitions for those metrics today?\n\n{sender_name}",
+     "cites": [
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Five postings went up in the last 30 days and all of them are dated between 2026-12-02 and 2026-12-11 [1][2][3][11][12].",
+      "cites": [
+       1,
+       2,
+       3,
+       11,
+       12
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Vice President, Sales Operations\" posting was published on 2026-12-10 and asks for a consistent view of \"pipeline coverage, conversion, forecast accuracy, and seller productivity\" [3][4].",
+      "cites": [
+       3,
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "A posting dated 2026-10-29 is 45 days before the read date and asks the hire to own \"the monthly, quarterly, and annual forecasting processes\" for GTM functions [5].",
+      "cites": [
+       5
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The account's likely priority is the revenue work these postings describe on \"pipeline coverage, conversion, forecast accuracy, and seller productivity\" and on \"the monthly, quarterly, and annual forecasting processes\" [3][4][5].",
+      "cites": [
+       3,
+       4,
+       5
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Who owns the definitions for pipeline coverage and forecast accuracy today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How is the forecast run each month, quarter, and year?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Where does the pipeline data live and who keeps it accurate?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Team size and budget for the sales operations work",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Which CRM and forecasting tools are in use today",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether the open roles are filled or still hiring",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI noticed Motive posted a \"Vice President, Sales Operations\" role in December that asks for a consistent view of \"pipeline coverage, conversion, forecast accuracy, and seller productivity.\" A posting from October asks the hire to own \"the monthly, quarterly, and annual forecasting processes\" for GTM functions.\n\nWho owns the definitions for those metrics today?\n\n{sender_name}",
+      "cites": [
+       3,
+       4,
+       5
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "Five postings went up in the last 30 days and all of them are dated between 2026-12-02 and 2026-12-11 [1][2][3][11][12]."
+    },
+    {
+     "text": "The \"Vice President, Sales Operations\" posting was published on 2026-12-10 and asks for a consistent view of \"pipeline coverage, conversion, forecast accuracy, and seller productivity\" [3][4]."
+    },
+    {
+     "text": "A posting dated 2026-10-29 is 45 days before the read date and asks the hire to own \"the monthly, quarterly, and annual forecasting processes\" for GTM functions [5]."
+    }
+   ],
+   "priority": {
+    "text": "The account's likely priority is the revenue work these postings describe on \"pipeline coverage, conversion, forecast accuracy, and seller productivity\" and on \"the monthly, quarterly, and annual forecasting processes\" [3][4][5]."
+   },
+   "questions": [
+    "Who owns the definitions for pipeline coverage and forecast accuracy today?",
+    "How is the forecast run each month, quarter, and year?",
+    "Where does the pipeline data live and who keeps it accurate?"
+   ],
+   "unknowns": [
+    "Team size and budget for the sales operations work",
+    "Which CRM and forecasting tools are in use today",
+    "Whether the open roles are filled or still hiring"
+   ],
+   "first_touch": {
+    "subject": "Forecasting and pipeline work in your GTM postings",
+    "body": "Hi {first_name},\n\nI noticed Motive posted a \"Vice President, Sales Operations\" role in December that asks for a consistent view of \"pipeline coverage, conversion, forecast accuracy, and seller productivity.\" A posting from October asks the hire to own \"the monthly, quarterly, and annual forecasting processes\" for GTM functions.\n\nWho owns the definitions for those metrics today?\n\n{sender_name}",
+    "cites": [
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "Five postings went up in the last 30 days and all of them are dated between 2026-12-02 and 2026-12-11 [1][2][3][11][12].",
+     "cites": [
+      1,
+      2,
+      3,
+      11,
+      12
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Vice President, Sales Operations\" posting was published on 2026-12-10 and asks for a consistent view of \"pipeline coverage, conversion, forecast accuracy, and seller productivity\" [3][4].",
+     "cites": [
+      3,
+      4
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "A posting dated 2026-10-29 is 45 days before the read date and asks the hire to own \"the monthly, quarterly, and annual forecasting processes\" for GTM functions [5].",
+     "cites": [
+      5
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The account's likely priority is the revenue work these postings describe on \"pipeline coverage, conversion, forecast accuracy, and seller productivity\" and on \"the monthly, quarterly, and annual forecasting processes\" [3][4][5].",
+     "cites": [
+      3,
+      4,
+      5
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Who owns the definitions for pipeline coverage and forecast accuracy today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How is the forecast run each month, quarter, and year?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Where does the pipeline data live and who keeps it accurate?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Team size and budget for the sales operations work",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Which CRM and forecasting tools are in use today",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Whether the open roles are filled or still hiring",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI noticed Motive posted a \"Vice President, Sales Operations\" role in December that asks for a consistent view of \"pipeline coverage, conversion, forecast accuracy, and seller productivity.\" A posting from October asks the hire to own \"the monthly, quarterly, and annual forecasting processes\" for GTM functions.\n\nWho owns the definitions for those metrics today?\n\n{sender_name}",
+     "cites": [
+      3,
+      4,
+      5
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": true,
+  "needs_review": false
+ },
+ "cost_usd": 0.010195,
+ "ms": 57705
+}

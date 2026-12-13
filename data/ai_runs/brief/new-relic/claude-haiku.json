@@ -1,0 +1,380 @@
+{
+ "account": "New Relic",
+ "model": "claude-haiku",
+ "label": "Claude Haiku 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "c08d1baa088b8dac",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:23:45+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "New Relic had 41 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was Portland, OR. The US held 34% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "se7e82f6165",
+   "title": "Senior Salesforce Developer, Service Cloud",
+   "excerpt": "Senior Salesforce Developer, Service Cloud",
+   "posted": "2026-12-09",
+   "posting_id": "greenhouse:newrelic:5484599008",
+   "family": "crm"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "s57e3ec6436",
+   "title": "Revenue Operations Manager",
+   "excerpt": "Revenue Operations Manager",
+   "posted": "2026-11-16",
+   "posting_id": "greenhouse:newrelic:5469526008",
+   "family": "revops"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "sc361e861bb",
+   "title": "Revenue Operations Manager",
+   "excerpt": "Obsesses over scalable design, territory strategy, and revenue forecasting.",
+   "posted": "2026-11-16",
+   "posting_id": "greenhouse:newrelic:5469526008",
+   "family": "forecasting"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "sc355664943",
+   "title": "Senior Revenue Operations Manager- Order To Cash",
+   "excerpt": "Senior Revenue Operations Manager- Order To Cash",
+   "posted": "2026-10-22",
+   "posting_id": "greenhouse:newrelic:5430127008",
+   "family": "revops"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s2992006c89",
+   "title": "Director, Field Marketing - Americas",
+   "excerpt": "You have rich experience in managing field marketing teams, in B2B enterprise Software as a Service (SaaS) and account based marketing (ABM) and solution led selling, as well as a good understanding of Salesforce CRM and Marketo Marketing Automation platforms.",
+   "posted": "2026-08-03",
+   "posting_id": "greenhouse:newrelic:5368778008",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s458f975649",
+   "title": "Revenue Operations Manager",
+   "excerpt": "You will transition from being the first line of support to the strategic visionary, guiding our field teams, defining our data governance, owning the roadmap for our tech stack (Salesforce, 6sense, LinkedIn Sales Navigator, Salesloft, etc.).",
+   "posted": "2026-11-16",
+   "posting_id": "greenhouse:newrelic:5469526008",
+   "family": "stack"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "s49d314bea1",
+   "title": "Revenue Operations Manager",
+   "excerpt": "You will transition from being the first line of support to the strategic visionary, guiding our field teams, defining our data governance, owning the roadmap for our tech stack (Salesforce, 6sense, LinkedIn Sales Navigator, Salesloft, etc.).",
+   "posted": "2026-11-16",
+   "posting_id": "greenhouse:newrelic:5469526008",
+   "family": "stack"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "s8800a8e7b2",
+   "title": "Manager, GTM Planning, Systems & Automation",
+   "excerpt": "Manager, GTM Planning, Systems & Automation",
+   "posted": "2026-12-10",
+   "posting_id": "greenhouse:newrelic:5506721008",
+   "family": "pace"
+  },
+  "9": {
+   "kind": "signal",
+   "sid": "s4684e7228a",
+   "title": "Account Executive - Enterprise Sales",
+   "excerpt": "Account Executive - Enterprise Sales",
+   "posted": "2026-12-01",
+   "posting_id": "greenhouse:newrelic:5497331008",
+   "family": "pace"
+  },
+  "10": {
+   "kind": "signal",
+   "sid": "se40eac4b1a",
+   "title": "Account Executive - Enterprise Sales",
+   "excerpt": "Account Executive - Enterprise Sales",
+   "posted": "2026-12-01",
+   "posting_id": "greenhouse:newrelic:5497332008",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"New Relic had 41 open roles on its public job board on 2026-12-13 [0].\"}, {\"text\": \"Five postings in these sources went up in the last 30 days [1][2][8][9][10].\"}, {\"text\": \"The newest posting was published 2026-12-10 and is titled \\\"Manager, GTM Planning, Systems & Automation\\\" [8].\"}], \"priority\": {\"text\": \"The account's likely priority is the revenue operations work that the \\\"Revenue Operations Manager\\\" posting describes, and that work includes \\\"territory strategy\\\" and \\\"revenue forecasting\\\" [2][3].\"}, \"questions\": [\"Which team will own the \\\"Revenue Operations Manager\\\" role once it is filled?\", \"How does the team currently handle \\\"territory strategy\\\" and \\\"revenue forecasting\\\"?\", \"Which parts of the Salesforce stack does the \\\"Senior Salesforce Developer, Service Cloud\\\" role focus on?\"], \"unknowns\": [\"How many of the 41 open roles relate to revenue work\", \"Which tools the team uses day to day\", \"Whether the postings reflect a change in headcount plans\"], \"first_touch\": {\"subject\": \"Your recent revenue operations postings\", \"body\": \"Hi {first_name},\\n\\nI was looking at New Relic's public job board and noticed a few recent postings. \\\"Revenue Operations Manager\\\" went up in November, and it mentions \\\"revenue forecasting\\\" and \\\"territory strategy\\\" as part of the work. A \\\"Senior Salesforce Developer, Service Cloud\\\" role also went up in December.\\n\\nWhich of those areas is the biggest focus for your team right now?\\n\\n{sender_name}\", \"cites\": [1, 2, 3]}}",
+   "meta": {
+    "ms": 37649,
+    "input_tokens": 2,
+    "output_tokens": 9156,
+    "cache_write_tokens": 7492,
+    "cache_read_tokens": 1546,
+    "model": "claude-haiku-5-5",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.00609206
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "New Relic had 41 open roles on its public job board on 2026-12-13 [0]."
+     },
+     {
+      "text": "Five postings in these sources went up in the last 30 days [1][2][8][9][10]."
+     },
+     {
+      "text": "The newest posting was published 2026-12-10 and is titled \"Manager, GTM Planning, Systems & Automation\" [8]."
+     }
+    ],
+    "priority": {
+     "text": "The account's likely priority is the revenue operations work that the \"Revenue Operations Manager\" posting describes, and that work includes \"territory strategy\" and \"revenue forecasting\" [2][3]."
+    },
+    "questions": [
+     "Which team will own the \"Revenue Operations Manager\" role once it is filled?",
+     "How does the team currently handle \"territory strategy\" and \"revenue forecasting\"?",
+     "Which parts of the Salesforce stack does the \"Senior Salesforce Developer, Service Cloud\" role focus on?"
+    ],
+    "unknowns": [
+     "How many of the 41 open roles relate to revenue work",
+     "Which tools the team uses day to day",
+     "Whether the postings reflect a change in headcount plans"
+    ],
+    "first_touch": {
+     "subject": "Your recent revenue operations postings",
+     "body": "Hi {first_name},\n\nI was looking at New Relic's public job board and noticed a few recent postings. \"Revenue Operations Manager\" went up in November, and it mentions \"revenue forecasting\" and \"territory strategy\" as part of the work. A \"Senior Salesforce Developer, Service Cloud\" role also went up in December.\n\nWhich of those areas is the biggest focus for your team right now?\n\n{sender_name}",
+     "cites": [
+      1,
+      2,
+      3
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "New Relic had 41 open roles on its public job board on 2026-12-13 [0].",
+      "cites": [
+       0
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "Five postings in these sources went up in the last 30 days [1][2][8][9][10].",
+      "cites": [
+       1,
+       2,
+       8,
+       9,
+       10
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The newest posting was published 2026-12-10 and is titled \"Manager, GTM Planning, Systems & Automation\" [8].",
+      "cites": [
+       8
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The account's likely priority is the revenue operations work that the \"Revenue Operations Manager\" posting describes, and that work includes \"territory strategy\" and \"revenue forecasting\" [2][3].",
+      "cites": [
+       2,
+       3
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Which team will own the \"Revenue Operations Manager\" role once it is filled?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How does the team currently handle \"territory strategy\" and \"revenue forecasting\"?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Which parts of the Salesforce stack does the \"Senior Salesforce Developer, Service Cloud\" role focus on?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "How many of the 41 open roles relate to revenue work",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Which tools the team uses day to day",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether the postings reflect a change in headcount plans",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI was looking at New Relic's public job board and noticed a few recent postings. \"Revenue Operations Manager\" went up in November, and it mentions \"revenue forecasting\" and \"territory strategy\" as part of the work. A \"Senior Salesforce Developer, Service Cloud\" role also went up in December.\n\nWhich of those areas is the biggest focus for your team right now?\n\n{sender_name}",
+      "cites": [
+       1,
+       2,
+       3
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "New Relic had 41 open roles on its public job board on 2026-12-13 [0]."
+    },
+    {
+     "text": "Five postings in these sources went up in the last 30 days [1][2][8][9][10]."
+    },
+    {
+     "text": "The newest posting was published 2026-12-10 and is titled \"Manager, GTM Planning, Systems & Automation\" [8]."
+    }
+   ],
+   "priority": {
+    "text": "The account's likely priority is the revenue operations work that the \"Revenue Operations Manager\" posting describes, and that work includes \"territory strategy\" and \"revenue forecasting\" [2][3]."
+   },
+   "questions": [
+    "Which team will own the \"Revenue Operations Manager\" role once it is filled?",
+    "How does the team currently handle \"territory strategy\" and \"revenue forecasting\"?",
+    "Which parts of the Salesforce stack does the \"Senior Salesforce Developer, Service Cloud\" role focus on?"
+   ],
+   "unknowns": [
+    "How many of the 41 open roles relate to revenue work",
+    "Which tools the team uses day to day",
+    "Whether the postings reflect a change in headcount plans"
+   ],
+   "first_touch": {
+    "subject": "Your recent revenue operations postings",
+    "body": "Hi {first_name},\n\nI was looking at New Relic's public job board and noticed a few recent postings. \"Revenue Operations Manager\" went up in November, and it mentions \"revenue forecasting\" and \"territory strategy\" as part of the work. A \"Senior Salesforce Developer, Service Cloud\" role also went up in December.\n\nWhich of those areas is the biggest focus for your team right now?\n\n{sender_name}",
+    "cites": [
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "New Relic had 41 open roles on its public job board on 2026-12-13 [0].",
+     "cites": [
+      0
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "Five postings in these sources went up in the last 30 days [1][2][8][9][10].",
+     "cites": [
+      1,
+      2,
+      8,
+      9,
+      10
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The newest posting was published 2026-12-10 and is titled \"Manager, GTM Planning, Systems & Automation\" [8].",
+     "cites": [
+      8
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The account's likely priority is the revenue operations work that the \"Revenue Operations Manager\" posting describes, and that work includes \"territory strategy\" and \"revenue forecasting\" [2][3].",
+     "cites": [
+      2,
+      3
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Which team will own the \"Revenue Operations Manager\" role once it is filled?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How does the team currently handle \"territory strategy\" and \"revenue forecasting\"?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Which parts of the Salesforce stack does the \"Senior Salesforce Developer, Service Cloud\" role focus on?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "How many of the 41 open roles relate to revenue work",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Which tools the team uses day to day",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Whether the postings reflect a change in headcount plans",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI was looking at New Relic's public job board and noticed a few recent postings. \"Revenue Operations Manager\" went up in November, and it mentions \"revenue forecasting\" and \"territory strategy\" as part of the work. A \"Senior Salesforce Developer, Service Cloud\" role also went up in December.\n\nWhich of those areas is the biggest focus for your team right now?\n\n{sender_name}",
+     "cites": [
+      1,
+      2,
+      3
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.006092,
+ "ms": 37649
+}

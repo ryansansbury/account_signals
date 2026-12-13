@@ -1,0 +1,352 @@
+{
+ "account": "Divergent Technologies",
+ "model": "claude-sonnet",
+ "label": "Claude Sonnet 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "7b7ee902e5411479",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:18:27+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Divergent Technologies had 152 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was Torrance, CA. The US held 100% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s1ba90a5c9a",
+   "title": "Senior/Staff/Principal Loads and Dynamics Engineer",
+   "excerpt": "Senior/Staff/Principal Loads and Dynamics Engineer",
+   "posted": "2026-11-19",
+   "posting_id": "greenhouse:divergent:5481180008",
+   "family": "crm"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "s0a9eceefe1",
+   "title": "Staff Business Intelligence Analyst (Finance)",
+   "excerpt": "Staff Business Intelligence Analyst (Finance)",
+   "posted": "2026-08-07",
+   "posting_id": "greenhouse:divergent:5382633008",
+   "family": "analytics"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s3bdbd4dedc",
+   "title": "Program Management Operations Specialist",
+   "excerpt": "Experience with work on the Jira platform (managing user access, maintaining workflows, developing dashboards and reports, troubleshooting technical issues, and ensuring Jira is aligned with organizational processes and operational needs).",
+   "posted": "2026-11-03",
+   "posting_id": "greenhouse:divergent:5468853008",
+   "family": "stack"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s2a1213415a",
+   "title": "Operations Analyst",
+   "excerpt": "Microsoft Fabric or equivalent lakehouse platforms (Databricks, Snowflake): navigation and data extraction .",
+   "posted": "2026-10-22",
+   "posting_id": "greenhouse:divergent:5459805008",
+   "family": "stack"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s638418f28c",
+   "title": "Staff Business Intelligence Analyst (Finance)",
+   "excerpt": "Knowledge of cloud data platforms (Azure, Snowflake, Fabric, etc.) .",
+   "posted": "2026-08-07",
+   "posting_id": "greenhouse:divergent:5382633008",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "scbb0909adc",
+   "title": "Commercial Bid and Quote Manager",
+   "excerpt": "Commercial Bid and Quote Manager",
+   "posted": "2026-11-03",
+   "posting_id": "greenhouse:divergent:5468946008",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Divergent Technologies has a \\\"Commercial Bid and Quote Manager\\\" posting dated 2026-11-03 [6].\"}, {\"text\": \"Its \\\"Staff Business Intelligence Analyst (Finance)\\\" posting dated 2026-08-07 asks for \\\"Knowledge of cloud data platforms\\\" [2][5].\"}, {\"text\": \"The \\\"Operations Analyst\\\" posting dated 2026-10-22 mentions \\\"data extraction\\\" from \\\"lakehouse platforms\\\" [4].\"}], \"priority\": {\"text\": \"The likely revenue priority is the commercial work named in the title \\\"Commercial Bid and Quote Manager\\\" [6].\", \"cites\": [6]}, \"questions\": [\"How does your team prepare and track commercial bids and quotes today?\", \"What reporting does your finance team rely on most?\", \"Which systems hold your sales and quote data today?\"], \"unknowns\": [\"Duties of the bid and quote role\", \"Which CRM the company uses\", \"Who owns pipeline reporting and forecasting\", \"Any planned budget or timeline\"], \"first_touch\": {\"subject\": \"Your \\\"Commercial Bid and Quote Manager\\\" posting\", \"body\": \"Hi {first_name},\\n\\nI saw your \\\"Commercial Bid and Quote Manager\\\" posting from November. I also saw your \\\"Staff Business Intelligence Analyst (Finance)\\\" posting from August.\\n\\nOur team provides revenue operations services such as CRM cleanup and pipeline reporting.\\n\\nHow does your team track bids and quotes today?\\n\\n{sender_name}\", \"cites\": [6, 2]}}",
+   "meta": {
+    "ms": 14267,
+    "input_tokens": 2,
+    "output_tokens": 1955,
+    "cache_write_tokens": 7172,
+    "cache_read_tokens": 1545,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.0483965
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Divergent Technologies has a \"Commercial Bid and Quote Manager\" posting dated 2026-11-03 [6]."
+     },
+     {
+      "text": "Its \"Staff Business Intelligence Analyst (Finance)\" posting dated 2026-08-07 asks for \"Knowledge of cloud data platforms\" [2][5]."
+     },
+     {
+      "text": "The \"Operations Analyst\" posting dated 2026-10-22 mentions \"data extraction\" from \"lakehouse platforms\" [4]."
+     }
+    ],
+    "priority": {
+     "text": "The likely revenue priority is the commercial work named in the title \"Commercial Bid and Quote Manager\" [6].",
+     "cites": [
+      6
+     ]
+    },
+    "questions": [
+     "How does your team prepare and track commercial bids and quotes today?",
+     "What reporting does your finance team rely on most?",
+     "Which systems hold your sales and quote data today?"
+    ],
+    "unknowns": [
+     "Duties of the bid and quote role",
+     "Which CRM the company uses",
+     "Who owns pipeline reporting and forecasting",
+     "Any planned budget or timeline"
+    ],
+    "first_touch": {
+     "subject": "Your \"Commercial Bid and Quote Manager\" posting",
+     "body": "Hi {first_name},\n\nI saw your \"Commercial Bid and Quote Manager\" posting from November. I also saw your \"Staff Business Intelligence Analyst (Finance)\" posting from August.\n\nOur team provides revenue operations services such as CRM cleanup and pipeline reporting.\n\nHow does your team track bids and quotes today?\n\n{sender_name}",
+     "cites": [
+      6,
+      2
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Divergent Technologies has a \"Commercial Bid and Quote Manager\" posting dated 2026-11-03 [6].",
+      "cites": [
+       6
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "Its \"Staff Business Intelligence Analyst (Finance)\" posting dated 2026-08-07 asks for \"Knowledge of cloud data platforms\" [2][5].",
+      "cites": [
+       2,
+       5
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Operations Analyst\" posting dated 2026-10-22 mentions \"data extraction\" from \"lakehouse platforms\" [4].",
+      "cites": [
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The likely revenue priority is the commercial work named in the title \"Commercial Bid and Quote Manager\" [6].",
+      "cites": [
+       6
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How does your team prepare and track commercial bids and quotes today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What reporting does your finance team rely on most?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Which systems hold your sales and quote data today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Duties of the bid and quote role",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Which CRM the company uses",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Who owns pipeline reporting and forecasting",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Any planned budget or timeline",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw your \"Commercial Bid and Quote Manager\" posting from November. I also saw your \"Staff Business Intelligence Analyst (Finance)\" posting from August.\n\nOur team provides revenue operations services such as CRM cleanup and pipeline reporting.\n\nHow does your team track bids and quotes today?\n\n{sender_name}",
+      "cites": [
+       6,
+       2
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "Divergent Technologies has a \"Commercial Bid and Quote Manager\" posting dated 2026-11-03 [6]."
+    },
+    {
+     "text": "Its \"Staff Business Intelligence Analyst (Finance)\" posting dated 2026-08-07 asks for \"Knowledge of cloud data platforms\" [2][5]."
+    },
+    {
+     "text": "The \"Operations Analyst\" posting dated 2026-10-22 mentions \"data extraction\" from \"lakehouse platforms\" [4]."
+    }
+   ],
+   "priority": {
+    "text": "The likely revenue priority is the commercial work named in the title \"Commercial Bid and Quote Manager\" [6].",
+    "cites": [
+     6
+    ]
+   },
+   "questions": [
+    "How does your team prepare and track commercial bids and quotes today?",
+    "What reporting does your finance team rely on most?",
+    "Which systems hold your sales and quote data today?"
+   ],
+   "unknowns": [
+    "Duties of the bid and quote role",
+    "Which CRM the company uses",
+    "Who owns pipeline reporting and forecasting",
+    "Any planned budget or timeline"
+   ],
+   "first_touch": {
+    "subject": "Your \"Commercial Bid and Quote Manager\" posting",
+    "body": "Hi {first_name},\n\nI saw your \"Commercial Bid and Quote Manager\" posting from November. I also saw your \"Staff Business Intelligence Analyst (Finance)\" posting from August.\n\nOur team provides revenue operations services such as CRM cleanup and pipeline reporting.\n\nHow does your team track bids and quotes today?\n\n{sender_name}",
+    "cites": [
+     6,
+     2
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "Divergent Technologies has a \"Commercial Bid and Quote Manager\" posting dated 2026-11-03 [6].",
+     "cites": [
+      6
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "Its \"Staff Business Intelligence Analyst (Finance)\" posting dated 2026-08-07 asks for \"Knowledge of cloud data platforms\" [2][5].",
+     "cites": [
+      2,
+      5
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Operations Analyst\" posting dated 2026-10-22 mentions \"data extraction\" from \"lakehouse platforms\" [4].",
+     "cites": [
+      4
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The likely revenue priority is the commercial work named in the title \"Commercial Bid and Quote Manager\" [6].",
+     "cites": [
+      6
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How does your team prepare and track commercial bids and quotes today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What reporting does your finance team rely on most?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Which systems hold your sales and quote data today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Duties of the bid and quote role",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Which CRM the company uses",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Who owns pipeline reporting and forecasting",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Any planned budget or timeline",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI saw your \"Commercial Bid and Quote Manager\" posting from November. I also saw your \"Staff Business Intelligence Analyst (Finance)\" posting from August.\n\nOur team provides revenue operations services such as CRM cleanup and pipeline reporting.\n\nHow does your team track bids and quotes today?\n\n{sender_name}",
+     "cites": [
+      6,
+      2
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.048397,
+ "ms": 14267
+}

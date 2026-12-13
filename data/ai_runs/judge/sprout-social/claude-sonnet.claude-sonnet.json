@@ -1,0 +1,61 @@
+{
+ "account": "Sprout Social",
+ "split": "briefs",
+ "brief_model": "claude-sonnet",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "9003c5065fc31792",
+ "input_hash": "55285d495ea48b53",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:41:56+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 4272,
+    "input_tokens": 2,
+    "output_tokens": 558,
+    "cache_write_tokens": 26230,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.1105842
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-11-09 date and the quoted line match the posting."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-11-19 date and the quoted integration work match the posting."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "Both titles and dates match the source lines, and both postings describe selling work."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "Both quotes match, and treating this work as part of a likely priority is a hedged, fair reading of the postings."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The posting titles, November dates, both quotes and the Gong Forecasting rollout match the cited postings."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.110584,
+ "ms": 4272
+}

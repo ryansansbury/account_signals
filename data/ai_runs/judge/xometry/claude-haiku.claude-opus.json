@@ -1,0 +1,61 @@
+{
+ "account": "Xometry",
+ "split": "briefs",
+ "brief_model": "claude-haiku",
+ "judge": "claude-opus",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "8dcc8889ef4bf0fc",
+ "input_hash": "870574ed6e7e8aa5",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Opus 5.5",
+ "recorded_at": "2026-12-13T17:42:33+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 6130,
+    "input_tokens": 2,
+    "output_tokens": 676,
+    "cache_write_tokens": 24267,
+    "cache_read_tokens": 803,
+    "model": "claude-opus-5-5",
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.2078246
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "Source [0] gives 144 open roles on the public job board on 2026-12-13."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The four cited postings run from 2026-10-16 to 2026-11-13 with the titles given, and each one covers revenue, forecasting, or contract and invoice work."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The quote matches the text of the Director of Global Revenue Accounting posting cited as [4]."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "Both quotes match the cited sales operations postings, which describe rebuilding sales tech and building quota and forecasting models, so naming that revenue work as the likely priority is a fair reading."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The titles, the October and November posting months, and both quotes match the cited postings [3][5][7][9]."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.207825,
+ "ms": 6130
+}

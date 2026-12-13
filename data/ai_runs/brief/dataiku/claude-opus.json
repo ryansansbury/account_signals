@@ -1,0 +1,401 @@
+{
+ "account": "Dataiku",
+ "model": "claude-opus",
+ "label": "Claude Opus 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "d4d9cff3241fc128",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:05:47+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Dataiku had 29 open roles on its public job board on 2026-12-13. The US held 77% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s9dc2724b49",
+   "title": "Salesforce Administrator",
+   "excerpt": "Salesforce Administrator",
+   "posted": "2026-12-08",
+   "posting_id": "greenhouse:dataiku:6281521004",
+   "family": "crm"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "s84451b3c16",
+   "title": "Analytics Engineer",
+   "excerpt": "Analytics Engineer",
+   "posted": "2026-12-02",
+   "posting_id": "greenhouse:dataiku:6271324004",
+   "family": "analytics"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s97793f38da",
+   "title": "Business Development Representative",
+   "excerpt": "You'll open doors across the US, both with greenfield accounts and within our existing customers, spark interest in how AI can drive real business outcomes, and build a qualified pipeline with our Account Executives.",
+   "posted": "2026-11-23",
+   "posting_id": "greenhouse:dataiku:6266597004",
+   "family": "territory"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s29968117aa",
+   "title": "Salesforce Administrator",
+   "excerpt": "It is tightly connected to NetSuite, Dataiku DSS and Workato, so every change matters.",
+   "posted": "2026-12-08",
+   "posting_id": "greenhouse:dataiku:6281521004",
+   "family": "stack"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s2c4e778f84",
+   "title": "Sr Data Platform Engineer",
+   "excerpt": "The technical day-to-day will primarily be within the Data Platform built using Snowflake, Dataiku & GitHub.",
+   "posted": "2026-11-24",
+   "posting_id": "greenhouse:dataiku:6270038004",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s334cfd5bf2",
+   "title": "Salesforce Administrator",
+   "excerpt": "It is tightly connected to NetSuite, Dataiku DSS and Workato, so every change matters.",
+   "posted": "2026-12-08",
+   "posting_id": "greenhouse:dataiku:6281521004",
+   "family": "stack"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "s2e88d76167",
+   "title": "Enterprise Account Executive",
+   "excerpt": "Enterprise Account Executive",
+   "posted": "2026-12-11",
+   "posting_id": "greenhouse:dataiku:6288501004",
+   "family": "pace"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "s01bbe08112",
+   "title": "Strategic Account Executive",
+   "excerpt": "Strategic Account Executive",
+   "posted": "2026-12-10",
+   "posting_id": "greenhouse:dataiku:6288507004",
+   "family": "pace"
+  },
+  "9": {
+   "kind": "signal",
+   "sid": "s0d71363e67",
+   "title": "Sr Sales Engineer I (West)",
+   "excerpt": "Sr Sales Engineer I (West)",
+   "posted": "2026-12-10",
+   "posting_id": "greenhouse:dataiku:6275319004",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"The \\\"Salesforce Administrator\\\" posting from 2026-12-08 names NetSuite and Workato as connected tools and says \\\"every change matters\\\" [1][4][6].\"}, {\"text\": \"Three sales postings went up between 2026-12-10 and 2026-12-11 for an \\\"Enterprise Account Executive\\\", a \\\"Strategic Account Executive\\\", and a \\\"Sr Sales Engineer I (West)\\\" [7][8][9].\"}, {\"text\": \"The \\\"Business Development Representative\\\" posting from 2026-11-23 says the role will \\\"build a qualified pipeline with our Account Executives\\\" [3].\"}], \"priority\": {\"text\": \"Dataiku's likely priority is selling and building pipeline through hires for an \\\"Enterprise Account Executive\\\", a \\\"Strategic Account Executive\\\", and a \\\"Business Development Representative\\\" who will \\\"build a qualified pipeline\\\" and for a \\\"Salesforce Administrator\\\" on its CRM [1][3][7][8].\"}, \"questions\": [\"How do the account executive and business development teams track shared pipeline in Salesforce today?\", \"What changes to Salesforce do you expect once the new administrator starts?\", \"How do you report on pipeline and forecasts across greenfield accounts and existing customers?\"], \"unknowns\": [\"Who owns revenue operations\", \"Current forecasting process\", \"Sales team size and quota structure\", \"Budget and timing for CRM work\"], \"first_touch\": {\"subject\": \"Your Salesforce Administrator posting\", \"body\": \"Hi {first_name},\\n\\nI saw Dataiku posted a \\\"Salesforce Administrator\\\" role in December. The posting says Salesforce connects to NetSuite and Workato and that \\\"every change matters.\\\"\\n\\nI also noticed an \\\"Enterprise Account Executive\\\" posting and a \\\"Strategic Account Executive\\\" posting in December. A \\\"Business Development Representative\\\" posting from November talks about building \\\"a qualified pipeline\\\" with your account executives.\\n\\nWe work with teams on CRM cleanup, pipeline reporting, and forecasting. Who looks after Salesforce reporting on your side today?\\n\\n{sender_name}\", \"cites\": [1, 3, 4, 6, 7, 8]}}",
+   "meta": {
+    "ms": 28150,
+    "input_tokens": 2,
+    "output_tokens": 3091,
+    "cache_write_tokens": 7245,
+    "cache_read_tokens": 1546,
+    "model": "claude-opus-5-5",
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.1200972
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "The \"Salesforce Administrator\" posting from 2026-12-08 names NetSuite and Workato as connected tools and says \"every change matters\" [1][4][6]."
+     },
+     {
+      "text": "Three sales postings went up between 2026-12-10 and 2026-12-11 for an \"Enterprise Account Executive\", a \"Strategic Account Executive\", and a \"Sr Sales Engineer I (West)\" [7][8][9]."
+     },
+     {
+      "text": "The \"Business Development Representative\" posting from 2026-11-23 says the role will \"build a qualified pipeline with our Account Executives\" [3]."
+     }
+    ],
+    "priority": {
+     "text": "Dataiku's likely priority is selling and building pipeline through hires for an \"Enterprise Account Executive\", a \"Strategic Account Executive\", and a \"Business Development Representative\" who will \"build a qualified pipeline\" and for a \"Salesforce Administrator\" on its CRM [1][3][7][8]."
+    },
+    "questions": [
+     "How do the account executive and business development teams track shared pipeline in Salesforce today?",
+     "What changes to Salesforce do you expect once the new administrator starts?",
+     "How do you report on pipeline and forecasts across greenfield accounts and existing customers?"
+    ],
+    "unknowns": [
+     "Who owns revenue operations",
+     "Current forecasting process",
+     "Sales team size and quota structure",
+     "Budget and timing for CRM work"
+    ],
+    "first_touch": {
+     "subject": "Your Salesforce Administrator posting",
+     "body": "Hi {first_name},\n\nI saw Dataiku posted a \"Salesforce Administrator\" role in December. The posting says Salesforce connects to NetSuite and Workato and that \"every change matters.\"\n\nI also noticed an \"Enterprise Account Executive\" posting and a \"Strategic Account Executive\" posting in December. A \"Business Development Representative\" posting from November talks about building \"a qualified pipeline\" with your account executives.\n\nWe work with teams on CRM cleanup, pipeline reporting, and forecasting. Who looks after Salesforce reporting on your side today?\n\n{sender_name}",
+     "cites": [
+      1,
+      3,
+      4,
+      6,
+      7,
+      8
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "The \"Salesforce Administrator\" posting from 2026-12-08 names NetSuite and Workato as connected tools and says \"every change matters\" [1][4][6].",
+      "cites": [
+       1,
+       4,
+       6
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "Three sales postings went up between 2026-12-10 and 2026-12-11 for an \"Enterprise Account Executive\", a \"Strategic Account Executive\", and a \"Sr Sales Engineer I (West)\" [7][8][9].",
+      "cites": [
+       7,
+       8,
+       9
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Business Development Representative\" posting from 2026-11-23 says the role will \"build a qualified pipeline with our Account Executives\" [3].",
+      "cites": [
+       3
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "Dataiku's likely priority is selling and building pipeline through hires for an \"Enterprise Account Executive\", a \"Strategic Account Executive\", and a \"Business Development Representative\" who will \"build a qualified pipeline\" and for a \"Salesforce Administrator\" on its CRM [1][3][7][8].",
+      "cites": [
+       1,
+       3,
+       7,
+       8
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How do the account executive and business development teams track shared pipeline in Salesforce today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What changes to Salesforce do you expect once the new administrator starts?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How do you report on pipeline and forecasts across greenfield accounts and existing customers?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Who owns revenue operations",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Current forecasting process",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Sales team size and quota structure",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Budget and timing for CRM work",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw Dataiku posted a \"Salesforce Administrator\" role in December. The posting says Salesforce connects to NetSuite and Workato and that \"every change matters.\"\n\nI also noticed an \"Enterprise Account Executive\" posting and a \"Strategic Account Executive\" posting in December. A \"Business Development Representative\" posting from November talks about building \"a qualified pipeline\" with your account executives.\n\nWe work with teams on CRM cleanup, pipeline reporting, and forecasting. Who looks after Salesforce reporting on your side today?\n\n{sender_name}",
+      "cites": [
+       1,
+       3,
+       4,
+       6,
+       7,
+       8
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "The \"Salesforce Administrator\" posting from 2026-12-08 names NetSuite and Workato as connected tools and says \"every change matters\" [1][4][6]."
+    },
+    {
+     "text": "Three sales postings went up between 2026-12-10 and 2026-12-11 for an \"Enterprise Account Executive\", a \"Strategic Account Executive\", and a \"Sr Sales Engineer I (West)\" [7][8][9]."
+    },
+    {
+     "text": "The \"Business Development Representative\" posting from 2026-11-23 says the role will \"build a qualified pipeline with our Account Executives\" [3]."
+    }
+   ],
+   "priority": {
+    "text": "Dataiku's likely priority is selling and building pipeline through hires for an \"Enterprise Account Executive\", a \"Strategic Account Executive\", and a \"Business Development Representative\" who will \"build a qualified pipeline\" and for a \"Salesforce Administrator\" on its CRM [1][3][7][8]."
+   },
+   "questions": [
+    "How do the account executive and business development teams track shared pipeline in Salesforce today?",
+    "What changes to Salesforce do you expect once the new administrator starts?",
+    "How do you report on pipeline and forecasts across greenfield accounts and existing customers?"
+   ],
+   "unknowns": [
+    "Who owns revenue operations",
+    "Current forecasting process",
+    "Sales team size and quota structure",
+    "Budget and timing for CRM work"
+   ],
+   "first_touch": {
+    "subject": "Your Salesforce Administrator posting",
+    "body": "Hi {first_name},\n\nI saw Dataiku posted a \"Salesforce Administrator\" role in December. The posting says Salesforce connects to NetSuite and Workato and that \"every change matters.\"\n\nI also noticed an \"Enterprise Account Executive\" posting and a \"Strategic Account Executive\" posting in December. A \"Business Development Representative\" posting from November talks about building \"a qualified pipeline\" with your account executives.\n\nWe work with teams on CRM cleanup, pipeline reporting, and forecasting. Who looks after Salesforce reporting on your side today?\n\n{sender_name}",
+    "cites": [
+     1,
+     3,
+     4,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "The \"Salesforce Administrator\" posting from 2026-12-08 names NetSuite and Workato as connected tools and says \"every change matters\" [1][4][6].",
+     "cites": [
+      1,
+      4,
+      6
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "Three sales postings went up between 2026-12-10 and 2026-12-11 for an \"Enterprise Account Executive\", a \"Strategic Account Executive\", and a \"Sr Sales Engineer I (West)\" [7][8][9].",
+     "cites": [
+      7,
+      8,
+      9
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Business Development Representative\" posting from 2026-11-23 says the role will \"build a qualified pipeline with our Account Executives\" [3].",
+     "cites": [
+      3
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "Dataiku's likely priority is selling and building pipeline through hires for an \"Enterprise Account Executive\", a \"Strategic Account Executive\", and a \"Business Development Representative\" who will \"build a qualified pipeline\" and for a \"Salesforce Administrator\" on its CRM [1][3][7][8].",
+     "cites": [
+      1,
+      3,
+      7,
+      8
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How do the account executive and business development teams track shared pipeline in Salesforce today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What changes to Salesforce do you expect once the new administrator starts?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How do you report on pipeline and forecasts across greenfield accounts and existing customers?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Who owns revenue operations",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Current forecasting process",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Sales team size and quota structure",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Budget and timing for CRM work",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI saw Dataiku posted a \"Salesforce Administrator\" role in December. The posting says Salesforce connects to NetSuite and Workato and that \"every change matters.\"\n\nI also noticed an \"Enterprise Account Executive\" posting and a \"Strategic Account Executive\" posting in December. A \"Business Development Representative\" posting from November talks about building \"a qualified pipeline\" with your account executives.\n\nWe work with teams on CRM cleanup, pipeline reporting, and forecasting. Who looks after Salesforce reporting on your side today?\n\n{sender_name}",
+     "cites": [
+      1,
+      3,
+      4,
+      6,
+      7,
+      8
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.120097,
+ "ms": 28150
+}

@@ -1,0 +1,345 @@
+{
+ "account": "Quantum Metric",
+ "model": "claude-sonnet",
+ "label": "Claude Sonnet 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "f1bdb5384362f74d",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:20:14+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Quantum Metric had 9 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was Boston, MA. The US held 44% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "se4e8891e62",
+   "title": "Senior / Strategic Account Executive - UK",
+   "excerpt": "As part of the Sales team at Quantum Metric, you will be responsible for full life-cycle sales within a greenfield territory of enterprise accounts.",
+   "posted": "2026-11-09",
+   "posting_id": "lever:quantummetric:aa79d63e-ef97-412d-928c-09c2eaf26958",
+   "family": "territory"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "s019fdd5d74",
+   "title": "Enterprise Account Executive",
+   "excerpt": "As an Account Executive at Quantum Metric, you will spearhead full life-cycle sales within a greenfield territory, focusing on acquiring and expanding enterprise-level accounts.",
+   "posted": "2026-08-06",
+   "posting_id": "lever:quantummetric:d998d7cb-a919-43b0-9502-496ad0e45982",
+   "family": "territory"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s85548c047d",
+   "title": "GTM AI & Technology Adoption Manager",
+   "excerpt": "Working knowledge of Salesforce data models and reporting.",
+   "posted": "2026-12-02",
+   "posting_id": "lever:quantummetric:50636fad-313a-47d7-a9bf-7d07476b79ab",
+   "family": "stack"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s908fcdfe00",
+   "title": "Enterprise Account Executive",
+   "excerpt": "Proficient with CRM systems (e.g., Salesforce).",
+   "posted": "2026-08-06",
+   "posting_id": "lever:quantummetric:d998d7cb-a919-43b0-9502-496ad0e45982",
+   "family": "stack"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s78fe5574a0",
+   "title": "Strategic Account Executive",
+   "excerpt": "Strategic Account Executive",
+   "posted": "2026-11-02",
+   "posting_id": "lever:quantummetric:8ab30f6b-6c59-46c7-9379-6561d65bdd88",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"The \\\"Senior / Strategic Account Executive - UK\\\" posting from 2026-11-09 describes \\\"full life-cycle sales within a greenfield territory of enterprise accounts\\\" [1].\"}, {\"text\": \"The \\\"Enterprise Account Executive\\\" posting from 2026-08-06 also describes a \\\"greenfield territory\\\" and asks candidates to be \\\"Proficient with CRM systems (e.g., Salesforce)\\\" [2][4].\"}, {\"text\": \"The \\\"GTM AI & Technology Adoption Manager\\\" posting from 2026-12-02 lists \\\"Working knowledge of Salesforce data models and reporting\\\" [3].\"}], \"priority\": {\"text\": \"The likely priority is \\\"full life-cycle sales\\\" in greenfield territory for enterprise accounts, and a separate posting asks for \\\"Working knowledge of Salesforce data models and reporting\\\" [1][2][3].\"}, \"questions\": [\"How do you plan and assign your greenfield territories today?\", \"What does your team use Salesforce reporting for most often?\", \"How do you currently build your sales forecast?\"], \"unknowns\": [\"Who owns CRM and pipeline reporting\", \"How territories are planned\", \"How forecasting is run today\", \"Whether outside help is being considered\"], \"first_touch\": {\"subject\": \"Your greenfield territory sales roles\", \"body\": \"Hi {first_name},\\n\\nI saw your Senior / Strategic Account Executive posting for the UK from November and your Enterprise Account Executive posting from August. Both describe full life-cycle sales in a greenfield territory. Your December posting for a GTM AI & Technology Adoption Manager also lists working knowledge of Salesforce data models and reporting.\\n\\nWho looks after territory planning on your team today?\\n\\n{sender_name}\", \"cites\": [1, 2, 3]}}",
+   "meta": {
+    "ms": 13014,
+    "input_tokens": 2,
+    "output_tokens": 1906,
+    "cache_write_tokens": 7109,
+    "cache_read_tokens": 1545,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.0476545
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "The \"Senior / Strategic Account Executive - UK\" posting from 2026-11-09 describes \"full life-cycle sales within a greenfield territory of enterprise accounts\" [1]."
+     },
+     {
+      "text": "The \"Enterprise Account Executive\" posting from 2026-08-06 also describes a \"greenfield territory\" and asks candidates to be \"Proficient with CRM systems (e.g., Salesforce)\" [2][4]."
+     },
+     {
+      "text": "The \"GTM AI & Technology Adoption Manager\" posting from 2026-12-02 lists \"Working knowledge of Salesforce data models and reporting\" [3]."
+     }
+    ],
+    "priority": {
+     "text": "The likely priority is \"full life-cycle sales\" in greenfield territory for enterprise accounts, and a separate posting asks for \"Working knowledge of Salesforce data models and reporting\" [1][2][3]."
+    },
+    "questions": [
+     "How do you plan and assign your greenfield territories today?",
+     "What does your team use Salesforce reporting for most often?",
+     "How do you currently build your sales forecast?"
+    ],
+    "unknowns": [
+     "Who owns CRM and pipeline reporting",
+     "How territories are planned",
+     "How forecasting is run today",
+     "Whether outside help is being considered"
+    ],
+    "first_touch": {
+     "subject": "Your greenfield territory sales roles",
+     "body": "Hi {first_name},\n\nI saw your Senior / Strategic Account Executive posting for the UK from November and your Enterprise Account Executive posting from August. Both describe full life-cycle sales in a greenfield territory. Your December posting for a GTM AI & Technology Adoption Manager also lists working knowledge of Salesforce data models and reporting.\n\nWho looks after territory planning on your team today?\n\n{sender_name}",
+     "cites": [
+      1,
+      2,
+      3
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "The \"Senior / Strategic Account Executive - UK\" posting from 2026-11-09 describes \"full life-cycle sales within a greenfield territory of enterprise accounts\" [1].",
+      "cites": [
+       1
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Enterprise Account Executive\" posting from 2026-08-06 also describes a \"greenfield territory\" and asks candidates to be \"Proficient with CRM systems (e.g., Salesforce)\" [2][4].",
+      "cites": [
+       2,
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"GTM AI & Technology Adoption Manager\" posting from 2026-12-02 lists \"Working knowledge of Salesforce data models and reporting\" [3].",
+      "cites": [
+       3
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The likely priority is \"full life-cycle sales\" in greenfield territory for enterprise accounts, and a separate posting asks for \"Working knowledge of Salesforce data models and reporting\" [1][2][3].",
+      "cites": [
+       1,
+       2,
+       3
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How do you plan and assign your greenfield territories today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What does your team use Salesforce reporting for most often?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How do you currently build your sales forecast?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Who owns CRM and pipeline reporting",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "How territories are planned",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "How forecasting is run today",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether outside help is being considered",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw your Senior / Strategic Account Executive posting for the UK from November and your Enterprise Account Executive posting from August. Both describe full life-cycle sales in a greenfield territory. Your December posting for a GTM AI & Technology Adoption Manager also lists working knowledge of Salesforce data models and reporting.\n\nWho looks after territory planning on your team today?\n\n{sender_name}",
+      "cites": [
+       1,
+       2,
+       3
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "The \"Senior / Strategic Account Executive - UK\" posting from 2026-11-09 describes \"full life-cycle sales within a greenfield territory of enterprise accounts\" [1]."
+    },
+    {
+     "text": "The \"Enterprise Account Executive\" posting from 2026-08-06 also describes a \"greenfield territory\" and asks candidates to be \"Proficient with CRM systems (e.g., Salesforce)\" [2][4]."
+    },
+    {
+     "text": "The \"GTM AI & Technology Adoption Manager\" posting from 2026-12-02 lists \"Working knowledge of Salesforce data models and reporting\" [3]."
+    }
+   ],
+   "priority": {
+    "text": "The likely priority is \"full life-cycle sales\" in greenfield territory for enterprise accounts, and a separate posting asks for \"Working knowledge of Salesforce data models and reporting\" [1][2][3]."
+   },
+   "questions": [
+    "How do you plan and assign your greenfield territories today?",
+    "What does your team use Salesforce reporting for most often?",
+    "How do you currently build your sales forecast?"
+   ],
+   "unknowns": [
+    "Who owns CRM and pipeline reporting",
+    "How territories are planned",
+    "How forecasting is run today",
+    "Whether outside help is being considered"
+   ],
+   "first_touch": {
+    "subject": "Your greenfield territory sales roles",
+    "body": "Hi {first_name},\n\nI saw your Senior / Strategic Account Executive posting for the UK from November and your Enterprise Account Executive posting from August. Both describe full life-cycle sales in a greenfield territory. Your December posting for a GTM AI & Technology Adoption Manager also lists working knowledge of Salesforce data models and reporting.\n\nWho looks after territory planning on your team today?\n\n{sender_name}",
+    "cites": [
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "The \"Senior / Strategic Account Executive - UK\" posting from 2026-11-09 describes \"full life-cycle sales within a greenfield territory of enterprise accounts\" [1].",
+     "cites": [
+      1
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Enterprise Account Executive\" posting from 2026-08-06 also describes a \"greenfield territory\" and asks candidates to be \"Proficient with CRM systems (e.g., Salesforce)\" [2][4].",
+     "cites": [
+      2,
+      4
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"GTM AI & Technology Adoption Manager\" posting from 2026-12-02 lists \"Working knowledge of Salesforce data models and reporting\" [3].",
+     "cites": [
+      3
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The likely priority is \"full life-cycle sales\" in greenfield territory for enterprise accounts, and a separate posting asks for \"Working knowledge of Salesforce data models and reporting\" [1][2][3].",
+     "cites": [
+      1,
+      2,
+      3
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How do you plan and assign your greenfield territories today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What does your team use Salesforce reporting for most often?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How do you currently build your sales forecast?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Who owns CRM and pipeline reporting",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "How territories are planned",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "How forecasting is run today",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Whether outside help is being considered",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI saw your Senior / Strategic Account Executive posting for the UK from November and your Enterprise Account Executive posting from August. Both describe full life-cycle sales in a greenfield territory. Your December posting for a GTM AI & Technology Adoption Manager also lists working knowledge of Salesforce data models and reporting.\n\nWho looks after territory planning on your team today?\n\n{sender_name}",
+     "cites": [
+      1,
+      2,
+      3
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.047655,
+ "ms": 13014
+}

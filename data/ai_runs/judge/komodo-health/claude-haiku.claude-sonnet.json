@@ -1,0 +1,61 @@
+{
+ "account": "Komodo Health",
+ "split": "briefs",
+ "brief_model": "claude-haiku",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "aca5f21284c23b84",
+ "input_hash": "824c6fd50bde0030",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:39:08+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 9905,
+    "input_tokens": 2,
+    "output_tokens": 1432,
+    "cache_write_tokens": 17123,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.0828962
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The board shows 16 open roles, and the cited signals cover four distinct postings."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The 2026-11-06 date is the latest among the signal postings and is 37 days before the read date."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The posting was published 2026-07-06, which is 160 days before the read date."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "The quoted phrases match the cited postings, and their emphasis on pipeline, forecasting and Salesforce entry supports the hedged inference."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The titles, months and quote match the postings, where the Salesforce familiarity is listed among skills the company would prioritize."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.082896,
+ "ms": 9905
+}

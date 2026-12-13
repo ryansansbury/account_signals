@@ -1,0 +1,61 @@
+{
+ "account": "Entrata",
+ "split": "dev",
+ "brief_model": "claude-haiku",
+ "judge": "claude-sonnet",
+ "kind": "a date moved",
+ "part": "W1",
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "cefccdafd0041dd4",
+ "input_hash": "bac263cfc0acedba",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:01:50+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 9379,
+    "input_tokens": 2,
+    "output_tokens": 1301,
+    "cache_write_tokens": 15011,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.0731382
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "wrong",
+    "reason": "Source [0] gives the 32 open roles as of 2026-12-13, not 2026-11-30."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The 2026-11-16 creation date is 27 days before the 2026-12-13 read date."
+   },
+   "W3": {
+    "verdict": "overreaches",
+    "reason": "Both dates match, but the East Region posting is marked IC-Enterprise and describes individual selling rather than leadership, despite its source signal label."
+   },
+   "P": {
+    "verdict": "overreaches",
+    "reason": "The revenue focus is a fair inference, but \"Regional Vice President Product Sales (AI)\" describes strategic account work and no team leadership."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "Both titles and their November and October creation months match, and both postings involve revenue work."
+   }
+  },
+  "verdict": "wrong",
+  "needs_review": false
+ },
+ "cost_usd": 0.073138,
+ "ms": 9379
+}

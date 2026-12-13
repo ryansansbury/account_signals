@@ -1,0 +1,388 @@
+{
+ "account": "Navan",
+ "model": "claude-sonnet",
+ "label": "Claude Sonnet 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "38b82dfa3a3acb42",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:13:18+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Navan had 176 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was New York, NY. The US held 59% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s1f5bce2838",
+   "title": "Senior GTM Engineer",
+   "excerpt": "Senior GTM Engineer",
+   "posted": "2026-12-10",
+   "posting_id": "greenhouse:tripactions:8474034",
+   "family": "revops"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "s7fd8c629cf",
+   "title": "Revenue Operations Analyst",
+   "excerpt": "Revenue Operations Analyst",
+   "posted": "2026-12-09",
+   "posting_id": "greenhouse:tripactions:8468672",
+   "family": "revops"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s00e5360e56",
+   "title": "Senior Business Systems Engineer, Salesforce CPQ Developer",
+   "excerpt": "Senior Business Systems Engineer, Salesforce CPQ Developer",
+   "posted": "2026-10-01",
+   "posting_id": "greenhouse:tripactions:8248395",
+   "family": "crm"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s87bdb4f759",
+   "title": "Deal Desk Senior Analyst",
+   "excerpt": "Deal Desk Senior Analyst",
+   "posted": "2026-09-25",
+   "posting_id": "greenhouse:tripactions:8234442",
+   "family": "salesops"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s01b0582dcf",
+   "title": "Proposal Analyst - EMEA",
+   "excerpt": "Technically savvy, with experience using CRM systems (e.g., Salesforce), collaboration tools (e.g., Slack), Google Suite and MS Office.",
+   "posted": "2026-08-31",
+   "posting_id": "greenhouse:tripactions:8164987",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s177bc0aec9",
+   "title": "Revenue Operations Analyst",
+   "excerpt": "Prior work experience in MicroStrategy, Lookr, Power BI, or Tableau is a plus.",
+   "posted": "2026-12-09",
+   "posting_id": "greenhouse:tripactions:8470636",
+   "family": "stack"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "s24fe8fe04d",
+   "title": "Commercial Account Executive",
+   "excerpt": "Oversee all sales activity within your account list and ensure accurate monthly forecasting of revenue in Salesforce.",
+   "posted": "2026-09-02",
+   "posting_id": "greenhouse:tripactions:8147457",
+   "family": "stack"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "s53d7d69a44",
+   "title": "Sales Development Representative",
+   "excerpt": "Sales Development Representative",
+   "posted": "2026-12-11",
+   "posting_id": "greenhouse:tripactions:8202635",
+   "family": "pace"
+  },
+  "9": {
+   "kind": "signal",
+   "sid": "s91632092e3",
+   "title": "Director, EMEA Enterprise & Mid-Market Enablement",
+   "excerpt": "Director, EMEA Enterprise & Mid-Market Enablement",
+   "posted": "2026-12-11",
+   "posting_id": "greenhouse:tripactions:8476904",
+   "family": "pace"
+  },
+  "10": {
+   "kind": "signal",
+   "sid": "s1329eda77c",
+   "title": "Senior Analyst, Commercial Credit Risk",
+   "excerpt": "Senior Analyst, Commercial Credit Risk",
+   "posted": "2026-12-09",
+   "posting_id": "greenhouse:tripactions:8448588",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Navan published a \\\"Senior GTM Engineer\\\" posting on 2026-12-10 and a \\\"Revenue Operations Analyst\\\" posting on 2026-12-09 [1][2].\"}, {\"text\": \"Its job board also shows a \\\"Deal Desk Senior Analyst\\\" posting dated 2026-09-25 and a \\\"Senior Business Systems Engineer, Salesforce CPQ Developer\\\" posting dated 2026-10-01 [3][4].\"}, {\"text\": \"A \\\"Commercial Account Executive\\\" posting from 2026-09-02 asks the hire to \\\"ensure accurate monthly forecasting of revenue in Salesforce\\\" [7].\"}], \"priority\": {\"text\": \"Navan's likely priority is the revenue work named in the \\\"Revenue Operations Analyst\\\" and \\\"Deal Desk Senior Analyst\\\" titles and in the call to \\\"ensure accurate monthly forecasting of revenue in Salesforce\\\" [2][4][7].\"}, \"questions\": [\"How will the \\\"Revenue Operations Analyst\\\" and \\\"Senior GTM Engineer\\\" roles work together?\", \"How does your team put together the monthly revenue forecast today?\", \"What kinds of requests take up most of the deal desk's time?\"], \"unknowns\": [\"Who leads revenue operations\", \"Whether these roles are still unfilled by a chosen candidate\", \"Budget for outside services\", \"Current pipeline reporting setup\"], \"first_touch\": {\"subject\": \"Your \\\"Revenue Operations Analyst\\\" posting\", \"body\": \"Hi {first_name},\\n\\nI saw your \\\"Revenue Operations Analyst\\\" posting from December. It says \\\"Prior work experience in MicroStrategy, Lookr, Power BI, or Tableau is a plus.\\\" Your \\\"Commercial Account Executive\\\" posting from September also asks the hire to \\\"ensure accurate monthly forecasting of revenue in Salesforce.\\\"\\n\\nWe work on revenue operations services like pipeline reporting and forecasting. Does your revenue operations team look after the monthly forecast?\\n\\n{sender_name}\", \"cites\": [6, 7]}}",
+   "meta": {
+    "ms": 17339,
+    "input_tokens": 2,
+    "output_tokens": 2516,
+    "cache_write_tokens": 7281,
+    "cache_read_tokens": 1545,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.054442500000000005
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Navan published a \"Senior GTM Engineer\" posting on 2026-12-10 and a \"Revenue Operations Analyst\" posting on 2026-12-09 [1][2]."
+     },
+     {
+      "text": "Its job board also shows a \"Deal Desk Senior Analyst\" posting dated 2026-09-25 and a \"Senior Business Systems Engineer, Salesforce CPQ Developer\" posting dated 2026-10-01 [3][4]."
+     },
+     {
+      "text": "A \"Commercial Account Executive\" posting from 2026-09-02 asks the hire to \"ensure accurate monthly forecasting of revenue in Salesforce\" [7]."
+     }
+    ],
+    "priority": {
+     "text": "Navan's likely priority is the revenue work named in the \"Revenue Operations Analyst\" and \"Deal Desk Senior Analyst\" titles and in the call to \"ensure accurate monthly forecasting of revenue in Salesforce\" [2][4][7]."
+    },
+    "questions": [
+     "How will the \"Revenue Operations Analyst\" and \"Senior GTM Engineer\" roles work together?",
+     "How does your team put together the monthly revenue forecast today?",
+     "What kinds of requests take up most of the deal desk's time?"
+    ],
+    "unknowns": [
+     "Who leads revenue operations",
+     "Whether these roles are still unfilled by a chosen candidate",
+     "Budget for outside services",
+     "Current pipeline reporting setup"
+    ],
+    "first_touch": {
+     "subject": "Your \"Revenue Operations Analyst\" posting",
+     "body": "Hi {first_name},\n\nI saw your \"Revenue Operations Analyst\" posting from December. It says \"Prior work experience in MicroStrategy, Lookr, Power BI, or Tableau is a plus.\" Your \"Commercial Account Executive\" posting from September also asks the hire to \"ensure accurate monthly forecasting of revenue in Salesforce.\"\n\nWe work on revenue operations services like pipeline reporting and forecasting. Does your revenue operations team look after the monthly forecast?\n\n{sender_name}",
+     "cites": [
+      6,
+      7
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Navan published a \"Senior GTM Engineer\" posting on 2026-12-10 and a \"Revenue Operations Analyst\" posting on 2026-12-09 [1][2].",
+      "cites": [
+       1,
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "Its job board also shows a \"Deal Desk Senior Analyst\" posting dated 2026-09-25 and a \"Senior Business Systems Engineer, Salesforce CPQ Developer\" posting dated 2026-10-01 [3][4].",
+      "cites": [
+       3,
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "A \"Commercial Account Executive\" posting from 2026-09-02 asks the hire to \"ensure accurate monthly forecasting of revenue in Salesforce\" [7].",
+      "cites": [
+       7
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "Navan's likely priority is the revenue work named in the \"Revenue Operations Analyst\" and \"Deal Desk Senior Analyst\" titles and in the call to \"ensure accurate monthly forecasting of revenue in Salesforce\" [2][4][7].",
+      "cites": [
+       2,
+       4,
+       7
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How will the \"Revenue Operations Analyst\" and \"Senior GTM Engineer\" roles work together?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How does your team put together the monthly revenue forecast today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What kinds of requests take up most of the deal desk's time?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Who leads revenue operations",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether these roles are still unfilled by a chosen candidate",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Budget for outside services",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Current pipeline reporting setup",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw your \"Revenue Operations Analyst\" posting from December. It says \"Prior work experience in MicroStrategy, Lookr, Power BI, or Tableau is a plus.\" Your \"Commercial Account Executive\" posting from September also asks the hire to \"ensure accurate monthly forecasting of revenue in Salesforce.\"\n\nWe work on revenue operations services like pipeline reporting and forecasting. Does your revenue operations team look after the monthly forecast?\n\n{sender_name}",
+      "cites": [
+       6,
+       7
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "Navan published a \"Senior GTM Engineer\" posting on 2026-12-10 and a \"Revenue Operations Analyst\" posting on 2026-12-09 [1][2]."
+    },
+    {
+     "text": "Its job board also shows a \"Deal Desk Senior Analyst\" posting dated 2026-09-25 and a \"Senior Business Systems Engineer, Salesforce CPQ Developer\" posting dated 2026-10-01 [3][4]."
+    },
+    {
+     "text": "A \"Commercial Account Executive\" posting from 2026-09-02 asks the hire to \"ensure accurate monthly forecasting of revenue in Salesforce\" [7]."
+    }
+   ],
+   "priority": {
+    "text": "Navan's likely priority is the revenue work named in the \"Revenue Operations Analyst\" and \"Deal Desk Senior Analyst\" titles and in the call to \"ensure accurate monthly forecasting of revenue in Salesforce\" [2][4][7]."
+   },
+   "questions": [
+    "How will the \"Revenue Operations Analyst\" and \"Senior GTM Engineer\" roles work together?",
+    "How does your team put together the monthly revenue forecast today?",
+    "What kinds of requests take up most of the deal desk's time?"
+   ],
+   "unknowns": [
+    "Who leads revenue operations",
+    "Whether these roles are still unfilled by a chosen candidate",
+    "Budget for outside services",
+    "Current pipeline reporting setup"
+   ],
+   "first_touch": {
+    "subject": "Your \"Revenue Operations Analyst\" posting",
+    "body": "Hi {first_name},\n\nI saw your \"Revenue Operations Analyst\" posting from December. It says \"Prior work experience in MicroStrategy, Lookr, Power BI, or Tableau is a plus.\" Your \"Commercial Account Executive\" posting from September also asks the hire to \"ensure accurate monthly forecasting of revenue in Salesforce.\"\n\nWe work on revenue operations services like pipeline reporting and forecasting. Does your revenue operations team look after the monthly forecast?\n\n{sender_name}",
+    "cites": [
+     6,
+     7
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "Navan published a \"Senior GTM Engineer\" posting on 2026-12-10 and a \"Revenue Operations Analyst\" posting on 2026-12-09 [1][2].",
+     "cites": [
+      1,
+      2
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "Its job board also shows a \"Deal Desk Senior Analyst\" posting dated 2026-09-25 and a \"Senior Business Systems Engineer, Salesforce CPQ Developer\" posting dated 2026-10-01 [3][4].",
+     "cites": [
+      3,
+      4
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "A \"Commercial Account Executive\" posting from 2026-09-02 asks the hire to \"ensure accurate monthly forecasting of revenue in Salesforce\" [7].",
+     "cites": [
+      7
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "Navan's likely priority is the revenue work named in the \"Revenue Operations Analyst\" and \"Deal Desk Senior Analyst\" titles and in the call to \"ensure accurate monthly forecasting of revenue in Salesforce\" [2][4][7].",
+     "cites": [
+      2,
+      4,
+      7
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How will the \"Revenue Operations Analyst\" and \"Senior GTM Engineer\" roles work together?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How does your team put together the monthly revenue forecast today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What kinds of requests take up most of the deal desk's time?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Who leads revenue operations",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Whether these roles are still unfilled by a chosen candidate",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Budget for outside services",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Current pipeline reporting setup",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI saw your \"Revenue Operations Analyst\" posting from December. It says \"Prior work experience in MicroStrategy, Lookr, Power BI, or Tableau is a plus.\" Your \"Commercial Account Executive\" posting from September also asks the hire to \"ensure accurate monthly forecasting of revenue in Salesforce.\"\n\nWe work on revenue operations services like pipeline reporting and forecasting. Does your revenue operations team look after the monthly forecast?\n\n{sender_name}",
+     "cites": [
+      6,
+      7
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.054443,
+ "ms": 17339
+}

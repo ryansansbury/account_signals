@@ -1,0 +1,497 @@
+{
+ "account": "PagerDuty",
+ "model": "claude-haiku",
+ "label": "Claude Haiku 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "5ddcedb93bcd2da8",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:36:47+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "PagerDuty had 46 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was San Francisco, CA. The US held 65% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s0403ff5395",
+   "title": "Senior FP&A Manager, Go To Market (GTM)",
+   "excerpt": "You will own the analytical backbone of how we plan, forecast, and measure our sales engine - this includes ARR and revenue forecasting, expense management, variance analysis and headcount planning.",
+   "posted": "2026-08-10",
+   "posting_id": "greenhouse:pagerduty:6131057004",
+   "family": "forecasting"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "s2f320e256f",
+   "title": "Sales Strategy and Operations Manager",
+   "excerpt": "Your mission is threefold: design and execute commission plans that drive the right sales behaviors, build the analytics framework to measure performance, and run a highly predictable weekly and quarterly sales forecasting cadence.",
+   "posted": "2026-06-02",
+   "posting_id": "greenhouse:pagerduty:5835317004",
+   "family": "forecasting"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s7b4aa1bc86",
+   "title": "Sales Strategy and Operations Manager",
+   "excerpt": "Sales Strategy and Operations Manager",
+   "posted": "2026-06-02",
+   "posting_id": "greenhouse:pagerduty:5835317004",
+   "family": "salesops"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s2094092aa1",
+   "title": "Sales Strategy and Operations Manager",
+   "excerpt": "Data visualization experience (Tableau, Looker, or PowerBI) is highly preferred.",
+   "posted": "2026-06-02",
+   "posting_id": "greenhouse:pagerduty:5835317004",
+   "family": "stack"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s3a696bf906",
+   "title": "Senior Developer Marketing Specialist",
+   "excerpt": "Strong reporting and analytical skills; experience with Salesforce, Marketo and web analytics tools.",
+   "posted": "2026-12-03",
+   "posting_id": "greenhouse:pagerduty:6217195004",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s3ba27a279d",
+   "title": "Sales Strategy and Operations Manager",
+   "excerpt": "High proficiency in Excel/Google Sheets for financial modeling and compensation plan simulations.",
+   "posted": "2026-06-02",
+   "posting_id": "greenhouse:pagerduty:5835317004",
+   "family": "stack"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "sc7d04a5047",
+   "title": "Enterprise Account Executive - US Federal",
+   "excerpt": "Enterprise Account Executive - US Federal",
+   "posted": "2026-11-25",
+   "posting_id": "greenhouse:pagerduty:6253535004",
+   "family": "pace"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "s4db79e3cfa",
+   "title": "Enterprise Account Executive (Denver)",
+   "excerpt": "Enterprise Account Executive (Denver)",
+   "posted": "2026-11-23",
+   "posting_id": "greenhouse:pagerduty:6266950004",
+   "family": "pace"
+  },
+  "9": {
+   "kind": "signal",
+   "sid": "s425b8d183d",
+   "title": "Senior Manager, Performance Marketing",
+   "excerpt": "Senior Manager, Performance Marketing",
+   "posted": "2026-11-20",
+   "posting_id": "greenhouse:pagerduty:6253607004",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"The \\\"Sales Strategy and Operations Manager\\\" posting went up on 2026-06-02 and asks for \\\"commission plans\\\" and a \\\"weekly and quarterly sales forecasting cadence\\\" [2].\"}, {\"text\": \"The \\\"Enterprise Account Executive (Denver)\\\" posting is 20 days old on the read date and went up on 2026-11-23 [8].\"}, {\"text\": \"The \\\"Senior Developer Marketing Specialist\\\" posting from 2026-12-03 asks for experience with \\\"Salesforce\\\" [5].\"}], \"priority\": {\"text\": \"The account's likely priority is the sales compensation and forecasting work its \\\"Sales Strategy and Operations Manager\\\" posting describes, including \\\"commission plans\\\" and \\\"compensation plan simulations\\\" [2][6].\"}, \"questions\": [\"Who runs the sales forecast each week and each quarter today?\", \"How does your team design pay plans for sellers today?\", \"Which tools does the team use for planning headcount and territories?\"], \"unknowns\": [\"Current CRM and forecasting tools\", \"Team size and reporting lines\", \"Whether the postings are still open\"], \"first_touch\": {\"subject\": \"Sales planning roles at PagerDuty\", \"body\": \"Hi {first_name},\\n\\nPagerDuty's job board has a \\\"Sales Strategy and Operations Manager\\\" role that went up in June. It covers designing commission plans and running a \\\"highly predictable\\\" \\\"weekly and quarterly sales forecasting cadence.\\\" An \\\"Enterprise Account Executive (Denver)\\\" role went up in November too.\\n\\nWhich part of that sales planning work sits with your team today?\\n\\n{sender_name}\", \"cites\": [2, 8]}}",
+   "meta": {
+    "ms": 34083,
+    "input_tokens": 2,
+    "output_tokens": 7773,
+    "cache_write_tokens": 7414,
+    "cache_read_tokens": 1546,
+    "model": "claude-haiku-5-5",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.00538496
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "The \"Sales Strategy and Operations Manager\" posting went up on 2026-06-02 and asks for \"commission plans\" and a \"weekly and quarterly sales forecasting cadence\" [2]."
+     },
+     {
+      "text": "The \"Enterprise Account Executive (Denver)\" posting is 20 days old on the read date and went up on 2026-11-23 [8]."
+     },
+     {
+      "text": "The \"Senior Developer Marketing Specialist\" posting from 2026-12-03 asks for experience with \"Salesforce\" [5]."
+     }
+    ],
+    "priority": {
+     "text": "The account's likely priority is the sales compensation and forecasting work its \"Sales Strategy and Operations Manager\" posting describes, including \"commission plans\" and \"compensation plan simulations\" [2][6]."
+    },
+    "questions": [
+     "Who runs the sales forecast each week and each quarter today?",
+     "How does your team design pay plans for sellers today?",
+     "Which tools does the team use for planning headcount and territories?"
+    ],
+    "unknowns": [
+     "Current CRM and forecasting tools",
+     "Team size and reporting lines",
+     "Whether the postings are still open"
+    ],
+    "first_touch": {
+     "subject": "Sales planning roles at PagerDuty",
+     "body": "Hi {first_name},\n\nPagerDuty's job board has a \"Sales Strategy and Operations Manager\" role that went up in June. It covers designing commission plans and running a \"highly predictable\" \"weekly and quarterly sales forecasting cadence.\" An \"Enterprise Account Executive (Denver)\" role went up in November too.\n\nWhich part of that sales planning work sits with your team today?\n\n{sender_name}",
+     "cites": [
+      2,
+      8
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "The \"Sales Strategy and Operations Manager\" posting went up on 2026-06-02 and asks for \"commission plans\" and a \"weekly and quarterly sales forecasting cadence\" [2].",
+      "cites": [
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Enterprise Account Executive (Denver)\" posting is 20 days old on the read date and went up on 2026-11-23 [8].",
+      "cites": [
+       8
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Senior Developer Marketing Specialist\" posting from 2026-12-03 asks for experience with \"Salesforce\" [5].",
+      "cites": [
+       5
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The account's likely priority is the sales compensation and forecasting work its \"Sales Strategy and Operations Manager\" posting describes, including \"commission plans\" and \"compensation plan simulations\" [2][6].",
+      "cites": [
+       2,
+       6
+      ],
+      "problems": [
+       "writing: a pause comma before \"including\"",
+       "writing: one comma that reads as a pause"
+      ]
+     },
+     {
+      "field": "question",
+      "text": "Who runs the sales forecast each week and each quarter today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How does your team design pay plans for sellers today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Which tools does the team use for planning headcount and territories?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Current CRM and forecasting tools",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Team size and reporting lines",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether the postings are still open",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nPagerDuty's job board has a \"Sales Strategy and Operations Manager\" role that went up in June. It covers designing commission plans and running a \"highly predictable\" \"weekly and quarterly sales forecasting cadence.\" An \"Enterprise Account Executive (Denver)\" role went up in November too.\n\nWhich part of that sales planning work sits with your team today?\n\n{sender_name}",
+      "cites": [
+       2,
+       8
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": false
+   }
+  },
+  {
+   "reply": "{\"why_now\": [{\"text\": \"The \\\"Sales Strategy and Operations Manager\\\" posting went up on 2026-06-02 and asks for \\\"commission plans\\\" and a \\\"weekly and quarterly sales forecasting cadence\\\" [2].\"}, {\"text\": \"The \\\"Enterprise Account Executive (Denver)\\\" posting is 20 days old on the read date and went up on 2026-11-23 [8].\"}, {\"text\": \"The \\\"Senior Developer Marketing Specialist\\\" posting from 2026-12-03 asks for experience with \\\"Salesforce\\\" [5].\"}], \"priority\": {\"text\": \"The account's likely priority is the sales compensation and forecasting work its \\\"Sales Strategy and Operations Manager\\\" posting describes through \\\"commission plans\\\" and \\\"compensation plan simulations\\\" [2][6].\"}, \"questions\": [\"Who runs the sales forecast each week and each quarter today?\", \"How does your team design pay plans for sellers today?\", \"Which tools does the team use for planning headcount and territories?\"], \"unknowns\": [\"Current CRM and forecasting tools\", \"Team size and reporting lines\", \"Whether the postings are still open\"], \"first_touch\": {\"subject\": \"Sales planning roles at PagerDuty\", \"body\": \"Hi {first_name},\\n\\nPagerDuty's job board has a \\\"Sales Strategy and Operations Manager\\\" role that went up in June. It covers designing commission plans and running a \\\"highly predictable\\\" \\\"weekly and quarterly sales forecasting cadence.\\\" An \\\"Enterprise Account Executive (Denver)\\\" role went up in November too.\\n\\nWhich part of that sales planning work sits with your team today?\\n\\n{sender_name}\", \"cites\": [2, 8]}}",
+   "meta": {
+    "ms": 8431,
+    "input_tokens": 2,
+    "output_tokens": 2023,
+    "cache_write_tokens": 8142,
+    "cache_read_tokens": 1546,
+    "model": "claude-haiku-5-5",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.00265556
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "The \"Sales Strategy and Operations Manager\" posting went up on 2026-06-02 and asks for \"commission plans\" and a \"weekly and quarterly sales forecasting cadence\" [2]."
+     },
+     {
+      "text": "The \"Enterprise Account Executive (Denver)\" posting is 20 days old on the read date and went up on 2026-11-23 [8]."
+     },
+     {
+      "text": "The \"Senior Developer Marketing Specialist\" posting from 2026-12-03 asks for experience with \"Salesforce\" [5]."
+     }
+    ],
+    "priority": {
+     "text": "The account's likely priority is the sales compensation and forecasting work its \"Sales Strategy and Operations Manager\" posting describes through \"commission plans\" and \"compensation plan simulations\" [2][6]."
+    },
+    "questions": [
+     "Who runs the sales forecast each week and each quarter today?",
+     "How does your team design pay plans for sellers today?",
+     "Which tools does the team use for planning headcount and territories?"
+    ],
+    "unknowns": [
+     "Current CRM and forecasting tools",
+     "Team size and reporting lines",
+     "Whether the postings are still open"
+    ],
+    "first_touch": {
+     "subject": "Sales planning roles at PagerDuty",
+     "body": "Hi {first_name},\n\nPagerDuty's job board has a \"Sales Strategy and Operations Manager\" role that went up in June. It covers designing commission plans and running a \"highly predictable\" \"weekly and quarterly sales forecasting cadence.\" An \"Enterprise Account Executive (Denver)\" role went up in November too.\n\nWhich part of that sales planning work sits with your team today?\n\n{sender_name}",
+     "cites": [
+      2,
+      8
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "The \"Sales Strategy and Operations Manager\" posting went up on 2026-06-02 and asks for \"commission plans\" and a \"weekly and quarterly sales forecasting cadence\" [2].",
+      "cites": [
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Enterprise Account Executive (Denver)\" posting is 20 days old on the read date and went up on 2026-11-23 [8].",
+      "cites": [
+       8
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Senior Developer Marketing Specialist\" posting from 2026-12-03 asks for experience with \"Salesforce\" [5].",
+      "cites": [
+       5
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The account's likely priority is the sales compensation and forecasting work its \"Sales Strategy and Operations Manager\" posting describes through \"commission plans\" and \"compensation plan simulations\" [2][6].",
+      "cites": [
+       2,
+       6
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Who runs the sales forecast each week and each quarter today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How does your team design pay plans for sellers today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Which tools does the team use for planning headcount and territories?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Current CRM and forecasting tools",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Team size and reporting lines",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether the postings are still open",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nPagerDuty's job board has a \"Sales Strategy and Operations Manager\" role that went up in June. It covers designing commission plans and running a \"highly predictable\" \"weekly and quarterly sales forecasting cadence.\" An \"Enterprise Account Executive (Denver)\" role went up in November too.\n\nWhich part of that sales planning work sits with your team today?\n\n{sender_name}",
+      "cites": [
+       2,
+       8
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "The \"Sales Strategy and Operations Manager\" posting went up on 2026-06-02 and asks for \"commission plans\" and a \"weekly and quarterly sales forecasting cadence\" [2]."
+    },
+    {
+     "text": "The \"Enterprise Account Executive (Denver)\" posting is 20 days old on the read date and went up on 2026-11-23 [8]."
+    },
+    {
+     "text": "The \"Senior Developer Marketing Specialist\" posting from 2026-12-03 asks for experience with \"Salesforce\" [5]."
+    }
+   ],
+   "priority": {
+    "text": "The account's likely priority is the sales compensation and forecasting work its \"Sales Strategy and Operations Manager\" posting describes through \"commission plans\" and \"compensation plan simulations\" [2][6]."
+   },
+   "questions": [
+    "Who runs the sales forecast each week and each quarter today?",
+    "How does your team design pay plans for sellers today?",
+    "Which tools does the team use for planning headcount and territories?"
+   ],
+   "unknowns": [
+    "Current CRM and forecasting tools",
+    "Team size and reporting lines",
+    "Whether the postings are still open"
+   ],
+   "first_touch": {
+    "subject": "Sales planning roles at PagerDuty",
+    "body": "Hi {first_name},\n\nPagerDuty's job board has a \"Sales Strategy and Operations Manager\" role that went up in June. It covers designing commission plans and running a \"highly predictable\" \"weekly and quarterly sales forecasting cadence.\" An \"Enterprise Account Executive (Denver)\" role went up in November too.\n\nWhich part of that sales planning work sits with your team today?\n\n{sender_name}",
+    "cites": [
+     2,
+     8
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "The \"Sales Strategy and Operations Manager\" posting went up on 2026-06-02 and asks for \"commission plans\" and a \"weekly and quarterly sales forecasting cadence\" [2].",
+     "cites": [
+      2
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Enterprise Account Executive (Denver)\" posting is 20 days old on the read date and went up on 2026-11-23 [8].",
+     "cites": [
+      8
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Senior Developer Marketing Specialist\" posting from 2026-12-03 asks for experience with \"Salesforce\" [5].",
+     "cites": [
+      5
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The account's likely priority is the sales compensation and forecasting work its \"Sales Strategy and Operations Manager\" posting describes through \"commission plans\" and \"compensation plan simulations\" [2][6].",
+     "cites": [
+      2,
+      6
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Who runs the sales forecast each week and each quarter today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How does your team design pay plans for sellers today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Which tools does the team use for planning headcount and territories?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Current CRM and forecasting tools",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Team size and reporting lines",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Whether the postings are still open",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nPagerDuty's job board has a \"Sales Strategy and Operations Manager\" role that went up in June. It covers designing commission plans and running a \"highly predictable\" \"weekly and quarterly sales forecasting cadence.\" An \"Enterprise Account Executive (Denver)\" role went up in November too.\n\nWhich part of that sales planning work sits with your team today?\n\n{sender_name}",
+     "cites": [
+      2,
+      8
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": true,
+  "needs_review": false
+ },
+ "cost_usd": 0.008041,
+ "ms": 42514
+}

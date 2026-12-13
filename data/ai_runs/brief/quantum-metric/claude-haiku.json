@@ -1,0 +1,327 @@
+{
+ "account": "Quantum Metric",
+ "model": "claude-haiku",
+ "label": "Claude Haiku 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "f1bdb5384362f74d",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:38:10+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Quantum Metric had 9 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was Boston, MA. The US held 44% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "se4e8891e62",
+   "title": "Senior / Strategic Account Executive - UK",
+   "excerpt": "As part of the Sales team at Quantum Metric, you will be responsible for full life-cycle sales within a greenfield territory of enterprise accounts.",
+   "posted": "2026-11-09",
+   "posting_id": "lever:quantummetric:aa79d63e-ef97-412d-928c-09c2eaf26958",
+   "family": "territory"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "s019fdd5d74",
+   "title": "Enterprise Account Executive",
+   "excerpt": "As an Account Executive at Quantum Metric, you will spearhead full life-cycle sales within a greenfield territory, focusing on acquiring and expanding enterprise-level accounts.",
+   "posted": "2026-08-06",
+   "posting_id": "lever:quantummetric:d998d7cb-a919-43b0-9502-496ad0e45982",
+   "family": "territory"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s85548c047d",
+   "title": "GTM AI & Technology Adoption Manager",
+   "excerpt": "Working knowledge of Salesforce data models and reporting.",
+   "posted": "2026-12-02",
+   "posting_id": "lever:quantummetric:50636fad-313a-47d7-a9bf-7d07476b79ab",
+   "family": "stack"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s908fcdfe00",
+   "title": "Enterprise Account Executive",
+   "excerpt": "Proficient with CRM systems (e.g., Salesforce).",
+   "posted": "2026-08-06",
+   "posting_id": "lever:quantummetric:d998d7cb-a919-43b0-9502-496ad0e45982",
+   "family": "stack"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s78fe5574a0",
+   "title": "Strategic Account Executive",
+   "excerpt": "Strategic Account Executive",
+   "posted": "2026-11-02",
+   "posting_id": "lever:quantummetric:8ab30f6b-6c59-46c7-9379-6561d65bdd88",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "```json\n{\"why_now\": [{\"text\": \"Quantum Metric had 9 open roles on its public job board on 2026-12-13 [0].\"}, {\"text\": \"Two postings describe a \\\"greenfield territory\\\" for enterprise accounts [1][2].\"}, {\"text\": \"The \\\"GTM AI & Technology Adoption Manager\\\" posting was created on 2026-12-02 and asks for \\\"Working knowledge of Salesforce data models and reporting\\\" [3].\"}], \"priority\": {\"text\": \"The likely priority is the revenue work these postings describe in selling into a \\\"greenfield territory\\\" [1][2] and in Salesforce data and reporting work [3].\"}, \"questions\": [\"Which teams will own the greenfield territory once these roles are filled?\", \"Who currently owns Salesforce data models and reporting on the sales side?\", \"How many of the 9 open roles are for account executives?\"], \"unknowns\": [\"How the 9 open roles split across functions\", \"Whether the greenfield territory covers the UK or other regions\", \"The current Salesforce setup and reporting tools\"], \"first_touch\": {\"subject\": \"Your new enterprise territory and Salesforce roles\", \"body\": \"Hi {first_name},\\n\\nI noticed a few open roles on your job board. The \\\"Enterprise Account Executive\\\" posting went up in August, and it describes a \\\"greenfield territory\\\" for enterprise accounts. The \\\"GTM AI & Technology Adoption Manager\\\" posting went up in December and asks for \\\"Working knowledge of Salesforce data models and reporting.\\\"\\n\\nWhich of these roles is closest to the work your team is hiring for first?\\n\\n{sender_name}\", \"cites\": [2, 3]}}\n```",
+   "meta": {
+    "ms": 27325,
+    "input_tokens": 2,
+    "output_tokens": 6450,
+    "cache_write_tokens": 7130,
+    "cache_read_tokens": 1546,
+    "model": "claude-haiku-5-5",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.00466666
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Quantum Metric had 9 open roles on its public job board on 2026-12-13 [0]."
+     },
+     {
+      "text": "Two postings describe a \"greenfield territory\" for enterprise accounts [1][2]."
+     },
+     {
+      "text": "The \"GTM AI & Technology Adoption Manager\" posting was created on 2026-12-02 and asks for \"Working knowledge of Salesforce data models and reporting\" [3]."
+     }
+    ],
+    "priority": {
+     "text": "The likely priority is the revenue work these postings describe in selling into a \"greenfield territory\" [1][2] and in Salesforce data and reporting work [3]."
+    },
+    "questions": [
+     "Which teams will own the greenfield territory once these roles are filled?",
+     "Who currently owns Salesforce data models and reporting on the sales side?",
+     "How many of the 9 open roles are for account executives?"
+    ],
+    "unknowns": [
+     "How the 9 open roles split across functions",
+     "Whether the greenfield territory covers the UK or other regions",
+     "The current Salesforce setup and reporting tools"
+    ],
+    "first_touch": {
+     "subject": "Your new enterprise territory and Salesforce roles",
+     "body": "Hi {first_name},\n\nI noticed a few open roles on your job board. The \"Enterprise Account Executive\" posting went up in August, and it describes a \"greenfield territory\" for enterprise accounts. The \"GTM AI & Technology Adoption Manager\" posting went up in December and asks for \"Working knowledge of Salesforce data models and reporting.\"\n\nWhich of these roles is closest to the work your team is hiring for first?\n\n{sender_name}",
+     "cites": [
+      2,
+      3
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Quantum Metric had 9 open roles on its public job board on 2026-12-13 [0].",
+      "cites": [
+       0
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "Two postings describe a \"greenfield territory\" for enterprise accounts [1][2].",
+      "cites": [
+       1,
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"GTM AI & Technology Adoption Manager\" posting was created on 2026-12-02 and asks for \"Working knowledge of Salesforce data models and reporting\" [3].",
+      "cites": [
+       3
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The likely priority is the revenue work these postings describe in selling into a \"greenfield territory\" [1][2] and in Salesforce data and reporting work [3].",
+      "cites": [
+       1,
+       2,
+       3
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Which teams will own the greenfield territory once these roles are filled?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Who currently owns Salesforce data models and reporting on the sales side?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How many of the 9 open roles are for account executives?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "How the 9 open roles split across functions",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether the greenfield territory covers the UK or other regions",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "The current Salesforce setup and reporting tools",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI noticed a few open roles on your job board. The \"Enterprise Account Executive\" posting went up in August, and it describes a \"greenfield territory\" for enterprise accounts. The \"GTM AI & Technology Adoption Manager\" posting went up in December and asks for \"Working knowledge of Salesforce data models and reporting.\"\n\nWhich of these roles is closest to the work your team is hiring for first?\n\n{sender_name}",
+      "cites": [
+       2,
+       3
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "Quantum Metric had 9 open roles on its public job board on 2026-12-13 [0]."
+    },
+    {
+     "text": "Two postings describe a \"greenfield territory\" for enterprise accounts [1][2]."
+    },
+    {
+     "text": "The \"GTM AI & Technology Adoption Manager\" posting was created on 2026-12-02 and asks for \"Working knowledge of Salesforce data models and reporting\" [3]."
+    }
+   ],
+   "priority": {
+    "text": "The likely priority is the revenue work these postings describe in selling into a \"greenfield territory\" [1][2] and in Salesforce data and reporting work [3]."
+   },
+   "questions": [
+    "Which teams will own the greenfield territory once these roles are filled?",
+    "Who currently owns Salesforce data models and reporting on the sales side?",
+    "How many of the 9 open roles are for account executives?"
+   ],
+   "unknowns": [
+    "How the 9 open roles split across functions",
+    "Whether the greenfield territory covers the UK or other regions",
+    "The current Salesforce setup and reporting tools"
+   ],
+   "first_touch": {
+    "subject": "Your new enterprise territory and Salesforce roles",
+    "body": "Hi {first_name},\n\nI noticed a few open roles on your job board. The \"Enterprise Account Executive\" posting went up in August, and it describes a \"greenfield territory\" for enterprise accounts. The \"GTM AI & Technology Adoption Manager\" posting went up in December and asks for \"Working knowledge of Salesforce data models and reporting.\"\n\nWhich of these roles is closest to the work your team is hiring for first?\n\n{sender_name}",
+    "cites": [
+     2,
+     3
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "Quantum Metric had 9 open roles on its public job board on 2026-12-13 [0].",
+     "cites": [
+      0
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "Two postings describe a \"greenfield territory\" for enterprise accounts [1][2].",
+     "cites": [
+      1,
+      2
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"GTM AI & Technology Adoption Manager\" posting was created on 2026-12-02 and asks for \"Working knowledge of Salesforce data models and reporting\" [3].",
+     "cites": [
+      3
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The likely priority is the revenue work these postings describe in selling into a \"greenfield territory\" [1][2] and in Salesforce data and reporting work [3].",
+     "cites": [
+      1,
+      2,
+      3
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Which teams will own the greenfield territory once these roles are filled?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Who currently owns Salesforce data models and reporting on the sales side?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How many of the 9 open roles are for account executives?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "How the 9 open roles split across functions",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Whether the greenfield territory covers the UK or other regions",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "The current Salesforce setup and reporting tools",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI noticed a few open roles on your job board. The \"Enterprise Account Executive\" posting went up in August, and it describes a \"greenfield territory\" for enterprise accounts. The \"GTM AI & Technology Adoption Manager\" posting went up in December and asks for \"Working knowledge of Salesforce data models and reporting.\"\n\nWhich of these roles is closest to the work your team is hiring for first?\n\n{sender_name}",
+     "cites": [
+      2,
+      3
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.004667,
+ "ms": 27325
+}

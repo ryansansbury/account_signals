@@ -1,0 +1,485 @@
+{
+ "account": "Komodo Health",
+ "model": "claude-sonnet",
+ "label": "Claude Sonnet 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "aca5f21284c23b84",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:18:53+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Komodo Health had 16 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was San Francisco, CA. The US held 69% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "sdfbe1ae02e",
+   "title": "Web & GTM Engineer",
+   "excerpt": "Web & GTM Engineer",
+   "posted": "2026-11-06",
+   "posting_id": "greenhouse:komodohealth:8933245002",
+   "family": "revops"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "sa5315128d9",
+   "title": "Group Vice President, Sales",
+   "excerpt": "Group Vice President, Sales",
+   "posted": "2026-07-06",
+   "posting_id": "greenhouse:komodohealth:8621393002",
+   "family": "leadership"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s224b871e7a",
+   "title": "Account Executive - AVP, Sales (Tech Partnerships)",
+   "excerpt": "Enter sales, pipeline, and deal activity/details into Salesforce on a timely manner with high accuracy.",
+   "posted": "2026-02-13",
+   "posting_id": "greenhouse:komodohealth:8422588002",
+   "family": "stack"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s235622f399",
+   "title": "Implementations Operations Specialist",
+   "excerpt": "Handled requests through the team’s intake process (Relay, Jira, Linear) within agreed timelines, keeping tickets current through sign-off.",
+   "posted": "2026-08-18",
+   "posting_id": "greenhouse:komodohealth:8725146002",
+   "family": "stack"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s6453a94370",
+   "title": "Group Vice President, Sales",
+   "excerpt": "Familiarity with Salesforce dashboards, pipeline reporting, and forecast management..",
+   "posted": "2026-07-06",
+   "posting_id": "greenhouse:komodohealth:8621393002",
+   "family": "stack"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"The \\\"Group Vice President, Sales\\\" posting dated 2026-07-06 mentions \\\"Familiarity with Salesforce dashboards, pipeline reporting, and forecast management\\\" [2][5].\"}, {\"text\": \"The \\\"Account Executive - AVP, Sales (Tech Partnerships)\\\" posting dated 2026-02-13 says \\\"Enter sales, pipeline, and deal activity/details into Salesforce on a timely manner with high accuracy\\\" [3].\"}, {\"text\": \"A \\\"Web & GTM Engineer\\\" posting is dated 2026-11-06 [1].\"}], \"priority\": {\"text\": \"The likely priority is the Salesforce work these postings describe, from the instruction to \\\"Enter sales, pipeline, and deal activity/details into Salesforce\\\" to \\\"Familiarity with Salesforce dashboards, pipeline reporting, and forecast management\\\" [3][5].\"}, \"questions\": [\"How does your sales team use Salesforce for pipeline reporting and forecasting today?\", \"What should a sales leader be able to see in your Salesforce dashboards?\", \"How will the \\\"Web & GTM Engineer\\\" role work with the sales team?\"], \"unknowns\": [\"Who owns Salesforce administration\", \"How forecasts are run today\", \"What the \\\"Web & GTM Engineer\\\" role covers\", \"Any plans or budget for outside help\"], \"first_touch\": {\"subject\": \"Salesforce pipeline reporting and forecasting\", \"body\": \"Hi {first_name},\\n\\nI saw your \\\"Group Vice President, Sales\\\" posting from July. It mentions \\\"Familiarity with Salesforce dashboards, pipeline reporting, and forecast management\\\".\\n\\nI work in revenue operations services and was curious how this runs on your team. What do you rely on most in Salesforce when you put a forecast together?\\n\\n{sender_name}\", \"cites\": [2, 5]}}",
+   "meta": {
+    "ms": 16695,
+    "input_tokens": 2,
+    "output_tokens": 2350,
+    "cache_write_tokens": 7076,
+    "cache_read_tokens": 1545,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.051962499999999995
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "The \"Group Vice President, Sales\" posting dated 2026-07-06 mentions \"Familiarity with Salesforce dashboards, pipeline reporting, and forecast management\" [2][5]."
+     },
+     {
+      "text": "The \"Account Executive - AVP, Sales (Tech Partnerships)\" posting dated 2026-02-13 says \"Enter sales, pipeline, and deal activity/details into Salesforce on a timely manner with high accuracy\" [3]."
+     },
+     {
+      "text": "A \"Web & GTM Engineer\" posting is dated 2026-11-06 [1]."
+     }
+    ],
+    "priority": {
+     "text": "The likely priority is the Salesforce work these postings describe, from the instruction to \"Enter sales, pipeline, and deal activity/details into Salesforce\" to \"Familiarity with Salesforce dashboards, pipeline reporting, and forecast management\" [3][5]."
+    },
+    "questions": [
+     "How does your sales team use Salesforce for pipeline reporting and forecasting today?",
+     "What should a sales leader be able to see in your Salesforce dashboards?",
+     "How will the \"Web & GTM Engineer\" role work with the sales team?"
+    ],
+    "unknowns": [
+     "Who owns Salesforce administration",
+     "How forecasts are run today",
+     "What the \"Web & GTM Engineer\" role covers",
+     "Any plans or budget for outside help"
+    ],
+    "first_touch": {
+     "subject": "Salesforce pipeline reporting and forecasting",
+     "body": "Hi {first_name},\n\nI saw your \"Group Vice President, Sales\" posting from July. It mentions \"Familiarity with Salesforce dashboards, pipeline reporting, and forecast management\".\n\nI work in revenue operations services and was curious how this runs on your team. What do you rely on most in Salesforce when you put a forecast together?\n\n{sender_name}",
+     "cites": [
+      2,
+      5
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "The \"Group Vice President, Sales\" posting dated 2026-07-06 mentions \"Familiarity with Salesforce dashboards, pipeline reporting, and forecast management\" [2][5].",
+      "cites": [
+       2,
+       5
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Account Executive - AVP, Sales (Tech Partnerships)\" posting dated 2026-02-13 says \"Enter sales, pipeline, and deal activity/details into Salesforce on a timely manner with high accuracy\" [3].",
+      "cites": [
+       3
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "A \"Web & GTM Engineer\" posting is dated 2026-11-06 [1].",
+      "cites": [
+       1
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The likely priority is the Salesforce work these postings describe, from the instruction to \"Enter sales, pipeline, and deal activity/details into Salesforce\" to \"Familiarity with Salesforce dashboards, pipeline reporting, and forecast management\" [3][5].",
+      "cites": [
+       3,
+       5
+      ],
+      "problems": [
+       "writing: a pause comma before \"from\"",
+       "writing: one comma that reads as a pause"
+      ]
+     },
+     {
+      "field": "question",
+      "text": "How does your sales team use Salesforce for pipeline reporting and forecasting today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What should a sales leader be able to see in your Salesforce dashboards?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How will the \"Web & GTM Engineer\" role work with the sales team?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Who owns Salesforce administration",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "How forecasts are run today",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "What the \"Web & GTM Engineer\" role covers",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Any plans or budget for outside help",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw your \"Group Vice President, Sales\" posting from July. It mentions \"Familiarity with Salesforce dashboards, pipeline reporting, and forecast management\".\n\nI work in revenue operations services and was curious how this runs on your team. What do you rely on most in Salesforce when you put a forecast together?\n\n{sender_name}",
+      "cites": [
+       2,
+       5
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": false
+   }
+  },
+  {
+   "reply": "{\"why_now\": [{\"text\": \"The \\\"Group Vice President, Sales\\\" posting dated 2026-07-06 mentions \\\"Familiarity with Salesforce dashboards, pipeline reporting, and forecast management\\\" [2][5].\"}, {\"text\": \"The \\\"Account Executive - AVP, Sales (Tech Partnerships)\\\" posting dated 2026-02-13 says \\\"Enter sales, pipeline, and deal activity/details into Salesforce on a timely manner with high accuracy\\\" [3].\"}, {\"text\": \"A \\\"Web & GTM Engineer\\\" posting is dated 2026-11-06 [1].\"}], \"priority\": {\"text\": \"The likely priority is the Salesforce work in these postings that asks people to \\\"Enter sales, pipeline, and deal activity/details into Salesforce\\\" and names \\\"Familiarity with Salesforce dashboards, pipeline reporting, and forecast management\\\" [3][5].\"}, \"questions\": [\"How does your sales team use Salesforce for pipeline reporting and forecasting today?\", \"What should a sales leader be able to see in your Salesforce dashboards?\", \"How will the \\\"Web & GTM Engineer\\\" role work with the sales team?\"], \"unknowns\": [\"Who owns Salesforce administration\", \"How forecasts are run today\", \"What the \\\"Web & GTM Engineer\\\" role covers\", \"Any plans or budget for outside help\"], \"first_touch\": {\"subject\": \"Salesforce pipeline reporting and forecasting\", \"body\": \"Hi {first_name},\\n\\nI saw your \\\"Group Vice President, Sales\\\" posting from July. It mentions \\\"Familiarity with Salesforce dashboards, pipeline reporting, and forecast management\\\".\\n\\nI work in revenue operations services and was curious how this runs on your team. What do you rely on most in Salesforce when you put a forecast together?\\n\\n{sender_name}\", \"cites\": [2, 5]}}",
+   "meta": {
+    "ms": 7900,
+    "input_tokens": 2,
+    "output_tokens": 1175,
+    "cache_write_tokens": 7867,
+    "cache_read_tokens": 1545,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.043376500000000005
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "The \"Group Vice President, Sales\" posting dated 2026-07-06 mentions \"Familiarity with Salesforce dashboards, pipeline reporting, and forecast management\" [2][5]."
+     },
+     {
+      "text": "The \"Account Executive - AVP, Sales (Tech Partnerships)\" posting dated 2026-02-13 says \"Enter sales, pipeline, and deal activity/details into Salesforce on a timely manner with high accuracy\" [3]."
+     },
+     {
+      "text": "A \"Web & GTM Engineer\" posting is dated 2026-11-06 [1]."
+     }
+    ],
+    "priority": {
+     "text": "The likely priority is the Salesforce work in these postings that asks people to \"Enter sales, pipeline, and deal activity/details into Salesforce\" and names \"Familiarity with Salesforce dashboards, pipeline reporting, and forecast management\" [3][5]."
+    },
+    "questions": [
+     "How does your sales team use Salesforce for pipeline reporting and forecasting today?",
+     "What should a sales leader be able to see in your Salesforce dashboards?",
+     "How will the \"Web & GTM Engineer\" role work with the sales team?"
+    ],
+    "unknowns": [
+     "Who owns Salesforce administration",
+     "How forecasts are run today",
+     "What the \"Web & GTM Engineer\" role covers",
+     "Any plans or budget for outside help"
+    ],
+    "first_touch": {
+     "subject": "Salesforce pipeline reporting and forecasting",
+     "body": "Hi {first_name},\n\nI saw your \"Group Vice President, Sales\" posting from July. It mentions \"Familiarity with Salesforce dashboards, pipeline reporting, and forecast management\".\n\nI work in revenue operations services and was curious how this runs on your team. What do you rely on most in Salesforce when you put a forecast together?\n\n{sender_name}",
+     "cites": [
+      2,
+      5
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "The \"Group Vice President, Sales\" posting dated 2026-07-06 mentions \"Familiarity with Salesforce dashboards, pipeline reporting, and forecast management\" [2][5].",
+      "cites": [
+       2,
+       5
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Account Executive - AVP, Sales (Tech Partnerships)\" posting dated 2026-02-13 says \"Enter sales, pipeline, and deal activity/details into Salesforce on a timely manner with high accuracy\" [3].",
+      "cites": [
+       3
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "A \"Web & GTM Engineer\" posting is dated 2026-11-06 [1].",
+      "cites": [
+       1
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The likely priority is the Salesforce work in these postings that asks people to \"Enter sales, pipeline, and deal activity/details into Salesforce\" and names \"Familiarity with Salesforce dashboards, pipeline reporting, and forecast management\" [3][5].",
+      "cites": [
+       3,
+       5
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How does your sales team use Salesforce for pipeline reporting and forecasting today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What should a sales leader be able to see in your Salesforce dashboards?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How will the \"Web & GTM Engineer\" role work with the sales team?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Who owns Salesforce administration",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "How forecasts are run today",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "What the \"Web & GTM Engineer\" role covers",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Any plans or budget for outside help",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw your \"Group Vice President, Sales\" posting from July. It mentions \"Familiarity with Salesforce dashboards, pipeline reporting, and forecast management\".\n\nI work in revenue operations services and was curious how this runs on your team. What do you rely on most in Salesforce when you put a forecast together?\n\n{sender_name}",
+      "cites": [
+       2,
+       5
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "The \"Group Vice President, Sales\" posting dated 2026-07-06 mentions \"Familiarity with Salesforce dashboards, pipeline reporting, and forecast management\" [2][5]."
+    },
+    {
+     "text": "The \"Account Executive - AVP, Sales (Tech Partnerships)\" posting dated 2026-02-13 says \"Enter sales, pipeline, and deal activity/details into Salesforce on a timely manner with high accuracy\" [3]."
+    },
+    {
+     "text": "A \"Web & GTM Engineer\" posting is dated 2026-11-06 [1]."
+    }
+   ],
+   "priority": {
+    "text": "The likely priority is the Salesforce work in these postings that asks people to \"Enter sales, pipeline, and deal activity/details into Salesforce\" and names \"Familiarity with Salesforce dashboards, pipeline reporting, and forecast management\" [3][5]."
+   },
+   "questions": [
+    "How does your sales team use Salesforce for pipeline reporting and forecasting today?",
+    "What should a sales leader be able to see in your Salesforce dashboards?",
+    "How will the \"Web & GTM Engineer\" role work with the sales team?"
+   ],
+   "unknowns": [
+    "Who owns Salesforce administration",
+    "How forecasts are run today",
+    "What the \"Web & GTM Engineer\" role covers",
+    "Any plans or budget for outside help"
+   ],
+   "first_touch": {
+    "subject": "Salesforce pipeline reporting and forecasting",
+    "body": "Hi {first_name},\n\nI saw your \"Group Vice President, Sales\" posting from July. It mentions \"Familiarity with Salesforce dashboards, pipeline reporting, and forecast management\".\n\nI work in revenue operations services and was curious how this runs on your team. What do you rely on most in Salesforce when you put a forecast together?\n\n{sender_name}",
+    "cites": [
+     2,
+     5
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "The \"Group Vice President, Sales\" posting dated 2026-07-06 mentions \"Familiarity with Salesforce dashboards, pipeline reporting, and forecast management\" [2][5].",
+     "cites": [
+      2,
+      5
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Account Executive - AVP, Sales (Tech Partnerships)\" posting dated 2026-02-13 says \"Enter sales, pipeline, and deal activity/details into Salesforce on a timely manner with high accuracy\" [3].",
+     "cites": [
+      3
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "A \"Web & GTM Engineer\" posting is dated 2026-11-06 [1].",
+     "cites": [
+      1
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The likely priority is the Salesforce work in these postings that asks people to \"Enter sales, pipeline, and deal activity/details into Salesforce\" and names \"Familiarity with Salesforce dashboards, pipeline reporting, and forecast management\" [3][5].",
+     "cites": [
+      3,
+      5
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How does your sales team use Salesforce for pipeline reporting and forecasting today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What should a sales leader be able to see in your Salesforce dashboards?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How will the \"Web & GTM Engineer\" role work with the sales team?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Who owns Salesforce administration",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "How forecasts are run today",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "What the \"Web & GTM Engineer\" role covers",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Any plans or budget for outside help",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI saw your \"Group Vice President, Sales\" posting from July. It mentions \"Familiarity with Salesforce dashboards, pipeline reporting, and forecast management\".\n\nI work in revenue operations services and was curious how this runs on your team. What do you rely on most in Salesforce when you put a forecast together?\n\n{sender_name}",
+     "cites": [
+      2,
+      5
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": true,
+  "needs_review": false
+ },
+ "cost_usd": 0.095339,
+ "ms": 24595
+}

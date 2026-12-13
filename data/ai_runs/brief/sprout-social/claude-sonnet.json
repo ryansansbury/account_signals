@@ -1,0 +1,378 @@
+{
+ "account": "Sprout Social",
+ "model": "claude-sonnet",
+ "label": "Claude Sonnet 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "9003c5065fc31792",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:17:01+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Sprout Social had 24 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was Chicago, IL. The US held 61% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "sc7f75e14b7",
+   "title": "Senior Business Analyst, GTM Systems",
+   "excerpt": "Senior Business Analyst, GTM Systems",
+   "posted": "2026-11-09",
+   "posting_id": "greenhouse:sproutsocial:8365552",
+   "family": "revops"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "s13ba1419fa",
+   "title": "Senior Business Analyst, GTM Systems",
+   "excerpt": "Own UAT for our Gong Forecasting rollout.",
+   "posted": "2026-11-09",
+   "posting_id": "greenhouse:sproutsocial:8365552",
+   "family": "forecasting"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s1db749334b",
+   "title": "GTM AI Engineer",
+   "excerpt": "You’ll sit in GTM Systems & Applied AI, work inside our AI Center of Excellence for GTM, and partner closely with Salesforce IT and the business teams who use what you build.",
+   "posted": "2026-11-19",
+   "posting_id": "greenhouse:sproutsocial:8400299",
+   "family": "stack"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s3aae94e58e",
+   "title": "GTM AI Engineer",
+   "excerpt": "Integrate AI solutions with Salesforce, Gong and other GTM systems, working with Salesforce IT on architecture, security and the release process.",
+   "posted": "2026-11-19",
+   "posting_id": "greenhouse:sproutsocial:8400299",
+   "family": "stack"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s8554006434",
+   "title": "Channel Partnerships Lead",
+   "excerpt": "Hands-on experience configuring and operating a CRM (Salesforce or HubSpot) and at least one PRM or channel tool.",
+   "posted": "2026-12-02",
+   "posting_id": "greenhouse:sproutsocial:8437980",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s569ac6e1f9",
+   "title": "Account Executive, Mid Market (Singapore)",
+   "excerpt": "Account Executive, Mid Market (Singapore)",
+   "posted": "2026-12-10",
+   "posting_id": "greenhouse:sproutsocial:8473268",
+   "family": "pace"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "sb9c73bc9c8",
+   "title": "Business Development Representative",
+   "excerpt": "Business Development Representative",
+   "posted": "2026-11-13",
+   "posting_id": "greenhouse:sproutsocial:8385825",
+   "family": "pace"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "s1c71bab3a2",
+   "title": "Sales Recruiter (Contractor)",
+   "excerpt": "Sales Recruiter (Contractor)",
+   "posted": "2026-12-02",
+   "posting_id": "greenhouse:sproutsocial:8438996",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"The \\\"Senior Business Analyst, GTM Systems\\\" posting from 2026-11-09 includes the line \\\"Own UAT for our Gong Forecasting rollout\\\" [1][2].\"}, {\"text\": \"The \\\"GTM AI Engineer\\\" posting from 2026-11-19 describes work to \\\"Integrate AI solutions with Salesforce, Gong and other GTM systems\\\" [3][4].\"}, {\"text\": \"Selling roles also appear in the \\\"Account Executive, Mid Market (Singapore)\\\" posting from 2026-12-10 and the \\\"Business Development Representative\\\" posting from 2026-11-13 [6][7].\"}], \"priority\": {\"text\": \"The likely priority includes the work to \\\"Own UAT for our Gong Forecasting rollout\\\" and to \\\"Integrate AI solutions with Salesforce, Gong and other GTM systems\\\" [2][4].\"}, \"questions\": [\"What matters most to your team as the Gong Forecasting rollout moves through UAT?\", \"How does your forecasting process work today?\", \"Which AI solutions do you most want connected to Salesforce and Gong?\"], \"unknowns\": [\"Timeline for the Gong Forecasting rollout\", \"Who owns forecasting decisions\", \"Whether outside help is wanted\", \"Budget for this work\"], \"first_touch\": {\"subject\": \"Your Gong Forecasting rollout\", \"body\": \"Hi {first_name},\\n\\nI saw your \\\"Senior Business Analyst, GTM Systems\\\" posting from November. It includes the line \\\"Own UAT for our Gong Forecasting rollout\\\". Your \\\"GTM AI Engineer\\\" posting from November also describes work to \\\"Integrate AI solutions with Salesforce, Gong and other GTM systems\\\".\\n\\nI work in revenue operations services such as forecasting and pipeline reporting. What matters most to you in the forecasting rollout?\\n\\n{sender_name}\", \"cites\": [1, 2, 3, 4]}}",
+   "meta": {
+    "ms": 17369,
+    "input_tokens": 2,
+    "output_tokens": 2501,
+    "cache_write_tokens": 7263,
+    "cache_read_tokens": 1545,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.054220500000000005
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "The \"Senior Business Analyst, GTM Systems\" posting from 2026-11-09 includes the line \"Own UAT for our Gong Forecasting rollout\" [1][2]."
+     },
+     {
+      "text": "The \"GTM AI Engineer\" posting from 2026-11-19 describes work to \"Integrate AI solutions with Salesforce, Gong and other GTM systems\" [3][4]."
+     },
+     {
+      "text": "Selling roles also appear in the \"Account Executive, Mid Market (Singapore)\" posting from 2026-12-10 and the \"Business Development Representative\" posting from 2026-11-13 [6][7]."
+     }
+    ],
+    "priority": {
+     "text": "The likely priority includes the work to \"Own UAT for our Gong Forecasting rollout\" and to \"Integrate AI solutions with Salesforce, Gong and other GTM systems\" [2][4]."
+    },
+    "questions": [
+     "What matters most to your team as the Gong Forecasting rollout moves through UAT?",
+     "How does your forecasting process work today?",
+     "Which AI solutions do you most want connected to Salesforce and Gong?"
+    ],
+    "unknowns": [
+     "Timeline for the Gong Forecasting rollout",
+     "Who owns forecasting decisions",
+     "Whether outside help is wanted",
+     "Budget for this work"
+    ],
+    "first_touch": {
+     "subject": "Your Gong Forecasting rollout",
+     "body": "Hi {first_name},\n\nI saw your \"Senior Business Analyst, GTM Systems\" posting from November. It includes the line \"Own UAT for our Gong Forecasting rollout\". Your \"GTM AI Engineer\" posting from November also describes work to \"Integrate AI solutions with Salesforce, Gong and other GTM systems\".\n\nI work in revenue operations services such as forecasting and pipeline reporting. What matters most to you in the forecasting rollout?\n\n{sender_name}",
+     "cites": [
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "The \"Senior Business Analyst, GTM Systems\" posting from 2026-11-09 includes the line \"Own UAT for our Gong Forecasting rollout\" [1][2].",
+      "cites": [
+       1,
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"GTM AI Engineer\" posting from 2026-11-19 describes work to \"Integrate AI solutions with Salesforce, Gong and other GTM systems\" [3][4].",
+      "cites": [
+       3,
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "Selling roles also appear in the \"Account Executive, Mid Market (Singapore)\" posting from 2026-12-10 and the \"Business Development Representative\" posting from 2026-11-13 [6][7].",
+      "cites": [
+       6,
+       7
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The likely priority includes the work to \"Own UAT for our Gong Forecasting rollout\" and to \"Integrate AI solutions with Salesforce, Gong and other GTM systems\" [2][4].",
+      "cites": [
+       2,
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What matters most to your team as the Gong Forecasting rollout moves through UAT?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How does your forecasting process work today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Which AI solutions do you most want connected to Salesforce and Gong?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Timeline for the Gong Forecasting rollout",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Who owns forecasting decisions",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether outside help is wanted",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Budget for this work",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw your \"Senior Business Analyst, GTM Systems\" posting from November. It includes the line \"Own UAT for our Gong Forecasting rollout\". Your \"GTM AI Engineer\" posting from November also describes work to \"Integrate AI solutions with Salesforce, Gong and other GTM systems\".\n\nI work in revenue operations services such as forecasting and pipeline reporting. What matters most to you in the forecasting rollout?\n\n{sender_name}",
+      "cites": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "The \"Senior Business Analyst, GTM Systems\" posting from 2026-11-09 includes the line \"Own UAT for our Gong Forecasting rollout\" [1][2]."
+    },
+    {
+     "text": "The \"GTM AI Engineer\" posting from 2026-11-19 describes work to \"Integrate AI solutions with Salesforce, Gong and other GTM systems\" [3][4]."
+    },
+    {
+     "text": "Selling roles also appear in the \"Account Executive, Mid Market (Singapore)\" posting from 2026-12-10 and the \"Business Development Representative\" posting from 2026-11-13 [6][7]."
+    }
+   ],
+   "priority": {
+    "text": "The likely priority includes the work to \"Own UAT for our Gong Forecasting rollout\" and to \"Integrate AI solutions with Salesforce, Gong and other GTM systems\" [2][4]."
+   },
+   "questions": [
+    "What matters most to your team as the Gong Forecasting rollout moves through UAT?",
+    "How does your forecasting process work today?",
+    "Which AI solutions do you most want connected to Salesforce and Gong?"
+   ],
+   "unknowns": [
+    "Timeline for the Gong Forecasting rollout",
+    "Who owns forecasting decisions",
+    "Whether outside help is wanted",
+    "Budget for this work"
+   ],
+   "first_touch": {
+    "subject": "Your Gong Forecasting rollout",
+    "body": "Hi {first_name},\n\nI saw your \"Senior Business Analyst, GTM Systems\" posting from November. It includes the line \"Own UAT for our Gong Forecasting rollout\". Your \"GTM AI Engineer\" posting from November also describes work to \"Integrate AI solutions with Salesforce, Gong and other GTM systems\".\n\nI work in revenue operations services such as forecasting and pipeline reporting. What matters most to you in the forecasting rollout?\n\n{sender_name}",
+    "cites": [
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "The \"Senior Business Analyst, GTM Systems\" posting from 2026-11-09 includes the line \"Own UAT for our Gong Forecasting rollout\" [1][2].",
+     "cites": [
+      1,
+      2
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"GTM AI Engineer\" posting from 2026-11-19 describes work to \"Integrate AI solutions with Salesforce, Gong and other GTM systems\" [3][4].",
+     "cites": [
+      3,
+      4
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "Selling roles also appear in the \"Account Executive, Mid Market (Singapore)\" posting from 2026-12-10 and the \"Business Development Representative\" posting from 2026-11-13 [6][7].",
+     "cites": [
+      6,
+      7
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The likely priority includes the work to \"Own UAT for our Gong Forecasting rollout\" and to \"Integrate AI solutions with Salesforce, Gong and other GTM systems\" [2][4].",
+     "cites": [
+      2,
+      4
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What matters most to your team as the Gong Forecasting rollout moves through UAT?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How does your forecasting process work today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Which AI solutions do you most want connected to Salesforce and Gong?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Timeline for the Gong Forecasting rollout",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Who owns forecasting decisions",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Whether outside help is wanted",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Budget for this work",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI saw your \"Senior Business Analyst, GTM Systems\" posting from November. It includes the line \"Own UAT for our Gong Forecasting rollout\". Your \"GTM AI Engineer\" posting from November also describes work to \"Integrate AI solutions with Salesforce, Gong and other GTM systems\".\n\nI work in revenue operations services such as forecasting and pipeline reporting. What matters most to you in the forecasting rollout?\n\n{sender_name}",
+     "cites": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.054221,
+ "ms": 17369
+}

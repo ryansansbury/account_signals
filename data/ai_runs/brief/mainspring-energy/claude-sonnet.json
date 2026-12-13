@@ -1,0 +1,364 @@
+{
+ "account": "Mainspring Energy",
+ "model": "claude-sonnet",
+ "label": "Claude Sonnet 5.5",
+ "split": "dev",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "43093d9da9fa136a",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T16:57:12+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Mainspring Energy had 119 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was Menlo Park, CA. The US held 95% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "sb620cefa04",
+   "title": "Director of Cost Accounting",
+   "excerpt": "As demand for our Linear Generators accelerates, we are expanding manufacturing capacity, introducing new products, and bringing the production of key components in-house.",
+   "posted": "2026-12-07",
+   "posting_id": "lever:mainspringenergy:bbe9e515-61fd-4f9b-b0f3-d45521b1be5e",
+   "family": "territory"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "se3acf60546",
+   "title": "Fleet Operations & Analytics Engineer",
+   "excerpt": "Fleet Operations & Analytics Engineer",
+   "posted": "2026-10-06",
+   "posting_id": "lever:mainspringenergy:5b7ff74e-c82a-4ec1-b52f-7d7a27edb672",
+   "family": "analytics"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s98d7c22ec4",
+   "title": "Senior Fleet Operations & Analytics Engineer",
+   "excerpt": "Senior Fleet Operations & Analytics Engineer",
+   "posted": "2026-06-17",
+   "posting_id": "lever:mainspringenergy:4ab4270a-2869-42f6-ac65-530f4a90e231",
+   "family": "analytics"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s910cfeb297",
+   "title": "Director of Cost Accounting",
+   "excerpt": "Lead the design and implementation of our NetSuite inventory subledger, partnering with IT and Operations to integrate manufacturing systems and ensure accurate, timely inventory and cost transactions.",
+   "posted": "2026-12-07",
+   "posting_id": "lever:mainspringenergy:bbe9e515-61fd-4f9b-b0f3-d45521b1be5e",
+   "family": "stack"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s5178bdc48c",
+   "title": "Systems Training & Enablement Lead",
+   "excerpt": "Familiarity with tools such as Jira, Confluence, Google Workspace, or similar platforms.",
+   "posted": "2026-11-14",
+   "posting_id": "lever:mainspringenergy:9db85a10-d439-4b0b-aca7-78881f3395b8",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s8f1c823b69",
+   "title": "Systems Training & Enablement Lead",
+   "excerpt": "Experience with enterprise platforms such as Salesforce, ERP, PLM, HRIS, CRM, field service, finance, or other business-critical applications.",
+   "posted": "2026-11-14",
+   "posting_id": "lever:mainspringenergy:9db85a10-d439-4b0b-aca7-78881f3395b8",
+   "family": "stack"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "sf6b7176048",
+   "title": "Sales Development Representative",
+   "excerpt": "Sales Development Representative",
+   "posted": "2026-12-07",
+   "posting_id": "lever:mainspringenergy:1d05ab0c-84f2-472e-a7cd-afb56a7fa04f",
+   "family": "pace"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "s5b106b4c5c",
+   "title": "Product Pricing & Commercial Strategic Lead",
+   "excerpt": "Product Pricing & Commercial Strategic Lead",
+   "posted": "2026-12-04",
+   "posting_id": "lever:mainspringenergy:1189e43a-b76a-4362-b70b-657746fa224a",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Mainspring Energy posted a \\\"Sales Development Representative\\\" role on 2026-12-07 and a \\\"Product Pricing & Commercial Strategic Lead\\\" role on 2026-12-04 [7][8].\"}, {\"text\": \"The \\\"Director of Cost Accounting\\\" posting from 2026-12-07 says \\\"we are expanding manufacturing capacity, introducing new products, and bringing the production of key components in-house\\\" [1].\"}, {\"text\": \"The \\\"Systems Training & Enablement Lead\\\" posting from 2026-11-14 mentions \\\"Experience with enterprise platforms such as Salesforce, ERP, PLM, HRIS, CRM, field service, finance, or other business-critical applications\\\" [6].\"}], \"priority\": {\"text\": \"The clearest revenue work in these postings is selling through a \\\"Sales Development Representative\\\" role, and the source gives no description of its duties [7].\"}, \"questions\": [\"What will your \\\"Sales Development Representative\\\" hire focus on first?\", \"How does your team track its sales pipeline and forecast today?\", \"What do your new products mean for how your team plans sales?\"], \"unknowns\": [\"Which CRM the sales team uses\", \"Duties of the sales development role\", \"How pipeline and forecasts are managed\", \"Who leads revenue operations\"], \"first_touch\": {\"subject\": \"Your Sales Development Representative posting\", \"body\": \"Hi {first_name},\\n\\nI saw your \\\"Sales Development Representative\\\" posting from December. Your \\\"Director of Cost Accounting\\\" posting also caught my eye. It says you are \\\"expanding manufacturing capacity, introducing new products, and bringing the production of key components in-house.\\\"\\n\\nI work in revenue operations services and I'm curious about the sales side. How does your team track its sales pipeline today?\\n\\n{sender_name}\", \"cites\": [1, 7]}}",
+   "meta": {
+    "ms": 16411,
+    "input_tokens": 2,
+    "output_tokens": 2293,
+    "cache_write_tokens": 7303,
+    "cache_read_tokens": 1545,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.0523005
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Mainspring Energy posted a \"Sales Development Representative\" role on 2026-12-07 and a \"Product Pricing & Commercial Strategic Lead\" role on 2026-12-04 [7][8]."
+     },
+     {
+      "text": "The \"Director of Cost Accounting\" posting from 2026-12-07 says \"we are expanding manufacturing capacity, introducing new products, and bringing the production of key components in-house\" [1]."
+     },
+     {
+      "text": "The \"Systems Training & Enablement Lead\" posting from 2026-11-14 mentions \"Experience with enterprise platforms such as Salesforce, ERP, PLM, HRIS, CRM, field service, finance, or other business-critical applications\" [6]."
+     }
+    ],
+    "priority": {
+     "text": "The clearest revenue work in these postings is selling through a \"Sales Development Representative\" role, and the source gives no description of its duties [7]."
+    },
+    "questions": [
+     "What will your \"Sales Development Representative\" hire focus on first?",
+     "How does your team track its sales pipeline and forecast today?",
+     "What do your new products mean for how your team plans sales?"
+    ],
+    "unknowns": [
+     "Which CRM the sales team uses",
+     "Duties of the sales development role",
+     "How pipeline and forecasts are managed",
+     "Who leads revenue operations"
+    ],
+    "first_touch": {
+     "subject": "Your Sales Development Representative posting",
+     "body": "Hi {first_name},\n\nI saw your \"Sales Development Representative\" posting from December. Your \"Director of Cost Accounting\" posting also caught my eye. It says you are \"expanding manufacturing capacity, introducing new products, and bringing the production of key components in-house.\"\n\nI work in revenue operations services and I'm curious about the sales side. How does your team track its sales pipeline today?\n\n{sender_name}",
+     "cites": [
+      1,
+      7
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Mainspring Energy posted a \"Sales Development Representative\" role on 2026-12-07 and a \"Product Pricing & Commercial Strategic Lead\" role on 2026-12-04 [7][8].",
+      "cites": [
+       7,
+       8
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Director of Cost Accounting\" posting from 2026-12-07 says \"we are expanding manufacturing capacity, introducing new products, and bringing the production of key components in-house\" [1].",
+      "cites": [
+       1
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Systems Training & Enablement Lead\" posting from 2026-11-14 mentions \"Experience with enterprise platforms such as Salesforce, ERP, PLM, HRIS, CRM, field service, finance, or other business-critical applications\" [6].",
+      "cites": [
+       6
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The clearest revenue work in these postings is selling through a \"Sales Development Representative\" role, and the source gives no description of its duties [7].",
+      "cites": [
+       7
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What will your \"Sales Development Representative\" hire focus on first?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How does your team track its sales pipeline and forecast today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What do your new products mean for how your team plans sales?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Which CRM the sales team uses",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Duties of the sales development role",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "How pipeline and forecasts are managed",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Who leads revenue operations",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw your \"Sales Development Representative\" posting from December. Your \"Director of Cost Accounting\" posting also caught my eye. It says you are \"expanding manufacturing capacity, introducing new products, and bringing the production of key components in-house.\"\n\nI work in revenue operations services and I'm curious about the sales side. How does your team track its sales pipeline today?\n\n{sender_name}",
+      "cites": [
+       1,
+       7
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "Mainspring Energy posted a \"Sales Development Representative\" role on 2026-12-07 and a \"Product Pricing & Commercial Strategic Lead\" role on 2026-12-04 [7][8]."
+    },
+    {
+     "text": "The \"Director of Cost Accounting\" posting from 2026-12-07 says \"we are expanding manufacturing capacity, introducing new products, and bringing the production of key components in-house\" [1]."
+    },
+    {
+     "text": "The \"Systems Training & Enablement Lead\" posting from 2026-11-14 mentions \"Experience with enterprise platforms such as Salesforce, ERP, PLM, HRIS, CRM, field service, finance, or other business-critical applications\" [6]."
+    }
+   ],
+   "priority": {
+    "text": "The clearest revenue work in these postings is selling through a \"Sales Development Representative\" role, and the source gives no description of its duties [7]."
+   },
+   "questions": [
+    "What will your \"Sales Development Representative\" hire focus on first?",
+    "How does your team track its sales pipeline and forecast today?",
+    "What do your new products mean for how your team plans sales?"
+   ],
+   "unknowns": [
+    "Which CRM the sales team uses",
+    "Duties of the sales development role",
+    "How pipeline and forecasts are managed",
+    "Who leads revenue operations"
+   ],
+   "first_touch": {
+    "subject": "Your Sales Development Representative posting",
+    "body": "Hi {first_name},\n\nI saw your \"Sales Development Representative\" posting from December. Your \"Director of Cost Accounting\" posting also caught my eye. It says you are \"expanding manufacturing capacity, introducing new products, and bringing the production of key components in-house.\"\n\nI work in revenue operations services and I'm curious about the sales side. How does your team track its sales pipeline today?\n\n{sender_name}",
+    "cites": [
+     1,
+     7
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "Mainspring Energy posted a \"Sales Development Representative\" role on 2026-12-07 and a \"Product Pricing & Commercial Strategic Lead\" role on 2026-12-04 [7][8].",
+     "cites": [
+      7,
+      8
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Director of Cost Accounting\" posting from 2026-12-07 says \"we are expanding manufacturing capacity, introducing new products, and bringing the production of key components in-house\" [1].",
+     "cites": [
+      1
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Systems Training & Enablement Lead\" posting from 2026-11-14 mentions \"Experience with enterprise platforms such as Salesforce, ERP, PLM, HRIS, CRM, field service, finance, or other business-critical applications\" [6].",
+     "cites": [
+      6
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The clearest revenue work in these postings is selling through a \"Sales Development Representative\" role, and the source gives no description of its duties [7].",
+     "cites": [
+      7
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What will your \"Sales Development Representative\" hire focus on first?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How does your team track its sales pipeline and forecast today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What do your new products mean for how your team plans sales?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Which CRM the sales team uses",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Duties of the sales development role",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "How pipeline and forecasts are managed",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Who leads revenue operations",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI saw your \"Sales Development Representative\" posting from December. Your \"Director of Cost Accounting\" posting also caught my eye. It says you are \"expanding manufacturing capacity, introducing new products, and bringing the production of key components in-house.\"\n\nI work in revenue operations services and I'm curious about the sales side. How does your team track its sales pipeline today?\n\n{sender_name}",
+     "cites": [
+      1,
+      7
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.0523,
+ "ms": 16411
+}

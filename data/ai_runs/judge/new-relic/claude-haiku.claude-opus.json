@@ -1,0 +1,61 @@
+{
+ "account": "New Relic",
+ "split": "briefs",
+ "brief_model": "claude-haiku",
+ "judge": "claude-opus",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "c08d1baa088b8dac",
+ "input_hash": "c4be8f5b8dd71f3e",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Opus 5.5",
+ "recorded_at": "2026-12-13T17:40:47+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 9520,
+    "input_tokens": 2,
+    "output_tokens": 978,
+    "cache_write_tokens": 22415,
+    "cache_read_tokens": 803,
+    "model": "claude-opus-5-5",
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.19904860000000002
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The board source gives 41 open roles on 2026-12-13."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The cited postings are dated 2026-12-09, 2026-11-16, 2026-12-10, 2026-12-01 and 2026-12-01, all within 30 days of 2026-12-13, and they are five separate postings."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "Source [8] is dated 2026-12-10, the latest date in the sources, and its title matches."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "The cited posting is a revenue operations role whose text includes both quoted phrases, so naming it a likely priority is a fair inference."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The cited sources confirm the November date and both quotes for the revenue operations posting, and the December date for the Salesforce developer posting."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.199049,
+ "ms": 9520
+}

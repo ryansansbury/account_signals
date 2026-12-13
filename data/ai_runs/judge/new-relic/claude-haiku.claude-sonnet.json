@@ -1,0 +1,61 @@
+{
+ "account": "New Relic",
+ "split": "briefs",
+ "brief_model": "claude-haiku",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "c08d1baa088b8dac",
+ "input_hash": "c4be8f5b8dd71f3e",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:40:48+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 9480,
+    "input_tokens": 2,
+    "output_tokens": 1305,
+    "cache_write_tokens": 22418,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.1028062
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "Source [0] gives 41 open roles on the public job board on 2026-12-13."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The five cited postings are dated 2026-11-16 to 2026-12-10, all within 30 days of the read date, and the other listed postings are older or repeats."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "Source [8] has the latest date among the listed postings, 2026-12-10, and its title matches."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "The posting names both territory strategy and revenue forecasting, and calling that work a likely priority is a hedged, fair inference."
+   },
+   "E": {
+    "verdict": "overreaches",
+    "reason": "The titles, months and quoted phrases match, but the subject's plural \"revenue operations postings\" goes beyond the cited sources, which hold only one revenue operations posting."
+   }
+  },
+  "verdict": "overreaches",
+  "needs_review": false
+ },
+ "cost_usd": 0.102806,
+ "ms": 9480
+}

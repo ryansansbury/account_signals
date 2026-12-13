@@ -1,0 +1,61 @@
+{
+ "account": "Dataiku",
+ "split": "briefs",
+ "brief_model": "claude-sonnet",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "d4d9cff3241fc128",
+ "input_hash": "40c1a08a05f981a4",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:38:31+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 5714,
+    "input_tokens": 2,
+    "output_tokens": 769,
+    "cache_write_tokens": 20811,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.0910182
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-12-08 date and the quoted sentence all match the Salesforce Administrator posting."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-11-23 date and the quoted phrase match the Business Development Representative posting."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The three titles match, and their publication dates of 2026-12-10 and 2026-12-11 fall in the stated range."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "The quote and titles match the cited postings, and a likely priority on selling and CRM work is a hedged, fair reading of them."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The posting titles, the December and November timing and both quotes match the cited postings."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.091018,
+ "ms": 5714
+}

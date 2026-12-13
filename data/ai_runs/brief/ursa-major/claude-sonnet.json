@@ -1,0 +1,520 @@
+{
+ "account": "Ursa Major",
+ "model": "claude-sonnet",
+ "label": "Claude Sonnet 5.5",
+ "split": "dev",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "7e395fd63fb370ac",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T16:56:55+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Ursa Major had 133 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was Berthoud, CO. The US held 100% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "sd03e126b0e",
+   "title": "Director, Systems Engineering and Mission Assurance",
+   "excerpt": "Headquartered in Berthoud, Colorado, with manufacturing operations in Youngstown, Ohio, Ursa Major is expanding America’s capacity to produce critical weapons and space systems.",
+   "posted": "2026-12-09",
+   "posting_id": "greenhouse:ursamajor:4762319005",
+   "family": "territory"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "se216ee8a41",
+   "title": "Loads and Dynamics Analyst, II",
+   "excerpt": "Loads and Dynamics Analyst, II",
+   "posted": "2026-10-07",
+   "posting_id": "greenhouse:ursamajor:4741621005",
+   "family": "crm"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s64186e5785",
+   "title": "Staff Loads & Dynamics Analysis Engineer",
+   "excerpt": "Staff Loads & Dynamics Analysis Engineer",
+   "posted": "2026-08-05",
+   "posting_id": "greenhouse:ursamajor:4721764005",
+   "family": "crm"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s7e96daa0b8",
+   "title": "Director, Enterprise Systems & Software",
+   "excerpt": "Demonstrated experience overseeing enterprise platforms across PLM (PTC Windchill), ERP (Odoo, SAP, NetSuite), MES (Critical Manufacturing, Apriso), and domain-specific tools (HighQA, Jama, Ignition).",
+   "posted": "2026-10-23",
+   "posting_id": "greenhouse:ursamajor:4746840005",
+   "family": "stack"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s93d08ddc99",
+   "title": "Production Controller",
+   "excerpt": "Proficiency with spreadsheets (Excel or Google Sheets) for capacity, scheduling, and simple reporting.",
+   "posted": "2026-08-06",
+   "posting_id": "greenhouse:ursamajor:4722089005",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "sfe25591fff",
+   "title": "Production Controller",
+   "excerpt": "Proficiency with spreadsheets (Excel or Google Sheets) for capacity, scheduling, and simple reporting.",
+   "posted": "2026-08-06",
+   "posting_id": "greenhouse:ursamajor:4722089005",
+   "family": "stack"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "s1d0bf044bb",
+   "title": "Business Development Specialist",
+   "excerpt": "Business Development Specialist",
+   "posted": "2026-10-20",
+   "posting_id": "greenhouse:ursamajor:4745710005",
+   "family": "pace"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "scbf4f2e02f",
+   "title": "Business Development Representative II",
+   "excerpt": "Business Development Representative II",
+   "posted": "2026-10-20",
+   "posting_id": "greenhouse:ursamajor:4745717005",
+   "family": "pace"
+  },
+  "9": {
+   "kind": "signal",
+   "sid": "sd70fee7065",
+   "title": "2027 Summer Marketing & Communications Intern",
+   "excerpt": "2027 Summer Marketing & Communications Intern",
+   "posted": "2026-10-19",
+   "posting_id": "greenhouse:ursamajor:4744833005",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Ursa Major published postings for a \\\"Business Development Specialist\\\" and a \\\"Business Development Representative II\\\" on 2026-10-20 [7][8].\"}, {\"text\": \"The \\\"Director, Enterprise Systems & Software\\\" posting published 2026-10-23 asks for \\\"Demonstrated experience overseeing enterprise platforms\\\" and lists NetSuite among the ERP tools [4].\"}, {\"text\": \"The \\\"Director, Systems Engineering and Mission Assurance\\\" posting published 2026-12-09 says the company \\\"is expanding America’s capacity to produce critical weapons and space systems\\\" [1].\"}], \"priority\": {\"text\": \"The revenue work these postings point to is named only in the titles \\\"Business Development Specialist\\\" and \\\"Business Development Representative II\\\", and the sources describe no duties for either one [7][8].\"}, \"questions\": [\"What will the people in your business development roles focus on first?\", \"How does your team track new opportunities from first contact through to a decision today?\", \"How are decisions about CRM and sales reporting made at your company?\"], \"unknowns\": [\"Duties of the business development roles\", \"Which CRM the company uses, if any\", \"Who owns pipeline reporting and forecasting\", \"Size of the current business development team\"], \"first_touch\": {\"subject\": \"A question about your October postings\", \"body\": \"Hi {first_name},\\n\\nI saw your postings from October for a \\\"Business Development Specialist\\\" and a \\\"Business Development Representative II\\\".\\n\\nI work at a company that provides revenue operations services such as CRM cleanup, pipeline reporting, and forecasting.\\n\\nHow does your team keep track of new opportunities today?\\n\\n{sender_name}\", \"cites\": [7, 8]}}",
+   "meta": {
+    "ms": 19290,
+    "input_tokens": 2,
+    "output_tokens": 2555,
+    "cache_write_tokens": 7357,
+    "cache_read_tokens": 1545,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.0551365
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Ursa Major published postings for a \"Business Development Specialist\" and a \"Business Development Representative II\" on 2026-10-20 [7][8]."
+     },
+     {
+      "text": "The \"Director, Enterprise Systems & Software\" posting published 2026-10-23 asks for \"Demonstrated experience overseeing enterprise platforms\" and lists NetSuite among the ERP tools [4]."
+     },
+     {
+      "text": "The \"Director, Systems Engineering and Mission Assurance\" posting published 2026-12-09 says the company \"is expanding America’s capacity to produce critical weapons and space systems\" [1]."
+     }
+    ],
+    "priority": {
+     "text": "The revenue work these postings point to is named only in the titles \"Business Development Specialist\" and \"Business Development Representative II\", and the sources describe no duties for either one [7][8]."
+    },
+    "questions": [
+     "What will the people in your business development roles focus on first?",
+     "How does your team track new opportunities from first contact through to a decision today?",
+     "How are decisions about CRM and sales reporting made at your company?"
+    ],
+    "unknowns": [
+     "Duties of the business development roles",
+     "Which CRM the company uses, if any",
+     "Who owns pipeline reporting and forecasting",
+     "Size of the current business development team"
+    ],
+    "first_touch": {
+     "subject": "A question about your October postings",
+     "body": "Hi {first_name},\n\nI saw your postings from October for a \"Business Development Specialist\" and a \"Business Development Representative II\".\n\nI work at a company that provides revenue operations services such as CRM cleanup, pipeline reporting, and forecasting.\n\nHow does your team keep track of new opportunities today?\n\n{sender_name}",
+     "cites": [
+      7,
+      8
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Ursa Major published postings for a \"Business Development Specialist\" and a \"Business Development Representative II\" on 2026-10-20 [7][8].",
+      "cites": [
+       7,
+       8
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Director, Enterprise Systems & Software\" posting published 2026-10-23 asks for \"Demonstrated experience overseeing enterprise platforms\" and lists NetSuite among the ERP tools [4].",
+      "cites": [
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Director, Systems Engineering and Mission Assurance\" posting published 2026-12-09 says the company \"is expanding America’s capacity to produce critical weapons and space systems\" [1].",
+      "cites": [
+       1
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The revenue work these postings point to is named only in the titles \"Business Development Specialist\" and \"Business Development Representative II\", and the sources describe no duties for either one [7][8].",
+      "cites": [
+       7,
+       8
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What will the people in your business development roles focus on first?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How does your team track new opportunities from first contact through to a decision today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How are decisions about CRM and sales reporting made at your company?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Duties of the business development roles",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Which CRM the company uses, if any",
+      "cites": [],
+      "problems": [
+       "writing: one comma that reads as a pause"
+      ]
+     },
+     {
+      "field": "unknown",
+      "text": "Who owns pipeline reporting and forecasting",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Size of the current business development team",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw your postings from October for a \"Business Development Specialist\" and a \"Business Development Representative II\".\n\nI work at a company that provides revenue operations services such as CRM cleanup, pipeline reporting, and forecasting.\n\nHow does your team keep track of new opportunities today?\n\n{sender_name}",
+      "cites": [
+       7,
+       8
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": false
+   }
+  },
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Ursa Major published postings for a \\\"Business Development Specialist\\\" and a \\\"Business Development Representative II\\\" on 2026-10-20 [7][8].\"}, {\"text\": \"The \\\"Director, Enterprise Systems & Software\\\" posting published 2026-10-23 asks for \\\"Demonstrated experience overseeing enterprise platforms\\\" and lists NetSuite among the ERP tools [4].\"}, {\"text\": \"The \\\"Director, Systems Engineering and Mission Assurance\\\" posting published 2026-12-09 says the company \\\"is expanding America’s capacity to produce critical weapons and space systems\\\" [1].\"}], \"priority\": {\"text\": \"The revenue work these postings point to is named only in the titles \\\"Business Development Specialist\\\" and \\\"Business Development Representative II\\\", and the sources describe no duties for either one [7][8].\"}, \"questions\": [\"What will the people in your business development roles focus on first?\", \"How does your team track new opportunities from first contact through to a decision today?\", \"How are decisions about CRM and sales reporting made at your company?\"], \"unknowns\": [\"Duties of the business development roles\", \"Whether the company uses a CRM\", \"Who owns pipeline reporting and forecasting\", \"Size of the current business development team\"], \"first_touch\": {\"subject\": \"A question about your October postings\", \"body\": \"Hi {first_name},\\n\\nI saw your postings from October for a \\\"Business Development Specialist\\\" and a \\\"Business Development Representative II\\\".\\n\\nI work at a company that provides revenue operations services such as CRM cleanup, pipeline reporting, and forecasting.\\n\\nHow does your team keep track of new opportunities today?\\n\\n{sender_name}\", \"cites\": [7, 8]}}",
+   "meta": {
+    "ms": 5630,
+    "input_tokens": 2,
+    "output_tokens": 882,
+    "cache_write_tokens": 8028,
+    "cache_read_tokens": 1545,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.0410905
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Ursa Major published postings for a \"Business Development Specialist\" and a \"Business Development Representative II\" on 2026-10-20 [7][8]."
+     },
+     {
+      "text": "The \"Director, Enterprise Systems & Software\" posting published 2026-10-23 asks for \"Demonstrated experience overseeing enterprise platforms\" and lists NetSuite among the ERP tools [4]."
+     },
+     {
+      "text": "The \"Director, Systems Engineering and Mission Assurance\" posting published 2026-12-09 says the company \"is expanding America’s capacity to produce critical weapons and space systems\" [1]."
+     }
+    ],
+    "priority": {
+     "text": "The revenue work these postings point to is named only in the titles \"Business Development Specialist\" and \"Business Development Representative II\", and the sources describe no duties for either one [7][8]."
+    },
+    "questions": [
+     "What will the people in your business development roles focus on first?",
+     "How does your team track new opportunities from first contact through to a decision today?",
+     "How are decisions about CRM and sales reporting made at your company?"
+    ],
+    "unknowns": [
+     "Duties of the business development roles",
+     "Whether the company uses a CRM",
+     "Who owns pipeline reporting and forecasting",
+     "Size of the current business development team"
+    ],
+    "first_touch": {
+     "subject": "A question about your October postings",
+     "body": "Hi {first_name},\n\nI saw your postings from October for a \"Business Development Specialist\" and a \"Business Development Representative II\".\n\nI work at a company that provides revenue operations services such as CRM cleanup, pipeline reporting, and forecasting.\n\nHow does your team keep track of new opportunities today?\n\n{sender_name}",
+     "cites": [
+      7,
+      8
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Ursa Major published postings for a \"Business Development Specialist\" and a \"Business Development Representative II\" on 2026-10-20 [7][8].",
+      "cites": [
+       7,
+       8
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Director, Enterprise Systems & Software\" posting published 2026-10-23 asks for \"Demonstrated experience overseeing enterprise platforms\" and lists NetSuite among the ERP tools [4].",
+      "cites": [
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Director, Systems Engineering and Mission Assurance\" posting published 2026-12-09 says the company \"is expanding America’s capacity to produce critical weapons and space systems\" [1].",
+      "cites": [
+       1
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The revenue work these postings point to is named only in the titles \"Business Development Specialist\" and \"Business Development Representative II\", and the sources describe no duties for either one [7][8].",
+      "cites": [
+       7,
+       8
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What will the people in your business development roles focus on first?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How does your team track new opportunities from first contact through to a decision today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How are decisions about CRM and sales reporting made at your company?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Duties of the business development roles",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether the company uses a CRM",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Who owns pipeline reporting and forecasting",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Size of the current business development team",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw your postings from October for a \"Business Development Specialist\" and a \"Business Development Representative II\".\n\nI work at a company that provides revenue operations services such as CRM cleanup, pipeline reporting, and forecasting.\n\nHow does your team keep track of new opportunities today?\n\n{sender_name}",
+      "cites": [
+       7,
+       8
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "Ursa Major published postings for a \"Business Development Specialist\" and a \"Business Development Representative II\" on 2026-10-20 [7][8]."
+    },
+    {
+     "text": "The \"Director, Enterprise Systems & Software\" posting published 2026-10-23 asks for \"Demonstrated experience overseeing enterprise platforms\" and lists NetSuite among the ERP tools [4]."
+    },
+    {
+     "text": "The \"Director, Systems Engineering and Mission Assurance\" posting published 2026-12-09 says the company \"is expanding America’s capacity to produce critical weapons and space systems\" [1]."
+    }
+   ],
+   "priority": {
+    "text": "The revenue work these postings point to is named only in the titles \"Business Development Specialist\" and \"Business Development Representative II\", and the sources describe no duties for either one [7][8]."
+   },
+   "questions": [
+    "What will the people in your business development roles focus on first?",
+    "How does your team track new opportunities from first contact through to a decision today?",
+    "How are decisions about CRM and sales reporting made at your company?"
+   ],
+   "unknowns": [
+    "Duties of the business development roles",
+    "Whether the company uses a CRM",
+    "Who owns pipeline reporting and forecasting",
+    "Size of the current business development team"
+   ],
+   "first_touch": {
+    "subject": "A question about your October postings",
+    "body": "Hi {first_name},\n\nI saw your postings from October for a \"Business Development Specialist\" and a \"Business Development Representative II\".\n\nI work at a company that provides revenue operations services such as CRM cleanup, pipeline reporting, and forecasting.\n\nHow does your team keep track of new opportunities today?\n\n{sender_name}",
+    "cites": [
+     7,
+     8
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "Ursa Major published postings for a \"Business Development Specialist\" and a \"Business Development Representative II\" on 2026-10-20 [7][8].",
+     "cites": [
+      7,
+      8
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Director, Enterprise Systems & Software\" posting published 2026-10-23 asks for \"Demonstrated experience overseeing enterprise platforms\" and lists NetSuite among the ERP tools [4].",
+     "cites": [
+      4
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Director, Systems Engineering and Mission Assurance\" posting published 2026-12-09 says the company \"is expanding America’s capacity to produce critical weapons and space systems\" [1].",
+     "cites": [
+      1
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The revenue work these postings point to is named only in the titles \"Business Development Specialist\" and \"Business Development Representative II\", and the sources describe no duties for either one [7][8].",
+     "cites": [
+      7,
+      8
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What will the people in your business development roles focus on first?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How does your team track new opportunities from first contact through to a decision today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How are decisions about CRM and sales reporting made at your company?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Duties of the business development roles",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Whether the company uses a CRM",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Who owns pipeline reporting and forecasting",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Size of the current business development team",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI saw your postings from October for a \"Business Development Specialist\" and a \"Business Development Representative II\".\n\nI work at a company that provides revenue operations services such as CRM cleanup, pipeline reporting, and forecasting.\n\nHow does your team keep track of new opportunities today?\n\n{sender_name}",
+     "cites": [
+      7,
+      8
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": true,
+  "needs_review": false
+ },
+ "cost_usd": 0.096227,
+ "ms": 24920
+}

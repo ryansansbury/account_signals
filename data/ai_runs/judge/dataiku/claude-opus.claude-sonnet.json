@@ -1,0 +1,61 @@
+{
+ "account": "Dataiku",
+ "split": "briefs",
+ "brief_model": "claude-opus",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "d4d9cff3241fc128",
+ "input_hash": "2265acf8676a83a2",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:38:24+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 7389,
+    "input_tokens": 2,
+    "output_tokens": 1003,
+    "cache_write_tokens": 20880,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.0936342
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-12-08 date, the NetSuite and Workato connections and the quote all match the Salesforce Administrator posting."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "All three titles match, and their dates of 2026-12-10 and 2026-12-11 fall in the stated range."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-11-23 date and the quoted pipeline wording match the posting."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "The hedged inference fairly reads the account executive and business development postings, along with a Salesforce posting that ties the CRM to how the company sells."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The titles, months, connected tools and both quotes match the cited postings."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.093634,
+ "ms": 7389
+}

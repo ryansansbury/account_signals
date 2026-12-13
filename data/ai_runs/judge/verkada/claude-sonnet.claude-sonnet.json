@@ -1,0 +1,61 @@
+{
+ "account": "Verkada",
+ "split": "briefs",
+ "brief_model": "claude-sonnet",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "d4974acca30cfa1d",
+ "input_hash": "b645e69898897fcd",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:42:31+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 7544,
+    "input_tokens": 2,
+    "output_tokens": 1037,
+    "cache_write_tokens": 32105,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.1388742
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The title, date and both quoted phrases match the Southern California posting."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The title, date and quote match the Toronto posting."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "Both posting titles and dates match their source lines."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "Both quotes match, and reading them as a likely priority on new-market selling is a hedged and fair inference."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The titles, months and description match the two cited postings, and the data role's text also covers untapped markets and territories."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.138874,
+ "ms": 7544
+}

@@ -1,0 +1,61 @@
+{
+ "account": "Lightmatter",
+ "split": "briefs",
+ "brief_model": "claude-opus",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "1a025417b739ce67",
+ "input_hash": "04965ff88fd74a81",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:39:18+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 4559,
+    "input_tokens": 2,
+    "output_tokens": 646,
+    "cache_write_tokens": 16059,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.0707802
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-11-19 date and the forecasting quote all match the cited posting."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "Both quoted phrases appear among the role's forecasting responsibilities in the same posting."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-11-12 date and both quoted phrases match the cited posting."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "Forecasting and pipeline review being a likely priority is a hedged, fair reading of the quoted duties in both postings."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "Both posting titles, their November dates and all quoted phrases match the cited sources."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.07078,
+ "ms": 4559
+}

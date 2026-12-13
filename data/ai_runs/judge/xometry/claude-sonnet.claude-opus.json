@@ -1,0 +1,61 @@
+{
+ "account": "Xometry",
+ "split": "briefs",
+ "brief_model": "claude-sonnet",
+ "judge": "claude-opus",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "8dcc8889ef4bf0fc",
+ "input_hash": "3205f7db83ede5f6",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Opus 5.5",
+ "recorded_at": "2026-12-13T17:42:41+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 7934,
+    "input_tokens": 2,
+    "output_tokens": 782,
+    "cache_write_tokens": 24247,
+    "cache_read_tokens": 803,
+    "model": "claude-opus-5-5",
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.20978460000000002
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-11-05 date and the quote all match the Senior Sales Operations Analyst posting in [3][5]."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-10-16 date, the partnership with Salesforce engineering teams and the quote all match the posting in [7][9]."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "Source [6] gives the Staff Salesforce Engineer, Thomas posting the date 2026-10-21."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "Both quotes match [5] and [9], and reading sales operations as a priority fairly follows from postings that own forecasting models and rebuild the sales tech stack."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The titles, the November and October timing, and both quotes match the cited postings, and the role does help with the rebuild."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.209785,
+ "ms": 7934
+}

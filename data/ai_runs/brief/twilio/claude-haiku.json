@@ -1,0 +1,382 @@
+{
+ "account": "Twilio",
+ "model": "claude-haiku",
+ "label": "Claude Haiku 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "3e2e2c5ac425d16d",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:23:07+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Twilio had 110 open roles on its public job board on 2026-12-13. The US held 45% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s040dd7ac6e",
+   "title": "RevOps Business Automation Manager (AI Workflows & GTM Systems)",
+   "excerpt": "RevOps Business Automation Manager (AI Workflows & GTM Systems)",
+   "posted": "2026-12-07",
+   "posting_id": "greenhouse:twilio:8460569",
+   "family": "revops"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "s96ace14f7c",
+   "title": "RevOps Business Automation Manager (AI Workflows & GTM Systems)",
+   "excerpt": "Revenue Engine Mastery: Strong command of core RevOps mechanics—including territory design, quota and capacity planning, pipeline forecasting, deal structuring, and account handoffs.",
+   "posted": "2026-12-07",
+   "posting_id": "greenhouse:twilio:8460569",
+   "family": "forecasting"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s7f22576f2a",
+   "title": "Sales Compensation Manager",
+   "excerpt": "Sales Compensation Manager",
+   "posted": "2026-11-24",
+   "posting_id": "greenhouse:twilio:8405799",
+   "family": "salesops"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s9ae2410a71",
+   "title": "Senior Analytics Engineer",
+   "excerpt": "Senior Analytics Engineer",
+   "posted": "2026-07-28",
+   "posting_id": "greenhouse:twilio:8044650",
+   "family": "analytics"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s020eb8710c",
+   "title": "Sales Development Representative 2",
+   "excerpt": "Become a master of Salesforce, Outreach, Sales Navigator, and other tools essential for efficient workflows.",
+   "posted": "2026-08-18",
+   "posting_id": "greenhouse:twilio:8112239",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s0a9e18e2eb",
+   "title": "Staff Data Engineer",
+   "excerpt": "Design robust ETL pipelines and data integration frameworks using Spark, dbt, and AWS to support rapidly growing enterprise data needs.",
+   "posted": "2026-11-26",
+   "posting_id": "greenhouse:twilio:8393933",
+   "family": "stack"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "s1e51770aad",
+   "title": "Sales Compensation Manager",
+   "excerpt": "Gather and manage quotas, employee, and hierarchy data from cross-functional teams to ensure precise Xactly set up and accurate compensation payments .",
+   "posted": "2026-11-24",
+   "posting_id": "greenhouse:twilio:8405799",
+   "family": "stack"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "s017d909a81",
+   "title": "Technical Account Manager 3",
+   "excerpt": "Technical Account Manager 3",
+   "posted": "2026-12-11",
+   "posting_id": "greenhouse:twilio:8470840",
+   "family": "pace"
+  },
+  "9": {
+   "kind": "signal",
+   "sid": "sd5e32db82a",
+   "title": "Senior Strategic Account Executive",
+   "excerpt": "Senior Strategic Account Executive",
+   "posted": "2026-12-11",
+   "posting_id": "greenhouse:twilio:8469226",
+   "family": "pace"
+  },
+  "10": {
+   "kind": "signal",
+   "sid": "sa530778ece",
+   "title": "Regulated Verticals Senior Strategic Account Executive",
+   "excerpt": "Regulated Verticals Senior Strategic Account Executive",
+   "posted": "2026-12-09",
+   "posting_id": "greenhouse:twilio:8469581",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Twilio had 110 open roles on its public job board on 2026-12-13 [0].\"}, {\"text\": \"Three postings were published in the last 30 days, \\\"Technical Account Manager 3\\\" [8], \\\"Senior Strategic Account Executive\\\" [9], and \\\"Regulated Verticals Senior Strategic Account Executive\\\" [10].\"}, {\"text\": \"A \\\"RevOps Business Automation Manager (AI Workflows & GTM Systems)\\\" posting was published 2026-12-07 [1][2] and describes \\\"Revenue Engine Mastery\\\" [2].\"}], \"priority\": {\"text\": \"The likely priority is the revenue work these postings describe across \\\"territory design\\\", \\\"quota and capacity planning\\\", and \\\"pipeline forecasting\\\" [2] and across \\\"quotas\\\" and \\\"Xactly set up\\\" [3][7].\"}, \"questions\": [\"Which teams are the open revenue roles being filled for?\", \"How much of the work in the \\\"RevOps Business Automation Manager (AI Workflows & GTM Systems)\\\" role is building and how much is planning?\", \"Which systems hold the \\\"quotas\\\" and \\\"hierarchy data\\\" that the \\\"Sales Compensation Manager\\\" posting describes?\"], \"unknowns\": [\"Whether these roles are new or backfills\", \"How many people sit on the revenue team today\", \"Which systems the sales team uses day to day\"], \"first_touch\": {\"subject\": \"Quick question about Twilio's revenue hiring\", \"body\": \"Hi {first_name},\\n\\nI noticed Twilio's public job board lists a \\\"RevOps Business Automation Manager (AI Workflows & GTM Systems)\\\" role posted in December. Another \\\"Sales Compensation Manager\\\" role went up in November.\\n\\nWhich team will those hires work with most closely?\\n\\n{sender_name}\", \"cites\": [0, 1, 3]}}",
+   "meta": {
+    "ms": 31891,
+    "input_tokens": 2,
+    "output_tokens": 7716,
+    "cache_write_tokens": 7390,
+    "cache_read_tokens": 1546,
+    "model": "claude-haiku-5-5",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.00535166
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Twilio had 110 open roles on its public job board on 2026-12-13 [0]."
+     },
+     {
+      "text": "Three postings were published in the last 30 days, \"Technical Account Manager 3\" [8], \"Senior Strategic Account Executive\" [9], and \"Regulated Verticals Senior Strategic Account Executive\" [10]."
+     },
+     {
+      "text": "A \"RevOps Business Automation Manager (AI Workflows & GTM Systems)\" posting was published 2026-12-07 [1][2] and describes \"Revenue Engine Mastery\" [2]."
+     }
+    ],
+    "priority": {
+     "text": "The likely priority is the revenue work these postings describe across \"territory design\", \"quota and capacity planning\", and \"pipeline forecasting\" [2] and across \"quotas\" and \"Xactly set up\" [3][7]."
+    },
+    "questions": [
+     "Which teams are the open revenue roles being filled for?",
+     "How much of the work in the \"RevOps Business Automation Manager (AI Workflows & GTM Systems)\" role is building and how much is planning?",
+     "Which systems hold the \"quotas\" and \"hierarchy data\" that the \"Sales Compensation Manager\" posting describes?"
+    ],
+    "unknowns": [
+     "Whether these roles are new or backfills",
+     "How many people sit on the revenue team today",
+     "Which systems the sales team uses day to day"
+    ],
+    "first_touch": {
+     "subject": "Quick question about Twilio's revenue hiring",
+     "body": "Hi {first_name},\n\nI noticed Twilio's public job board lists a \"RevOps Business Automation Manager (AI Workflows & GTM Systems)\" role posted in December. Another \"Sales Compensation Manager\" role went up in November.\n\nWhich team will those hires work with most closely?\n\n{sender_name}",
+     "cites": [
+      0,
+      1,
+      3
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Twilio had 110 open roles on its public job board on 2026-12-13 [0].",
+      "cites": [
+       0
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "Three postings were published in the last 30 days, \"Technical Account Manager 3\" [8], \"Senior Strategic Account Executive\" [9], and \"Regulated Verticals Senior Strategic Account Executive\" [10].",
+      "cites": [
+       8,
+       9,
+       10
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "A \"RevOps Business Automation Manager (AI Workflows & GTM Systems)\" posting was published 2026-12-07 [1][2] and describes \"Revenue Engine Mastery\" [2].",
+      "cites": [
+       1,
+       2,
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The likely priority is the revenue work these postings describe across \"territory design\", \"quota and capacity planning\", and \"pipeline forecasting\" [2] and across \"quotas\" and \"Xactly set up\" [3][7].",
+      "cites": [
+       2,
+       3,
+       7
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Which teams are the open revenue roles being filled for?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How much of the work in the \"RevOps Business Automation Manager (AI Workflows & GTM Systems)\" role is building and how much is planning?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Which systems hold the \"quotas\" and \"hierarchy data\" that the \"Sales Compensation Manager\" posting describes?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether these roles are new or backfills",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "How many people sit on the revenue team today",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Which systems the sales team uses day to day",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI noticed Twilio's public job board lists a \"RevOps Business Automation Manager (AI Workflows & GTM Systems)\" role posted in December. Another \"Sales Compensation Manager\" role went up in November.\n\nWhich team will those hires work with most closely?\n\n{sender_name}",
+      "cites": [
+       0,
+       1,
+       3
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "Twilio had 110 open roles on its public job board on 2026-12-13 [0]."
+    },
+    {
+     "text": "Three postings were published in the last 30 days, \"Technical Account Manager 3\" [8], \"Senior Strategic Account Executive\" [9], and \"Regulated Verticals Senior Strategic Account Executive\" [10]."
+    },
+    {
+     "text": "A \"RevOps Business Automation Manager (AI Workflows & GTM Systems)\" posting was published 2026-12-07 [1][2] and describes \"Revenue Engine Mastery\" [2]."
+    }
+   ],
+   "priority": {
+    "text": "The likely priority is the revenue work these postings describe across \"territory design\", \"quota and capacity planning\", and \"pipeline forecasting\" [2] and across \"quotas\" and \"Xactly set up\" [3][7]."
+   },
+   "questions": [
+    "Which teams are the open revenue roles being filled for?",
+    "How much of the work in the \"RevOps Business Automation Manager (AI Workflows & GTM Systems)\" role is building and how much is planning?",
+    "Which systems hold the \"quotas\" and \"hierarchy data\" that the \"Sales Compensation Manager\" posting describes?"
+   ],
+   "unknowns": [
+    "Whether these roles are new or backfills",
+    "How many people sit on the revenue team today",
+    "Which systems the sales team uses day to day"
+   ],
+   "first_touch": {
+    "subject": "Quick question about Twilio's revenue hiring",
+    "body": "Hi {first_name},\n\nI noticed Twilio's public job board lists a \"RevOps Business Automation Manager (AI Workflows & GTM Systems)\" role posted in December. Another \"Sales Compensation Manager\" role went up in November.\n\nWhich team will those hires work with most closely?\n\n{sender_name}",
+    "cites": [
+     0,
+     1,
+     3
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "Twilio had 110 open roles on its public job board on 2026-12-13 [0].",
+     "cites": [
+      0
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "Three postings were published in the last 30 days, \"Technical Account Manager 3\" [8], \"Senior Strategic Account Executive\" [9], and \"Regulated Verticals Senior Strategic Account Executive\" [10].",
+     "cites": [
+      8,
+      9,
+      10
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "A \"RevOps Business Automation Manager (AI Workflows & GTM Systems)\" posting was published 2026-12-07 [1][2] and describes \"Revenue Engine Mastery\" [2].",
+     "cites": [
+      1,
+      2,
+      2
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The likely priority is the revenue work these postings describe across \"territory design\", \"quota and capacity planning\", and \"pipeline forecasting\" [2] and across \"quotas\" and \"Xactly set up\" [3][7].",
+     "cites": [
+      2,
+      3,
+      7
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Which teams are the open revenue roles being filled for?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How much of the work in the \"RevOps Business Automation Manager (AI Workflows & GTM Systems)\" role is building and how much is planning?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Which systems hold the \"quotas\" and \"hierarchy data\" that the \"Sales Compensation Manager\" posting describes?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Whether these roles are new or backfills",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "How many people sit on the revenue team today",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Which systems the sales team uses day to day",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI noticed Twilio's public job board lists a \"RevOps Business Automation Manager (AI Workflows & GTM Systems)\" role posted in December. Another \"Sales Compensation Manager\" role went up in November.\n\nWhich team will those hires work with most closely?\n\n{sender_name}",
+     "cites": [
+      0,
+      1,
+      3
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.005352,
+ "ms": 31891
+}

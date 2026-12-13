@@ -1,0 +1,375 @@
+{
+ "account": "Netradyne",
+ "model": "claude-sonnet",
+ "label": "Claude Sonnet 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "e6fd1bc529fd2db7",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:19:12+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Netradyne had 31 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was San Diego, CA. The US held 23% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "se909eb6151",
+   "title": "Manager, Deal Desk – Pricing, Deal Strategy & Analytics",
+   "excerpt": "Manager, Deal Desk – Pricing, Deal Strategy & Analytics",
+   "posted": "2026-11-09",
+   "posting_id": "greenhouse:netradyne:4752939005",
+   "family": "salesops"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "s8d32e190a7",
+   "title": "Head of Sales - UK & Ireland",
+   "excerpt": "Own forecasting and pipeline management, ensuring accurate visibility of performance, opportunities and risks.",
+   "posted": "2026-09-08",
+   "posting_id": "greenhouse:netradyne:4731685005",
+   "family": "forecasting"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "sc17aac968e",
+   "title": "Head of Sales - UK & Ireland",
+   "excerpt": "Head of Sales - UK & Ireland",
+   "posted": "2026-09-08",
+   "posting_id": "greenhouse:netradyne:4731685005",
+   "family": "leadership"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s02a382eede",
+   "title": "Senior Security Analyst",
+   "excerpt": "Identity and SaaS security: non-human identities, OAuth abuse, Microsoft 365, Salesforce, NetSuite, Workday.",
+   "posted": "2026-12-09",
+   "posting_id": "greenhouse:netradyne:4762001005",
+   "family": "stack"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s5b120b9477",
+   "title": "Assistant Manager – Financial Reporting, Inventory and Intercompany Accounting",
+   "excerpt": "· Proficient in Microsoft Excel; hands-on with NetSuite (preferred).",
+   "posted": "2026-09-02",
+   "posting_id": "greenhouse:netradyne:4728633005",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s7fe4da3399",
+   "title": "Strategic Enterprise Sales Development Representative",
+   "excerpt": "· Maintain accurate account intelligence, stakeholder coverage, and next steps in Salesforce.",
+   "posted": "2026-11-06",
+   "posting_id": "greenhouse:netradyne:4751747005",
+   "family": "stack"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "sca20beed1c",
+   "title": "Customer Success Manager",
+   "excerpt": "Customer Success Manager",
+   "posted": "2026-11-12",
+   "posting_id": "greenhouse:netradyne:4749370005",
+   "family": "pace"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "s2746441780",
+   "title": "Emerging Enterprise Account Executive",
+   "excerpt": "Emerging Enterprise Account Executive",
+   "posted": "2026-11-06",
+   "posting_id": "greenhouse:netradyne:4751745005",
+   "family": "pace"
+  },
+  "9": {
+   "kind": "signal",
+   "sid": "sad5a3bf383",
+   "title": "Enterprise Customer Success Manager",
+   "excerpt": "Enterprise Customer Success Manager",
+   "posted": "2026-11-04",
+   "posting_id": "greenhouse:netradyne:4750354005",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Netradyne published a posting titled \\\"Manager, Deal Desk – Pricing, Deal Strategy & Analytics\\\" on 2026-11-09 [1].\"}, {\"text\": \"Its \\\"Head of Sales - UK & Ireland\\\" posting from 2026-09-08 includes the line \\\"Own forecasting and pipeline management, ensuring accurate visibility of performance, opportunities and risks\\\" [2].\"}, {\"text\": \"The \\\"Strategic Enterprise Sales Development Representative\\\" posting from 2026-11-06 asks the hire to \\\"Maintain accurate account intelligence, stakeholder coverage, and next steps in Salesforce\\\" [6].\"}], \"priority\": {\"text\": \"Netradyne's likely revenue priority is the work these postings describe as \\\"Deal Desk – Pricing, Deal Strategy & Analytics\\\", \\\"forecasting and pipeline management\\\", and keeping accurate \\\"account intelligence, stakeholder coverage, and next steps in Salesforce\\\" [1][2][6].\"}, \"questions\": [\"How does the \\\"Deal Desk\\\" work with sales on pricing and deal strategy today?\", \"What does \\\"forecasting and pipeline management\\\" look like for your sales team in the UK and Ireland?\", \"How do your sales development representatives keep Salesforce up to date?\"], \"unknowns\": [\"Who owns revenue operations and the CRM\", \"Current forecasting process and reporting tools\", \"Any planned CRM or reporting projects\", \"Budget and timing for outside help\"], \"first_touch\": {\"subject\": \"Deal desk and forecasting in your postings\", \"body\": \"Hi {first_name},\\n\\nI saw your November posting for a \\\"Manager, Deal Desk – Pricing, Deal Strategy & Analytics\\\". Your \\\"Head of Sales - UK & Ireland\\\" posting from September also asks that person to \\\"Own forecasting and pipeline management\\\".\\n\\nOur company sells revenue operations services like pipeline reporting and forecasting. Is forecasting a focus for your team right now?\\n\\n{sender_name}\", \"cites\": [1, 2]}}",
+   "meta": {
+    "ms": 18093,
+    "input_tokens": 2,
+    "output_tokens": 2600,
+    "cache_write_tokens": 7306,
+    "cache_read_tokens": 1545,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.0553825
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Netradyne published a posting titled \"Manager, Deal Desk – Pricing, Deal Strategy & Analytics\" on 2026-11-09 [1]."
+     },
+     {
+      "text": "Its \"Head of Sales - UK & Ireland\" posting from 2026-09-08 includes the line \"Own forecasting and pipeline management, ensuring accurate visibility of performance, opportunities and risks\" [2]."
+     },
+     {
+      "text": "The \"Strategic Enterprise Sales Development Representative\" posting from 2026-11-06 asks the hire to \"Maintain accurate account intelligence, stakeholder coverage, and next steps in Salesforce\" [6]."
+     }
+    ],
+    "priority": {
+     "text": "Netradyne's likely revenue priority is the work these postings describe as \"Deal Desk – Pricing, Deal Strategy & Analytics\", \"forecasting and pipeline management\", and keeping accurate \"account intelligence, stakeholder coverage, and next steps in Salesforce\" [1][2][6]."
+    },
+    "questions": [
+     "How does the \"Deal Desk\" work with sales on pricing and deal strategy today?",
+     "What does \"forecasting and pipeline management\" look like for your sales team in the UK and Ireland?",
+     "How do your sales development representatives keep Salesforce up to date?"
+    ],
+    "unknowns": [
+     "Who owns revenue operations and the CRM",
+     "Current forecasting process and reporting tools",
+     "Any planned CRM or reporting projects",
+     "Budget and timing for outside help"
+    ],
+    "first_touch": {
+     "subject": "Deal desk and forecasting in your postings",
+     "body": "Hi {first_name},\n\nI saw your November posting for a \"Manager, Deal Desk – Pricing, Deal Strategy & Analytics\". Your \"Head of Sales - UK & Ireland\" posting from September also asks that person to \"Own forecasting and pipeline management\".\n\nOur company sells revenue operations services like pipeline reporting and forecasting. Is forecasting a focus for your team right now?\n\n{sender_name}",
+     "cites": [
+      1,
+      2
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Netradyne published a posting titled \"Manager, Deal Desk – Pricing, Deal Strategy & Analytics\" on 2026-11-09 [1].",
+      "cites": [
+       1
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "Its \"Head of Sales - UK & Ireland\" posting from 2026-09-08 includes the line \"Own forecasting and pipeline management, ensuring accurate visibility of performance, opportunities and risks\" [2].",
+      "cites": [
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Strategic Enterprise Sales Development Representative\" posting from 2026-11-06 asks the hire to \"Maintain accurate account intelligence, stakeholder coverage, and next steps in Salesforce\" [6].",
+      "cites": [
+       6
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "Netradyne's likely revenue priority is the work these postings describe as \"Deal Desk – Pricing, Deal Strategy & Analytics\", \"forecasting and pipeline management\", and keeping accurate \"account intelligence, stakeholder coverage, and next steps in Salesforce\" [1][2][6].",
+      "cites": [
+       1,
+       2,
+       6
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How does the \"Deal Desk\" work with sales on pricing and deal strategy today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What does \"forecasting and pipeline management\" look like for your sales team in the UK and Ireland?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How do your sales development representatives keep Salesforce up to date?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Who owns revenue operations and the CRM",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Current forecasting process and reporting tools",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Any planned CRM or reporting projects",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Budget and timing for outside help",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw your November posting for a \"Manager, Deal Desk – Pricing, Deal Strategy & Analytics\". Your \"Head of Sales - UK & Ireland\" posting from September also asks that person to \"Own forecasting and pipeline management\".\n\nOur company sells revenue operations services like pipeline reporting and forecasting. Is forecasting a focus for your team right now?\n\n{sender_name}",
+      "cites": [
+       1,
+       2
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "Netradyne published a posting titled \"Manager, Deal Desk – Pricing, Deal Strategy & Analytics\" on 2026-11-09 [1]."
+    },
+    {
+     "text": "Its \"Head of Sales - UK & Ireland\" posting from 2026-09-08 includes the line \"Own forecasting and pipeline management, ensuring accurate visibility of performance, opportunities and risks\" [2]."
+    },
+    {
+     "text": "The \"Strategic Enterprise Sales Development Representative\" posting from 2026-11-06 asks the hire to \"Maintain accurate account intelligence, stakeholder coverage, and next steps in Salesforce\" [6]."
+    }
+   ],
+   "priority": {
+    "text": "Netradyne's likely revenue priority is the work these postings describe as \"Deal Desk – Pricing, Deal Strategy & Analytics\", \"forecasting and pipeline management\", and keeping accurate \"account intelligence, stakeholder coverage, and next steps in Salesforce\" [1][2][6]."
+   },
+   "questions": [
+    "How does the \"Deal Desk\" work with sales on pricing and deal strategy today?",
+    "What does \"forecasting and pipeline management\" look like for your sales team in the UK and Ireland?",
+    "How do your sales development representatives keep Salesforce up to date?"
+   ],
+   "unknowns": [
+    "Who owns revenue operations and the CRM",
+    "Current forecasting process and reporting tools",
+    "Any planned CRM or reporting projects",
+    "Budget and timing for outside help"
+   ],
+   "first_touch": {
+    "subject": "Deal desk and forecasting in your postings",
+    "body": "Hi {first_name},\n\nI saw your November posting for a \"Manager, Deal Desk – Pricing, Deal Strategy & Analytics\". Your \"Head of Sales - UK & Ireland\" posting from September also asks that person to \"Own forecasting and pipeline management\".\n\nOur company sells revenue operations services like pipeline reporting and forecasting. Is forecasting a focus for your team right now?\n\n{sender_name}",
+    "cites": [
+     1,
+     2
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "Netradyne published a posting titled \"Manager, Deal Desk – Pricing, Deal Strategy & Analytics\" on 2026-11-09 [1].",
+     "cites": [
+      1
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "Its \"Head of Sales - UK & Ireland\" posting from 2026-09-08 includes the line \"Own forecasting and pipeline management, ensuring accurate visibility of performance, opportunities and risks\" [2].",
+     "cites": [
+      2
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Strategic Enterprise Sales Development Representative\" posting from 2026-11-06 asks the hire to \"Maintain accurate account intelligence, stakeholder coverage, and next steps in Salesforce\" [6].",
+     "cites": [
+      6
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "Netradyne's likely revenue priority is the work these postings describe as \"Deal Desk – Pricing, Deal Strategy & Analytics\", \"forecasting and pipeline management\", and keeping accurate \"account intelligence, stakeholder coverage, and next steps in Salesforce\" [1][2][6].",
+     "cites": [
+      1,
+      2,
+      6
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How does the \"Deal Desk\" work with sales on pricing and deal strategy today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What does \"forecasting and pipeline management\" look like for your sales team in the UK and Ireland?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How do your sales development representatives keep Salesforce up to date?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Who owns revenue operations and the CRM",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Current forecasting process and reporting tools",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Any planned CRM or reporting projects",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Budget and timing for outside help",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI saw your November posting for a \"Manager, Deal Desk – Pricing, Deal Strategy & Analytics\". Your \"Head of Sales - UK & Ireland\" posting from September also asks that person to \"Own forecasting and pipeline management\".\n\nOur company sells revenue operations services like pipeline reporting and forecasting. Is forecasting a focus for your team right now?\n\n{sender_name}",
+     "cites": [
+      1,
+      2
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.055383,
+ "ms": 18093
+}

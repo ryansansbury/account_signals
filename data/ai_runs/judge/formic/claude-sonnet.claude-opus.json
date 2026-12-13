@@ -1,0 +1,61 @@
+{
+ "account": "Formic",
+ "split": "briefs",
+ "brief_model": "claude-sonnet",
+ "judge": "claude-opus",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "e6a38aeeef8349f1",
+ "input_hash": "fb7728b11f66178e",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Opus 5.5",
+ "recorded_at": "2026-12-13T17:38:59+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 4948,
+    "input_tokens": 2,
+    "output_tokens": 569,
+    "cache_write_tokens": 33658,
+    "cache_read_tokens": 803,
+    "model": "claude-opus-5-5",
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.2808126
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The Head of Sales posting is dated 2026-11-18, and the quoted phrase appears word for word in its full text."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The Automation Sales Manager posting is dated 2026-10-30, and the quoted requirement matches its full text exactly."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The GTM Engineer posting's source line gives the date 2026-07-27."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "An open Head of Sales role that owns targets, forecasting and CRM discipline fairly supports sales work as the likely priority, and the quote matches."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "November and October match the cited posting dates, and both quotes and the judgment framing match the full postings."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.280813,
+ "ms": 4948
+}

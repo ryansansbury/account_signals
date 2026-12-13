@@ -1,0 +1,84 @@
+{
+ "judges": [
+  "claude-opus",
+  "claude-sonnet"
+ ],
+ "route": "claude-haiku",
+ "by_model": {
+  "claude-haiku": {
+   "briefs": 25,
+   "judged_by_both": 25,
+   "both_hold": 10,
+   "one_holds": 11,
+   "neither_holds": 4
+  },
+  "claude-opus": {
+   "briefs": 25,
+   "judged_by_both": 25,
+   "both_hold": 18,
+   "one_holds": 6,
+   "neither_holds": 1
+  },
+  "claude-sonnet": {
+   "briefs": 25,
+   "judged_by_both": 25,
+   "both_hold": 23,
+   "one_holds": 2,
+   "neither_holds": 0
+  }
+ },
+ "by_judge": {
+  "claude-opus": {
+   "holds up": 70,
+   "overreaches": 3,
+   "wrong": 2
+  },
+  "claude-sonnet": {
+   "holds up": 51,
+   "overreaches": 21,
+   "wrong": 3
+  }
+ },
+ "agreement": {
+  "briefs": 75,
+  "agree": 56
+ },
+ "planted": {
+  "by_judge": {
+   "claude-opus": {
+    "caught": 11,
+    "of": 11
+   },
+   "claude-sonnet": {
+    "caught": 11,
+    "of": 11
+   }
+  },
+  "by_the_gate": {
+   "caught": 11,
+   "of": 11
+  },
+  "as_written_holds_up": {
+   "claude-opus": {
+    "holds up": 5,
+    "of": 6
+   },
+   "claude-sonnet": {
+    "holds up": 3,
+    "of": 6
+   }
+  }
+ },
+ "gate": {
+  "model": "claude-haiku",
+  "held": 10,
+  "of": 25,
+  "need": 23,
+  "complete": true,
+  "planted_caught": 11,
+  "planted_of": 11,
+  "planted_need": 10,
+  "trusted": true,
+  "passes": false
+ }
+}

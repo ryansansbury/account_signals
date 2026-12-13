@@ -1,0 +1,61 @@
+{
+ "account": "Divergent Technologies",
+ "split": "briefs",
+ "brief_model": "claude-sonnet",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "7b7ee902e5411479",
+ "input_hash": "a3a89db88c962501",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:38:40+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 5667,
+    "input_tokens": 2,
+    "output_tokens": 733,
+    "cache_write_tokens": 22300,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.0966142
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The title and the 2026-11-03 date match source [6]."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-08-07 date and the quoted phrase match the posting, which lists it as a preferred qualification."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-10-22 date and both quoted phrases match the posting's preferred qualification on lakehouse platforms."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "The hedged inference fairly reads a posting whose role drives bids and quotes to bring new business under contract."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "Both posting titles and their November and August dates match sources [6] and [2]."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.096614,
+ "ms": 5667
+}

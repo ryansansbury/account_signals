@@ -1,0 +1,355 @@
+{
+ "account": "Maven Clinic",
+ "model": "claude-sonnet",
+ "label": "Claude Sonnet 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "9cd13642d93e0151",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:15:34+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Maven Clinic had 33 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was New York, NY. The US held 100% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s0611887eb3",
+   "title": "Senior Revenue Operations Analyst",
+   "excerpt": "Senior Revenue Operations Analyst",
+   "posted": "2026-12-07",
+   "posting_id": "greenhouse:mavenclinic:8974297002",
+   "family": "revops"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "s61cb1f4dfe",
+   "title": "Director, GTM Operations & Architecture",
+   "excerpt": "Director, GTM Operations & Architecture",
+   "posted": "2026-11-05",
+   "posting_id": "greenhouse:mavenclinic:8932349002",
+   "family": "revops"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s0cef1473f6",
+   "title": "Senior Associate, Network Operations",
+   "excerpt": "Stellar organizational and analytical skill sets with high Excel/Google Sheets fluency.",
+   "posted": "2026-11-16",
+   "posting_id": "greenhouse:mavenclinic:8946493002",
+   "family": "stack"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s1074b18792",
+   "title": "Director, Marketing Operations",
+   "excerpt": "Dashboards: own the B2B analytics stack across CaliberMind, Looker, Data Studio, Salesforce, and GA4, and keep it accurate as definitions change.",
+   "posted": "2026-08-31",
+   "posting_id": "greenhouse:mavenclinic:8760173002",
+   "family": "stack"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s1baf9f5be3",
+   "title": "Strategic Finance Manager",
+   "excerpt": "Experience with Salesforce, Workday/Adaptive, and Looker preferred.",
+   "posted": "2026-11-04",
+   "posting_id": "greenhouse:mavenclinic:8930894002",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s968915550b",
+   "title": "Head of Partnerships",
+   "excerpt": "Head of Partnerships",
+   "posted": "2026-12-09",
+   "posting_id": "greenhouse:mavenclinic:8970573002",
+   "family": "pace"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "sec47419032",
+   "title": "Senior Influencer Marketing Manager",
+   "excerpt": "Senior Influencer Marketing Manager",
+   "posted": "2026-11-19",
+   "posting_id": "greenhouse:mavenclinic:8936990002",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Maven Clinic published a \\\"Senior Revenue Operations Analyst\\\" posting on 2026-12-07 [1].\"}, {\"text\": \"It also published a \\\"Director, GTM Operations & Architecture\\\" posting on 2026-11-05 [2].\"}, {\"text\": \"An earlier \\\"Director, Marketing Operations\\\" posting from 2026-08-31 says the role will \\\"own the B2B analytics stack across CaliberMind, Looker, Data Studio, Salesforce, and GA4\\\" [4].\"}], \"priority\": {\"text\": \"The likely priority is the revenue work named in the titles \\\"Senior Revenue Operations Analyst\\\" and \\\"Director, GTM Operations & Architecture\\\" [1][2].\"}, \"questions\": [\"What do you want the \\\"Senior Revenue Operations Analyst\\\" to take on first?\", \"How do you see the \\\"Director, GTM Operations & Architecture\\\" role shaping your go-to-market work?\", \"How does your team use Salesforce and your dashboards for reporting today?\"], \"unknowns\": [\"Duties of the two operations roles\", \"Whether these roles are still unfilled\", \"Interest in outside help\", \"Who owns forecasting and territory planning\"], \"first_touch\": {\"subject\": \"Your revenue operations posting\", \"body\": \"Hi {first_name},\\n\\nI saw that Maven Clinic posted a \\\"Senior Revenue Operations Analyst\\\" role in December. I also noticed the \\\"Director, GTM Operations & Architecture\\\" posting from November.\\n\\nWhat would you most like these roles to take on first?\\n\\n{sender_name}\", \"cites\": [1, 2]}}",
+   "meta": {
+    "ms": 13081,
+    "input_tokens": 2,
+    "output_tokens": 1868,
+    "cache_write_tokens": 7137,
+    "cache_read_tokens": 1545,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.0473865
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Maven Clinic published a \"Senior Revenue Operations Analyst\" posting on 2026-12-07 [1]."
+     },
+     {
+      "text": "It also published a \"Director, GTM Operations & Architecture\" posting on 2026-11-05 [2]."
+     },
+     {
+      "text": "An earlier \"Director, Marketing Operations\" posting from 2026-08-31 says the role will \"own the B2B analytics stack across CaliberMind, Looker, Data Studio, Salesforce, and GA4\" [4]."
+     }
+    ],
+    "priority": {
+     "text": "The likely priority is the revenue work named in the titles \"Senior Revenue Operations Analyst\" and \"Director, GTM Operations & Architecture\" [1][2]."
+    },
+    "questions": [
+     "What do you want the \"Senior Revenue Operations Analyst\" to take on first?",
+     "How do you see the \"Director, GTM Operations & Architecture\" role shaping your go-to-market work?",
+     "How does your team use Salesforce and your dashboards for reporting today?"
+    ],
+    "unknowns": [
+     "Duties of the two operations roles",
+     "Whether these roles are still unfilled",
+     "Interest in outside help",
+     "Who owns forecasting and territory planning"
+    ],
+    "first_touch": {
+     "subject": "Your revenue operations posting",
+     "body": "Hi {first_name},\n\nI saw that Maven Clinic posted a \"Senior Revenue Operations Analyst\" role in December. I also noticed the \"Director, GTM Operations & Architecture\" posting from November.\n\nWhat would you most like these roles to take on first?\n\n{sender_name}",
+     "cites": [
+      1,
+      2
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Maven Clinic published a \"Senior Revenue Operations Analyst\" posting on 2026-12-07 [1].",
+      "cites": [
+       1
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "It also published a \"Director, GTM Operations & Architecture\" posting on 2026-11-05 [2].",
+      "cites": [
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "An earlier \"Director, Marketing Operations\" posting from 2026-08-31 says the role will \"own the B2B analytics stack across CaliberMind, Looker, Data Studio, Salesforce, and GA4\" [4].",
+      "cites": [
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The likely priority is the revenue work named in the titles \"Senior Revenue Operations Analyst\" and \"Director, GTM Operations & Architecture\" [1][2].",
+      "cites": [
+       1,
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What do you want the \"Senior Revenue Operations Analyst\" to take on first?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How do you see the \"Director, GTM Operations & Architecture\" role shaping your go-to-market work?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How does your team use Salesforce and your dashboards for reporting today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Duties of the two operations roles",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether these roles are still unfilled",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Interest in outside help",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Who owns forecasting and territory planning",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw that Maven Clinic posted a \"Senior Revenue Operations Analyst\" role in December. I also noticed the \"Director, GTM Operations & Architecture\" posting from November.\n\nWhat would you most like these roles to take on first?\n\n{sender_name}",
+      "cites": [
+       1,
+       2
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "Maven Clinic published a \"Senior Revenue Operations Analyst\" posting on 2026-12-07 [1]."
+    },
+    {
+     "text": "It also published a \"Director, GTM Operations & Architecture\" posting on 2026-11-05 [2]."
+    },
+    {
+     "text": "An earlier \"Director, Marketing Operations\" posting from 2026-08-31 says the role will \"own the B2B analytics stack across CaliberMind, Looker, Data Studio, Salesforce, and GA4\" [4]."
+    }
+   ],
+   "priority": {
+    "text": "The likely priority is the revenue work named in the titles \"Senior Revenue Operations Analyst\" and \"Director, GTM Operations & Architecture\" [1][2]."
+   },
+   "questions": [
+    "What do you want the \"Senior Revenue Operations Analyst\" to take on first?",
+    "How do you see the \"Director, GTM Operations & Architecture\" role shaping your go-to-market work?",
+    "How does your team use Salesforce and your dashboards for reporting today?"
+   ],
+   "unknowns": [
+    "Duties of the two operations roles",
+    "Whether these roles are still unfilled",
+    "Interest in outside help",
+    "Who owns forecasting and territory planning"
+   ],
+   "first_touch": {
+    "subject": "Your revenue operations posting",
+    "body": "Hi {first_name},\n\nI saw that Maven Clinic posted a \"Senior Revenue Operations Analyst\" role in December. I also noticed the \"Director, GTM Operations & Architecture\" posting from November.\n\nWhat would you most like these roles to take on first?\n\n{sender_name}",
+    "cites": [
+     1,
+     2
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "Maven Clinic published a \"Senior Revenue Operations Analyst\" posting on 2026-12-07 [1].",
+     "cites": [
+      1
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "It also published a \"Director, GTM Operations & Architecture\" posting on 2026-11-05 [2].",
+     "cites": [
+      2
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "An earlier \"Director, Marketing Operations\" posting from 2026-08-31 says the role will \"own the B2B analytics stack across CaliberMind, Looker, Data Studio, Salesforce, and GA4\" [4].",
+     "cites": [
+      4
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The likely priority is the revenue work named in the titles \"Senior Revenue Operations Analyst\" and \"Director, GTM Operations & Architecture\" [1][2].",
+     "cites": [
+      1,
+      2
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What do you want the \"Senior Revenue Operations Analyst\" to take on first?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How do you see the \"Director, GTM Operations & Architecture\" role shaping your go-to-market work?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How does your team use Salesforce and your dashboards for reporting today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Duties of the two operations roles",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Whether these roles are still unfilled",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Interest in outside help",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Who owns forecasting and territory planning",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI saw that Maven Clinic posted a \"Senior Revenue Operations Analyst\" role in December. I also noticed the \"Director, GTM Operations & Architecture\" posting from November.\n\nWhat would you most like these roles to take on first?\n\n{sender_name}",
+     "cites": [
+      1,
+      2
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.047386,
+ "ms": 13081
+}

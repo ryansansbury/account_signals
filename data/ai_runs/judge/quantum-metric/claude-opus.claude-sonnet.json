@@ -1,0 +1,61 @@
+{
+ "account": "Quantum Metric",
+ "split": "briefs",
+ "brief_model": "claude-opus",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "f1bdb5384362f74d",
+ "input_hash": "7d8eece284569ffc",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:41:23+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 6107,
+    "input_tokens": 2,
+    "output_tokens": 872,
+    "cache_write_tokens": 17784,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.0799402
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The three titles match sources [1], [2] and [5], and their dates of 2026-11-09, 2026-08-06 and 2026-11-02 fall within the stated range."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "Both cited postings contain the quoted wording about full life-cycle sales within a greenfield territory."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-12-02 date and both quoted requirements match the cited postings."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "The priority is stated as likely and fairly follows from the two greenfield sales postings, and the Salesforce quote matches source [3]."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The greenfield quote, the November UK posting, the December posting and its Salesforce requirement all match sources [1] to [3]."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.07994,
+ "ms": 6107
+}

@@ -1,0 +1,364 @@
+{
+ "account": "Mainspring Energy",
+ "model": "claude-haiku",
+ "label": "Claude Haiku 5.5",
+ "split": "dev",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "43093d9da9fa136a",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:00:00+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Mainspring Energy had 119 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was Menlo Park, CA. The US held 95% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "sb620cefa04",
+   "title": "Director of Cost Accounting",
+   "excerpt": "As demand for our Linear Generators accelerates, we are expanding manufacturing capacity, introducing new products, and bringing the production of key components in-house.",
+   "posted": "2026-12-07",
+   "posting_id": "lever:mainspringenergy:bbe9e515-61fd-4f9b-b0f3-d45521b1be5e",
+   "family": "territory"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "se3acf60546",
+   "title": "Fleet Operations & Analytics Engineer",
+   "excerpt": "Fleet Operations & Analytics Engineer",
+   "posted": "2026-10-06",
+   "posting_id": "lever:mainspringenergy:5b7ff74e-c82a-4ec1-b52f-7d7a27edb672",
+   "family": "analytics"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s98d7c22ec4",
+   "title": "Senior Fleet Operations & Analytics Engineer",
+   "excerpt": "Senior Fleet Operations & Analytics Engineer",
+   "posted": "2026-06-17",
+   "posting_id": "lever:mainspringenergy:4ab4270a-2869-42f6-ac65-530f4a90e231",
+   "family": "analytics"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s910cfeb297",
+   "title": "Director of Cost Accounting",
+   "excerpt": "Lead the design and implementation of our NetSuite inventory subledger, partnering with IT and Operations to integrate manufacturing systems and ensure accurate, timely inventory and cost transactions.",
+   "posted": "2026-12-07",
+   "posting_id": "lever:mainspringenergy:bbe9e515-61fd-4f9b-b0f3-d45521b1be5e",
+   "family": "stack"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s5178bdc48c",
+   "title": "Systems Training & Enablement Lead",
+   "excerpt": "Familiarity with tools such as Jira, Confluence, Google Workspace, or similar platforms.",
+   "posted": "2026-11-14",
+   "posting_id": "lever:mainspringenergy:9db85a10-d439-4b0b-aca7-78881f3395b8",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s8f1c823b69",
+   "title": "Systems Training & Enablement Lead",
+   "excerpt": "Experience with enterprise platforms such as Salesforce, ERP, PLM, HRIS, CRM, field service, finance, or other business-critical applications.",
+   "posted": "2026-11-14",
+   "posting_id": "lever:mainspringenergy:9db85a10-d439-4b0b-aca7-78881f3395b8",
+   "family": "stack"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "sf6b7176048",
+   "title": "Sales Development Representative",
+   "excerpt": "Sales Development Representative",
+   "posted": "2026-12-07",
+   "posting_id": "lever:mainspringenergy:1d05ab0c-84f2-472e-a7cd-afb56a7fa04f",
+   "family": "pace"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "s5b106b4c5c",
+   "title": "Product Pricing & Commercial Strategic Lead",
+   "excerpt": "Product Pricing & Commercial Strategic Lead",
+   "posted": "2026-12-04",
+   "posting_id": "lever:mainspringenergy:1189e43a-b76a-4362-b70b-657746fa224a",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Mainspring Energy had 119 open roles on its job board on 2026-12-13 [0].\"}, {\"text\": \"Four postings were created in the last 30 days, and they are \\\"Director of Cost Accounting\\\", \\\"Systems Training & Enablement Lead\\\", \\\"Sales Development Representative\\\", and \\\"Product Pricing & Commercial Strategic Lead\\\" [1][5][7][8].\"}, {\"text\": \"The \\\"Director of Cost Accounting\\\" posting says the company is \\\"expanding manufacturing capacity\\\" [1].\"}], \"priority\": {\"text\": \"The likely priority is the sales and pricing work that the \\\"Sales Development Representative\\\" and \\\"Product Pricing & Commercial Strategic Lead\\\" postings point to [7][8].\"}, \"questions\": [\"How many sales development roles are planned for the next year?\", \"Who owns pricing decisions across the commercial team today?\", \"How does the cost accounting team plan to track inventory and cost as production grows?\"], \"unknowns\": [\"Current sales tools and CRM setup\", \"Team size and reporting lines\", \"Whether these roles are already filled\"], \"first_touch\": {\"subject\": \"Sales and pricing hiring at Mainspring Energy\", \"body\": \"Hi {first_name},\\n\\nI was looking at the open roles on your job board. The \\\"Sales Development Representative\\\" and \\\"Product Pricing & Commercial Strategic Lead\\\" postings went up in December, and a \\\"Systems Training & Enablement Lead\\\" posting went up in November. The \\\"Director of Cost Accounting\\\" role also went up in December, and its posting mentions \\\"expanding manufacturing capacity.\\\"\\n\\nIs the sales team growing alongside these roles?\\n\\n{sender_name}\", \"cites\": [1, 5, 7, 8]}}",
+   "meta": {
+    "ms": 33835,
+    "input_tokens": 2,
+    "output_tokens": 8052,
+    "cache_write_tokens": 7321,
+    "cache_read_tokens": 1546,
+    "model": "claude-haiku-5-5",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.00550586
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Mainspring Energy had 119 open roles on its job board on 2026-12-13 [0]."
+     },
+     {
+      "text": "Four postings were created in the last 30 days, and they are \"Director of Cost Accounting\", \"Systems Training & Enablement Lead\", \"Sales Development Representative\", and \"Product Pricing & Commercial Strategic Lead\" [1][5][7][8]."
+     },
+     {
+      "text": "The \"Director of Cost Accounting\" posting says the company is \"expanding manufacturing capacity\" [1]."
+     }
+    ],
+    "priority": {
+     "text": "The likely priority is the sales and pricing work that the \"Sales Development Representative\" and \"Product Pricing & Commercial Strategic Lead\" postings point to [7][8]."
+    },
+    "questions": [
+     "How many sales development roles are planned for the next year?",
+     "Who owns pricing decisions across the commercial team today?",
+     "How does the cost accounting team plan to track inventory and cost as production grows?"
+    ],
+    "unknowns": [
+     "Current sales tools and CRM setup",
+     "Team size and reporting lines",
+     "Whether these roles are already filled"
+    ],
+    "first_touch": {
+     "subject": "Sales and pricing hiring at Mainspring Energy",
+     "body": "Hi {first_name},\n\nI was looking at the open roles on your job board. The \"Sales Development Representative\" and \"Product Pricing & Commercial Strategic Lead\" postings went up in December, and a \"Systems Training & Enablement Lead\" posting went up in November. The \"Director of Cost Accounting\" role also went up in December, and its posting mentions \"expanding manufacturing capacity.\"\n\nIs the sales team growing alongside these roles?\n\n{sender_name}",
+     "cites": [
+      1,
+      5,
+      7,
+      8
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Mainspring Energy had 119 open roles on its job board on 2026-12-13 [0].",
+      "cites": [
+       0
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "Four postings were created in the last 30 days, and they are \"Director of Cost Accounting\", \"Systems Training & Enablement Lead\", \"Sales Development Representative\", and \"Product Pricing & Commercial Strategic Lead\" [1][5][7][8].",
+      "cites": [
+       1,
+       5,
+       7,
+       8
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Director of Cost Accounting\" posting says the company is \"expanding manufacturing capacity\" [1].",
+      "cites": [
+       1
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The likely priority is the sales and pricing work that the \"Sales Development Representative\" and \"Product Pricing & Commercial Strategic Lead\" postings point to [7][8].",
+      "cites": [
+       7,
+       8
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How many sales development roles are planned for the next year?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Who owns pricing decisions across the commercial team today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How does the cost accounting team plan to track inventory and cost as production grows?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Current sales tools and CRM setup",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Team size and reporting lines",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether these roles are already filled",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI was looking at the open roles on your job board. The \"Sales Development Representative\" and \"Product Pricing & Commercial Strategic Lead\" postings went up in December, and a \"Systems Training & Enablement Lead\" posting went up in November. The \"Director of Cost Accounting\" role also went up in December, and its posting mentions \"expanding manufacturing capacity.\"\n\nIs the sales team growing alongside these roles?\n\n{sender_name}",
+      "cites": [
+       1,
+       5,
+       7,
+       8
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "Mainspring Energy had 119 open roles on its job board on 2026-12-13 [0]."
+    },
+    {
+     "text": "Four postings were created in the last 30 days, and they are \"Director of Cost Accounting\", \"Systems Training & Enablement Lead\", \"Sales Development Representative\", and \"Product Pricing & Commercial Strategic Lead\" [1][5][7][8]."
+    },
+    {
+     "text": "The \"Director of Cost Accounting\" posting says the company is \"expanding manufacturing capacity\" [1]."
+    }
+   ],
+   "priority": {
+    "text": "The likely priority is the sales and pricing work that the \"Sales Development Representative\" and \"Product Pricing & Commercial Strategic Lead\" postings point to [7][8]."
+   },
+   "questions": [
+    "How many sales development roles are planned for the next year?",
+    "Who owns pricing decisions across the commercial team today?",
+    "How does the cost accounting team plan to track inventory and cost as production grows?"
+   ],
+   "unknowns": [
+    "Current sales tools and CRM setup",
+    "Team size and reporting lines",
+    "Whether these roles are already filled"
+   ],
+   "first_touch": {
+    "subject": "Sales and pricing hiring at Mainspring Energy",
+    "body": "Hi {first_name},\n\nI was looking at the open roles on your job board. The \"Sales Development Representative\" and \"Product Pricing & Commercial Strategic Lead\" postings went up in December, and a \"Systems Training & Enablement Lead\" posting went up in November. The \"Director of Cost Accounting\" role also went up in December, and its posting mentions \"expanding manufacturing capacity.\"\n\nIs the sales team growing alongside these roles?\n\n{sender_name}",
+    "cites": [
+     1,
+     5,
+     7,
+     8
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "Mainspring Energy had 119 open roles on its job board on 2026-12-13 [0].",
+     "cites": [
+      0
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "Four postings were created in the last 30 days, and they are \"Director of Cost Accounting\", \"Systems Training & Enablement Lead\", \"Sales Development Representative\", and \"Product Pricing & Commercial Strategic Lead\" [1][5][7][8].",
+     "cites": [
+      1,
+      5,
+      7,
+      8
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Director of Cost Accounting\" posting says the company is \"expanding manufacturing capacity\" [1].",
+     "cites": [
+      1
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The likely priority is the sales and pricing work that the \"Sales Development Representative\" and \"Product Pricing & Commercial Strategic Lead\" postings point to [7][8].",
+     "cites": [
+      7,
+      8
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How many sales development roles are planned for the next year?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Who owns pricing decisions across the commercial team today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How does the cost accounting team plan to track inventory and cost as production grows?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Current sales tools and CRM setup",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Team size and reporting lines",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Whether these roles are already filled",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI was looking at the open roles on your job board. The \"Sales Development Representative\" and \"Product Pricing & Commercial Strategic Lead\" postings went up in December, and a \"Systems Training & Enablement Lead\" posting went up in November. The \"Director of Cost Accounting\" role also went up in December, and its posting mentions \"expanding manufacturing capacity.\"\n\nIs the sales team growing alongside these roles?\n\n{sender_name}",
+     "cites": [
+      1,
+      5,
+      7,
+      8
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.005506,
+ "ms": 33835
+}

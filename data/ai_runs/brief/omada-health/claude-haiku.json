@@ -1,0 +1,367 @@
+{
+ "account": "Omada Health",
+ "model": "claude-haiku",
+ "label": "Claude Haiku 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "b18b48cf6baad15d",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:32:22+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Omada Health had 27 open roles on its public job board on 2026-12-13. The US held 100% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s0ff4d9c534",
+   "title": "Director of Engineering, Eligibility & Revenue Systems",
+   "excerpt": "Director of Engineering, Eligibility & Revenue Systems",
+   "posted": "2026-11-11",
+   "posting_id": "greenhouse:omadahealth:8355741",
+   "family": "revops"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "sc8792b6a97",
+   "title": "Senior Manager, Revenue Operations",
+   "excerpt": "Senior Manager, Revenue Operations",
+   "posted": "2026-08-25",
+   "posting_id": "greenhouse:omadahealth:8114215",
+   "family": "revops"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s843196aaad",
+   "title": "Chief Revenue Officer",
+   "excerpt": "Chief Revenue Officer",
+   "posted": "2026-04-17",
+   "posting_id": "greenhouse:omadahealth:7816243",
+   "family": "leadership"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "sf0ff2af420",
+   "title": "Consultant Relations, Business Development Rep (BDR)",
+   "excerpt": "Proficiency with Salesforce (or comparable CRM), Google Workspace/Microsoft Office, and sales-engagement tools.",
+   "posted": "2026-11-24",
+   "posting_id": "greenhouse:omadahealth:8397950",
+   "family": "stack"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s2b3eed5774",
+   "title": "Associate Product Manager, Data Governance",
+   "excerpt": "Familiarity with semantic or metrics layers, data catalogs and cloud data platforms (such as Databricks, dbt or OpenMetadata) .",
+   "posted": "2026-11-24",
+   "posting_id": "greenhouse:omadahealth:8259191",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s518707a6e3",
+   "title": "Senior Engineering Manager, Data Engineering",
+   "excerpt": "Recent hands-on experience with modern data technologies such as Databricks, Spark, Airflow, Redshift, Python, SQL, Graph DB and AWS.",
+   "posted": "2026-12-10",
+   "posting_id": "greenhouse:omadahealth:8464626",
+   "family": "stack"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "s28df77a067",
+   "title": "Director, Legal - Customer Contracting & Business Development",
+   "excerpt": "Director, Legal - Customer Contracting & Business Development",
+   "posted": "2026-12-02",
+   "posting_id": "greenhouse:omadahealth:8396279",
+   "family": "pace"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "s752107f092",
+   "title": "Head of Medicare Advantage Sales",
+   "excerpt": "Head of Medicare Advantage Sales",
+   "posted": "2026-11-23",
+   "posting_id": "greenhouse:omadahealth:8397944",
+   "family": "pace"
+  },
+  "9": {
+   "kind": "signal",
+   "sid": "s04cacc5f96",
+   "title": "Regional Vice President, GLP-1 Sales",
+   "excerpt": "Regional Vice President, GLP-1 Sales",
+   "posted": "2026-11-18",
+   "posting_id": "greenhouse:omadahealth:8383833",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"The board listed 27 open roles on 2026-12-13 [0].\"}, {\"text\": \"The US held 100% of the roles that named a place [0].\"}, {\"text\": \"The postings titled \\\"Director of Engineering, Eligibility & Revenue Systems\\\" and \\\"Senior Manager, Revenue Operations\\\" went up on 2026-11-11 and 2026-08-25 [1][2].\"}], \"priority\": {\"text\": \"The likely priority is revenue work, and the cited postings describe it through \\\"Revenue Systems\\\" and \\\"Revenue Operations\\\" roles [1][2] and \\\"Proficiency with Salesforce (or comparable CRM)\\\" [4].\"}, \"questions\": [\"Which sales role are you filling first?\", \"Is Salesforce the CRM your team uses day to day?\", \"Who leads the work behind the role posted in August?\"], \"unknowns\": [\"Whether any of the 27 open roles are already filled\", \"Which CRM the team uses day to day\", \"How the data roles relate to the revenue and sales roles\"], \"first_touch\": {\"subject\": \"Revenue and sales roles on your job board\", \"body\": \"Hi {first_name},\\n\\nI saw a few revenue and sales roles on the Omada Health job board. The \\\"Senior Manager, Revenue Operations\\\" role went up in August. The \\\"Head of Medicare Advantage Sales\\\" and \\\"Regional Vice President, GLP-1 Sales\\\" roles went up in November.\\n\\nWhich of these are you filling first?\\n\\n{sender_name}\", \"cites\": [2, 8, 9]}}",
+   "meta": {
+    "ms": 37241,
+    "input_tokens": 2,
+    "output_tokens": 8911,
+    "cache_write_tokens": 7290,
+    "cache_read_tokens": 1546,
+    "model": "claude-haiku-5-5",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.00592916
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "The board listed 27 open roles on 2026-12-13 [0]."
+     },
+     {
+      "text": "The US held 100% of the roles that named a place [0]."
+     },
+     {
+      "text": "The postings titled \"Director of Engineering, Eligibility & Revenue Systems\" and \"Senior Manager, Revenue Operations\" went up on 2026-11-11 and 2026-08-25 [1][2]."
+     }
+    ],
+    "priority": {
+     "text": "The likely priority is revenue work, and the cited postings describe it through \"Revenue Systems\" and \"Revenue Operations\" roles [1][2] and \"Proficiency with Salesforce (or comparable CRM)\" [4]."
+    },
+    "questions": [
+     "Which sales role are you filling first?",
+     "Is Salesforce the CRM your team uses day to day?",
+     "Who leads the work behind the role posted in August?"
+    ],
+    "unknowns": [
+     "Whether any of the 27 open roles are already filled",
+     "Which CRM the team uses day to day",
+     "How the data roles relate to the revenue and sales roles"
+    ],
+    "first_touch": {
+     "subject": "Revenue and sales roles on your job board",
+     "body": "Hi {first_name},\n\nI saw a few revenue and sales roles on the Omada Health job board. The \"Senior Manager, Revenue Operations\" role went up in August. The \"Head of Medicare Advantage Sales\" and \"Regional Vice President, GLP-1 Sales\" roles went up in November.\n\nWhich of these are you filling first?\n\n{sender_name}",
+     "cites": [
+      2,
+      8,
+      9
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "The board listed 27 open roles on 2026-12-13 [0].",
+      "cites": [
+       0
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The US held 100% of the roles that named a place [0].",
+      "cites": [
+       0
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The postings titled \"Director of Engineering, Eligibility & Revenue Systems\" and \"Senior Manager, Revenue Operations\" went up on 2026-11-11 and 2026-08-25 [1][2].",
+      "cites": [
+       1,
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The likely priority is revenue work, and the cited postings describe it through \"Revenue Systems\" and \"Revenue Operations\" roles [1][2] and \"Proficiency with Salesforce (or comparable CRM)\" [4].",
+      "cites": [
+       1,
+       2,
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Which sales role are you filling first?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Is Salesforce the CRM your team uses day to day?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Who leads the work behind the role posted in August?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether any of the 27 open roles are already filled",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Which CRM the team uses day to day",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "How the data roles relate to the revenue and sales roles",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw a few revenue and sales roles on the Omada Health job board. The \"Senior Manager, Revenue Operations\" role went up in August. The \"Head of Medicare Advantage Sales\" and \"Regional Vice President, GLP-1 Sales\" roles went up in November.\n\nWhich of these are you filling first?\n\n{sender_name}",
+      "cites": [
+       2,
+       8,
+       9
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "The board listed 27 open roles on 2026-12-13 [0]."
+    },
+    {
+     "text": "The US held 100% of the roles that named a place [0]."
+    },
+    {
+     "text": "The postings titled \"Director of Engineering, Eligibility & Revenue Systems\" and \"Senior Manager, Revenue Operations\" went up on 2026-11-11 and 2026-08-25 [1][2]."
+    }
+   ],
+   "priority": {
+    "text": "The likely priority is revenue work, and the cited postings describe it through \"Revenue Systems\" and \"Revenue Operations\" roles [1][2] and \"Proficiency with Salesforce (or comparable CRM)\" [4]."
+   },
+   "questions": [
+    "Which sales role are you filling first?",
+    "Is Salesforce the CRM your team uses day to day?",
+    "Who leads the work behind the role posted in August?"
+   ],
+   "unknowns": [
+    "Whether any of the 27 open roles are already filled",
+    "Which CRM the team uses day to day",
+    "How the data roles relate to the revenue and sales roles"
+   ],
+   "first_touch": {
+    "subject": "Revenue and sales roles on your job board",
+    "body": "Hi {first_name},\n\nI saw a few revenue and sales roles on the Omada Health job board. The \"Senior Manager, Revenue Operations\" role went up in August. The \"Head of Medicare Advantage Sales\" and \"Regional Vice President, GLP-1 Sales\" roles went up in November.\n\nWhich of these are you filling first?\n\n{sender_name}",
+    "cites": [
+     2,
+     8,
+     9
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "The board listed 27 open roles on 2026-12-13 [0].",
+     "cites": [
+      0
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The US held 100% of the roles that named a place [0].",
+     "cites": [
+      0
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The postings titled \"Director of Engineering, Eligibility & Revenue Systems\" and \"Senior Manager, Revenue Operations\" went up on 2026-11-11 and 2026-08-25 [1][2].",
+     "cites": [
+      1,
+      2
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The likely priority is revenue work, and the cited postings describe it through \"Revenue Systems\" and \"Revenue Operations\" roles [1][2] and \"Proficiency with Salesforce (or comparable CRM)\" [4].",
+     "cites": [
+      1,
+      2,
+      4
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Which sales role are you filling first?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Is Salesforce the CRM your team uses day to day?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Who leads the work behind the role posted in August?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Whether any of the 27 open roles are already filled",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Which CRM the team uses day to day",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "How the data roles relate to the revenue and sales roles",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI saw a few revenue and sales roles on the Omada Health job board. The \"Senior Manager, Revenue Operations\" role went up in August. The \"Head of Medicare Advantage Sales\" and \"Regional Vice President, GLP-1 Sales\" roles went up in November.\n\nWhich of these are you filling first?\n\n{sender_name}",
+     "cites": [
+      2,
+      8,
+      9
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.005929,
+ "ms": 37241
+}

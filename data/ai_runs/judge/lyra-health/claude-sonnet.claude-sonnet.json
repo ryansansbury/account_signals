@@ -1,0 +1,61 @@
+{
+ "account": "Lyra Health",
+ "split": "briefs",
+ "brief_model": "claude-sonnet",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "4d06ef79e8ce8d23",
+ "input_hash": "a25e8250504202e2",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:39:43+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 6369,
+    "input_tokens": 2,
+    "output_tokens": 954,
+    "cache_write_tokens": 21057,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.0938522
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-11-13 date and the quoted sentence match the posting behind [1][2]."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-11-21 date and the quoted requirement match the posting behind [5]."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The posting behind [3] has the stated title and date and lists familiarity with tools including Salesforce and Outreach among its preferred qualifications."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "Both quoted phrases appear in the cited postings, and reading Salesforce pipeline tracking and forecasting as a likely priority is a fair inference."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The titles, November dates, quoted phrases and description of the Systems team work match the cited postings."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.093852,
+ "ms": 6369
+}

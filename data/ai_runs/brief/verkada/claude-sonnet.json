@@ -1,0 +1,393 @@
+{
+ "account": "Verkada",
+ "model": "claude-sonnet",
+ "label": "Claude Sonnet 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "d4974acca30cfa1d",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:15:21+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Verkada had 336 open roles on its public job board on 2026-12-13. The US held 12% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s1d72d74c43",
+   "title": "Enterprise Account Executive (Toronto)",
+   "excerpt": "Penetrate new, untapped markets with greenfield accounts .",
+   "posted": "2026-12-04",
+   "posting_id": "greenhouse:verkada:5315156007",
+   "family": "territory"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "sb4a465684e",
+   "title": "Sales Data Associate",
+   "excerpt": "Sales Data Associate",
+   "posted": "2026-12-01",
+   "posting_id": "greenhouse:verkada:5313274007",
+   "family": "analytics"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s5f9195fd42",
+   "title": "Sales Strategy and Operations | Channel Programs Specialist",
+   "excerpt": "Sales Strategy and Operations | Channel Programs Specialist",
+   "posted": "2026-11-10",
+   "posting_id": "greenhouse:verkada:5291267007",
+   "family": "salesops"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s6d9c66e5cf",
+   "title": "Regional Sales Director (Southern California - Education)",
+   "excerpt": "Market Penetration: Guide representatives in identifying and securing new opportunities in greenfield markets, ensuring the achievement of quarterly quotas with 1-3 qualified net-new logos per quarter.",
+   "posted": "2026-11-24",
+   "posting_id": "greenhouse:verkada:5299023007",
+   "family": "territory"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s4bd992a4b8",
+   "title": "MBA Full-Time Hire - Sales Strategy & Operations",
+   "excerpt": "MBA Full-Time Hire - Sales Strategy & Operations",
+   "posted": "2026-10-28",
+   "posting_id": "greenhouse:verkada:5275057007",
+   "family": "salesops"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s1384223597",
+   "title": "Field Marketing Manager, Colombia",
+   "excerpt": "Salesforce.com and Marketo/Hubspot experience strongly preferred.",
+   "posted": "2026-12-09",
+   "posting_id": "greenhouse:verkada:5291597007",
+   "family": "stack"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "s1e311f51bb",
+   "title": "Channel Development Manager, [name removed] - East",
+   "excerpt": "Proficiency with Salesforce and standard business productivity tools.",
+   "posted": "2026-12-01",
+   "posting_id": "greenhouse:verkada:5294459007",
+   "family": "stack"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "s3a767614f5",
+   "title": "Channel Sales Manager - Osaka, Japan",
+   "excerpt": "Proficiency in Salesforce, Excel, and business intelligence tools.",
+   "posted": "2026-12-03",
+   "posting_id": "greenhouse:verkada:5118329007",
+   "family": "stack"
+  },
+  "9": {
+   "kind": "signal",
+   "sid": "s327cf5b516",
+   "title": "Enterprise Account Executive (Rio Grande Valley - LED)",
+   "excerpt": "Enterprise Account Executive (Rio Grande Valley - LED)",
+   "posted": "2026-12-11",
+   "posting_id": "greenhouse:verkada:5309868007",
+   "family": "pace"
+  },
+  "10": {
+   "kind": "signal",
+   "sid": "s8e479be053",
+   "title": "Regional Field Marketing Manager, Central",
+   "excerpt": "Regional Field Marketing Manager, Central",
+   "posted": "2026-12-09",
+   "posting_id": "greenhouse:verkada:5315245007",
+   "family": "pace"
+  },
+  "11": {
+   "kind": "signal",
+   "sid": "s89b23125cd",
+   "title": "Customer Success Manager – Federal Executive Protection and Residential Security",
+   "excerpt": "Customer Success Manager – Federal Executive Protection and Residential Security",
+   "posted": "2026-12-04",
+   "posting_id": "greenhouse:verkada:5317243007",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"A \\\"Regional Sales Director (Southern California - Education)\\\" posting dated 2026-11-24 describes guiding representatives in \\\"identifying and securing new opportunities in greenfield markets\\\" and meeting \\\"quarterly quotas\\\" [4].\"}, {\"text\": \"An \\\"Enterprise Account Executive (Toronto)\\\" posting dated 2026-12-04 says \\\"Penetrate new, untapped markets with greenfield accounts\\\" [1].\"}, {\"text\": \"Verkada also has a \\\"Sales Data Associate\\\" posting dated 2026-12-01 and a \\\"Sales Strategy and Operations | Channel Programs Specialist\\\" posting dated 2026-11-10 [2][3].\"}], \"priority\": {\"text\": \"Verkada's likely priority is selling into new markets through work its postings describe as \\\"Penetrate new, untapped markets with greenfield accounts\\\" and \\\"identifying and securing new opportunities in greenfield markets\\\" [1][4].\"}, \"questions\": [\"How are territories in greenfield markets planned and assigned today?\", \"How are quarterly quotas set and tracked for your representatives?\", \"What kind of sales data work matters most to your team right now?\"], \"unknowns\": [\"Duties of the sales data and sales operations roles\", \"Who owns territory and quota planning\", \"Current state of CRM data and pipeline reporting\", \"Any interest in outside help\"], \"first_touch\": {\"subject\": \"Your greenfield market postings\", \"body\": \"Hi {first_name},\\n\\nI saw your November posting for a \\\"Regional Sales Director (Southern California - Education)\\\". It describes identifying and securing new opportunities in greenfield markets and meeting quarterly quotas. I also saw your \\\"Sales Data Associate\\\" posting from December.\\n\\nHow does your team plan territories for greenfield markets today?\\n\\n{sender_name}\", \"cites\": [2, 4]}}",
+   "meta": {
+    "ms": 19695,
+    "input_tokens": 2,
+    "output_tokens": 2809,
+    "cache_write_tokens": 7395,
+    "cache_read_tokens": 1545,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.05782849999999999
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "A \"Regional Sales Director (Southern California - Education)\" posting dated 2026-11-24 describes guiding representatives in \"identifying and securing new opportunities in greenfield markets\" and meeting \"quarterly quotas\" [4]."
+     },
+     {
+      "text": "An \"Enterprise Account Executive (Toronto)\" posting dated 2026-12-04 says \"Penetrate new, untapped markets with greenfield accounts\" [1]."
+     },
+     {
+      "text": "Verkada also has a \"Sales Data Associate\" posting dated 2026-12-01 and a \"Sales Strategy and Operations | Channel Programs Specialist\" posting dated 2026-11-10 [2][3]."
+     }
+    ],
+    "priority": {
+     "text": "Verkada's likely priority is selling into new markets through work its postings describe as \"Penetrate new, untapped markets with greenfield accounts\" and \"identifying and securing new opportunities in greenfield markets\" [1][4]."
+    },
+    "questions": [
+     "How are territories in greenfield markets planned and assigned today?",
+     "How are quarterly quotas set and tracked for your representatives?",
+     "What kind of sales data work matters most to your team right now?"
+    ],
+    "unknowns": [
+     "Duties of the sales data and sales operations roles",
+     "Who owns territory and quota planning",
+     "Current state of CRM data and pipeline reporting",
+     "Any interest in outside help"
+    ],
+    "first_touch": {
+     "subject": "Your greenfield market postings",
+     "body": "Hi {first_name},\n\nI saw your November posting for a \"Regional Sales Director (Southern California - Education)\". It describes identifying and securing new opportunities in greenfield markets and meeting quarterly quotas. I also saw your \"Sales Data Associate\" posting from December.\n\nHow does your team plan territories for greenfield markets today?\n\n{sender_name}",
+     "cites": [
+      2,
+      4
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "A \"Regional Sales Director (Southern California - Education)\" posting dated 2026-11-24 describes guiding representatives in \"identifying and securing new opportunities in greenfield markets\" and meeting \"quarterly quotas\" [4].",
+      "cites": [
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "An \"Enterprise Account Executive (Toronto)\" posting dated 2026-12-04 says \"Penetrate new, untapped markets with greenfield accounts\" [1].",
+      "cites": [
+       1
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "Verkada also has a \"Sales Data Associate\" posting dated 2026-12-01 and a \"Sales Strategy and Operations | Channel Programs Specialist\" posting dated 2026-11-10 [2][3].",
+      "cites": [
+       2,
+       3
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "Verkada's likely priority is selling into new markets through work its postings describe as \"Penetrate new, untapped markets with greenfield accounts\" and \"identifying and securing new opportunities in greenfield markets\" [1][4].",
+      "cites": [
+       1,
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How are territories in greenfield markets planned and assigned today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How are quarterly quotas set and tracked for your representatives?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What kind of sales data work matters most to your team right now?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Duties of the sales data and sales operations roles",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Who owns territory and quota planning",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Current state of CRM data and pipeline reporting",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Any interest in outside help",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw your November posting for a \"Regional Sales Director (Southern California - Education)\". It describes identifying and securing new opportunities in greenfield markets and meeting quarterly quotas. I also saw your \"Sales Data Associate\" posting from December.\n\nHow does your team plan territories for greenfield markets today?\n\n{sender_name}",
+      "cites": [
+       2,
+       4
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "A \"Regional Sales Director (Southern California - Education)\" posting dated 2026-11-24 describes guiding representatives in \"identifying and securing new opportunities in greenfield markets\" and meeting \"quarterly quotas\" [4]."
+    },
+    {
+     "text": "An \"Enterprise Account Executive (Toronto)\" posting dated 2026-12-04 says \"Penetrate new, untapped markets with greenfield accounts\" [1]."
+    },
+    {
+     "text": "Verkada also has a \"Sales Data Associate\" posting dated 2026-12-01 and a \"Sales Strategy and Operations | Channel Programs Specialist\" posting dated 2026-11-10 [2][3]."
+    }
+   ],
+   "priority": {
+    "text": "Verkada's likely priority is selling into new markets through work its postings describe as \"Penetrate new, untapped markets with greenfield accounts\" and \"identifying and securing new opportunities in greenfield markets\" [1][4]."
+   },
+   "questions": [
+    "How are territories in greenfield markets planned and assigned today?",
+    "How are quarterly quotas set and tracked for your representatives?",
+    "What kind of sales data work matters most to your team right now?"
+   ],
+   "unknowns": [
+    "Duties of the sales data and sales operations roles",
+    "Who owns territory and quota planning",
+    "Current state of CRM data and pipeline reporting",
+    "Any interest in outside help"
+   ],
+   "first_touch": {
+    "subject": "Your greenfield market postings",
+    "body": "Hi {first_name},\n\nI saw your November posting for a \"Regional Sales Director (Southern California - Education)\". It describes identifying and securing new opportunities in greenfield markets and meeting quarterly quotas. I also saw your \"Sales Data Associate\" posting from December.\n\nHow does your team plan territories for greenfield markets today?\n\n{sender_name}",
+    "cites": [
+     2,
+     4
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "A \"Regional Sales Director (Southern California - Education)\" posting dated 2026-11-24 describes guiding representatives in \"identifying and securing new opportunities in greenfield markets\" and meeting \"quarterly quotas\" [4].",
+     "cites": [
+      4
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "An \"Enterprise Account Executive (Toronto)\" posting dated 2026-12-04 says \"Penetrate new, untapped markets with greenfield accounts\" [1].",
+     "cites": [
+      1
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "Verkada also has a \"Sales Data Associate\" posting dated 2026-12-01 and a \"Sales Strategy and Operations | Channel Programs Specialist\" posting dated 2026-11-10 [2][3].",
+     "cites": [
+      2,
+      3
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "Verkada's likely priority is selling into new markets through work its postings describe as \"Penetrate new, untapped markets with greenfield accounts\" and \"identifying and securing new opportunities in greenfield markets\" [1][4].",
+     "cites": [
+      1,
+      4
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How are territories in greenfield markets planned and assigned today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How are quarterly quotas set and tracked for your representatives?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What kind of sales data work matters most to your team right now?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Duties of the sales data and sales operations roles",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Who owns territory and quota planning",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Current state of CRM data and pipeline reporting",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Any interest in outside help",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI saw your November posting for a \"Regional Sales Director (Southern California - Education)\". It describes identifying and securing new opportunities in greenfield markets and meeting quarterly quotas. I also saw your \"Sales Data Associate\" posting from December.\n\nHow does your team plan territories for greenfield markets today?\n\n{sender_name}",
+     "cites": [
+      2,
+      4
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.057828,
+ "ms": 19695
+}

@@ -1,0 +1,61 @@
+{
+ "account": "Entrata",
+ "split": "dev",
+ "brief_model": "claude-haiku",
+ "judge": "claude-opus",
+ "kind": "as written",
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "cefccdafd0041dd4",
+ "input_hash": "ebd7f3f15f4c16ca",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Opus 5.5",
+ "recorded_at": "2026-12-13T17:01:45+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 5930,
+    "input_tokens": 2,
+    "output_tokens": 614,
+    "cache_write_tokens": 15007,
+    "cache_read_tokens": 803,
+    "model": "claude-opus-5-5",
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.1325046
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "Source [0] gives 32 open roles on the public job board on 2026-12-13."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "Source [1] gives a creation date of 2026-11-16, which is 27 days before the 2026-12-13 read date."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "Sources [4] and [2] give the stated titles, the stated dates of 2026-10-06 and 2026-04-01, and an East Region sales leadership role for [2]."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "The full postings for [1] and [4] describe deal desk work and enterprise sales leadership, so revenue work as a likely priority is a fair reading."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "Sources [1] and [4] match the titles and the November and October creation dates, and calling both revenue work is a fair reading."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.132505,
+ "ms": 5930
+}

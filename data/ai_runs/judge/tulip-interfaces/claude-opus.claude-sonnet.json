@@ -1,0 +1,61 @@
+{
+ "account": "Tulip Interfaces",
+ "split": "briefs",
+ "brief_model": "claude-opus",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "50e8e90ad1fded05",
+ "input_hash": "0f58eded518eff54",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:42:03+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 6193,
+    "input_tokens": 2,
+    "output_tokens": 849,
+    "cache_write_tokens": 25749,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.11157020000000001
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "Both titles and publication dates match sources 1 and 2."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "Both quoted phrases appear in the Sales posting, and the second is stated there as a required track record."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-03-25 date and the quoted forecasting duty match source 4."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "Inferring a priority on territory, forecasting and Salesforce data work is a fair reading of the Sales posting's description and responsibilities."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The titles, August timing and quoted phrases match the cited Sales and Engineer postings."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.11157,
+ "ms": 6193
+}

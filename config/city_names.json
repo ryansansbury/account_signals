@@ -1,0 +1,21 @@
+{
+ "names": {
+  "GA": {
+   "Athens-Clarke County": "Athens",
+   "Augusta-Richmond County": "Augusta"
+  },
+  "HI": {
+   "Urban Honolulu": "Honolulu"
+  },
+  "KY": {
+   "Lexington-Fayette": "Lexington"
+  },
+  "MT": {
+   "Butte-Silver Bow": "Butte"
+  },
+  "TN": {
+   "Nashville-Davidson": "Nashville"
+  }
+ },
+ "note": "The plain name the page shows for each census place whose legal name a reader wouldn't use, like Nashville for Nashville-Davidson. The census name stays the key everywhere else. Written by the pipeline with config/cities.csv, or by python3 -m engine.gazetteer --plain-names."
+}

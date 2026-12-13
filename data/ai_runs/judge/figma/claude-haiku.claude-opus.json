@@ -1,0 +1,61 @@
+{
+ "account": "Figma",
+ "split": "briefs",
+ "brief_model": "claude-haiku",
+ "judge": "claude-opus",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "433c5d8ba76a196e",
+ "input_hash": "4eca7167ab59016f",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Opus 5.5",
+ "recorded_at": "2026-12-13T17:38:44+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 5739,
+    "input_tokens": 2,
+    "output_tokens": 622,
+    "cache_write_tokens": 25937,
+    "cache_read_tokens": 803,
+    "model": "claude-opus-5-5",
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.2201046
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The posting dated 2026-12-08 is 5 days before the 2026-12-13 read date, and the quote matches the full posting."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The Deal Desk posting dated 2026-11-20 is 23 days before the read date, and its title matches the source line."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The posting date of 2026-10-28 and the quoted forecasting phrase both match the source and the full posting."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "Both quoted phrases appear in the Director posting, and the forecasting and pipeline duties in both postings fairly support the inferred priority."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The months of December, October and November match the three posting dates, and both quotes match the cited postings."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.220105,
+ "ms": 5739
+}

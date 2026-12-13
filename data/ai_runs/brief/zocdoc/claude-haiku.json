@@ -1,0 +1,373 @@
+{
+ "account": "Zocdoc",
+ "model": "claude-haiku",
+ "label": "Claude Haiku 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "59e070ff07b5862d",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:28:22+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Zocdoc had 62 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was New York, NY. The US held 82% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s1c40d2439d",
+   "title": "Senior Manager, Enterprise Sales, Sohar Health",
+   "excerpt": "As Sohar's first dedicated sales hire, you'll have the opportunity to transition the business from founder-led selling to a scalable, repeatable sales motion, while personally driving strategic deals and building a high-performing team.",
+   "posted": "2026-12-01",
+   "posting_id": "greenhouse:zocdoc:8417102",
+   "family": "first_hire"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "s5911b0f17c",
+   "title": "Staff Analytics Engineer",
+   "excerpt": "Staff Analytics Engineer",
+   "posted": "2026-12-07",
+   "posting_id": "greenhouse:zocdoc:8447452",
+   "family": "analytics"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s05c597e55c",
+   "title": "Staff Analytics Engineer",
+   "excerpt": "Staff Analytics Engineer",
+   "posted": "2026-11-11",
+   "posting_id": "greenhouse:zocdoc:8356769",
+   "family": "analytics"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s1ca6696b29",
+   "title": "Staff Analytics Engineer",
+   "excerpt": "Leading efforts to enhance self-serve analytics across the organization through advanced administration, adoption strategies, and training for analytics tools (Looker and Amplitude).",
+   "posted": "2026-12-07",
+   "posting_id": "greenhouse:zocdoc:8447452",
+   "family": "stack"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s285a8548b1",
+   "title": "Analyst, Quality Assurance",
+   "excerpt": "Exposure to Jira querying, SQL, Google Sheets, or App Scripts .",
+   "posted": "2026-09-21",
+   "posting_id": "greenhouse:zocdoc:8213942",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s584f536264",
+   "title": "Analyst, Quality Assurance",
+   "excerpt": "Bonus: experience with AI/ML tools, scripting, dashboards, Snowflake .",
+   "posted": "2026-09-21",
+   "posting_id": "greenhouse:zocdoc:8213942",
+   "family": "stack"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "s28851bb456",
+   "title": "Manager, Mid-Market Sales",
+   "excerpt": "Manager, Mid-Market Sales",
+   "posted": "2026-12-10",
+   "posting_id": "greenhouse:zocdoc:8406672",
+   "family": "pace"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "sb182320972",
+   "title": "Director, Strategic Finance, GTM",
+   "excerpt": "Director, Strategic Finance, GTM",
+   "posted": "2026-12-09",
+   "posting_id": "greenhouse:zocdoc:8441671",
+   "family": "pace"
+  },
+  "9": {
+   "kind": "signal",
+   "sid": "sc94a4c5047",
+   "title": "Senior Account Executive, Enterprise Health Systems",
+   "excerpt": "Senior Account Executive, Enterprise Health Systems",
+   "posted": "2026-12-04",
+   "posting_id": "greenhouse:zocdoc:8442157",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"The posting \\\"Senior Manager, Enterprise Sales, Sohar Health\\\" went up 12 days before the read date and calls the role Sohar's \\\"first dedicated sales hire\\\" [1].\"}, {\"text\": \"Five postings went up in the last 30 days under the titles \\\"Senior Manager, Enterprise Sales, Sohar Health\\\", \\\"Staff Analytics Engineer\\\", \\\"Manager, Mid-Market Sales\\\", \\\"Director, Strategic Finance, GTM\\\", and \\\"Senior Account Executive, Enterprise Health Systems\\\" [1][2][7][8][9].\"}, {\"text\": \"The board listed 62 open roles on 2026-12-13 and 82% of the roles that named a place were in the US [0].\"}], \"priority\": {\"text\": \"The likely priority is the selling work shown by the sales roles \\\"Manager, Mid-Market Sales\\\" [7] and \\\"Senior Account Executive, Enterprise Health Systems\\\" [9] and by Sohar's move from \\\"founder-led selling\\\" to a \\\"scalable, repeatable sales motion\\\" [1].\"}, \"questions\": [\"Which of these open roles is the top priority for the team this quarter?\", \"How will the new sales hires work alongside the existing sales team?\", \"Who leads sales hiring and planning today?\"], \"unknowns\": [\"Size and structure of the sales team\", \"Current sales tools and reporting setup\", \"Whether the open roles are already funded\"], \"first_touch\": {\"subject\": \"Sales roles on Zocdoc's job board\", \"body\": \"Hi {first_name},\\n\\nI saw that Zocdoc posted \\\"Senior Manager, Enterprise Sales, Sohar Health\\\" in December. Zocdoc also posted \\\"Manager, Mid-Market Sales\\\" and \\\"Senior Account Executive, Enterprise Health Systems\\\" in December.\\n\\nWho leads sales hiring on your side right now?\\n\\n{sender_name}\", \"cites\": [1, 7, 9]}}",
+   "meta": {
+    "ms": 39871,
+    "input_tokens": 2,
+    "output_tokens": 9678,
+    "cache_write_tokens": 7356,
+    "cache_read_tokens": 1546,
+    "model": "claude-haiku-5-5",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.00632586
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "The posting \"Senior Manager, Enterprise Sales, Sohar Health\" went up 12 days before the read date and calls the role Sohar's \"first dedicated sales hire\" [1]."
+     },
+     {
+      "text": "Five postings went up in the last 30 days under the titles \"Senior Manager, Enterprise Sales, Sohar Health\", \"Staff Analytics Engineer\", \"Manager, Mid-Market Sales\", \"Director, Strategic Finance, GTM\", and \"Senior Account Executive, Enterprise Health Systems\" [1][2][7][8][9]."
+     },
+     {
+      "text": "The board listed 62 open roles on 2026-12-13 and 82% of the roles that named a place were in the US [0]."
+     }
+    ],
+    "priority": {
+     "text": "The likely priority is the selling work shown by the sales roles \"Manager, Mid-Market Sales\" [7] and \"Senior Account Executive, Enterprise Health Systems\" [9] and by Sohar's move from \"founder-led selling\" to a \"scalable, repeatable sales motion\" [1]."
+    },
+    "questions": [
+     "Which of these open roles is the top priority for the team this quarter?",
+     "How will the new sales hires work alongside the existing sales team?",
+     "Who leads sales hiring and planning today?"
+    ],
+    "unknowns": [
+     "Size and structure of the sales team",
+     "Current sales tools and reporting setup",
+     "Whether the open roles are already funded"
+    ],
+    "first_touch": {
+     "subject": "Sales roles on Zocdoc's job board",
+     "body": "Hi {first_name},\n\nI saw that Zocdoc posted \"Senior Manager, Enterprise Sales, Sohar Health\" in December. Zocdoc also posted \"Manager, Mid-Market Sales\" and \"Senior Account Executive, Enterprise Health Systems\" in December.\n\nWho leads sales hiring on your side right now?\n\n{sender_name}",
+     "cites": [
+      1,
+      7,
+      9
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "The posting \"Senior Manager, Enterprise Sales, Sohar Health\" went up 12 days before the read date and calls the role Sohar's \"first dedicated sales hire\" [1].",
+      "cites": [
+       1
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "Five postings went up in the last 30 days under the titles \"Senior Manager, Enterprise Sales, Sohar Health\", \"Staff Analytics Engineer\", \"Manager, Mid-Market Sales\", \"Director, Strategic Finance, GTM\", and \"Senior Account Executive, Enterprise Health Systems\" [1][2][7][8][9].",
+      "cites": [
+       1,
+       2,
+       7,
+       8,
+       9
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The board listed 62 open roles on 2026-12-13 and 82% of the roles that named a place were in the US [0].",
+      "cites": [
+       0
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The likely priority is the selling work shown by the sales roles \"Manager, Mid-Market Sales\" [7] and \"Senior Account Executive, Enterprise Health Systems\" [9] and by Sohar's move from \"founder-led selling\" to a \"scalable, repeatable sales motion\" [1].",
+      "cites": [
+       7,
+       9,
+       1
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Which of these open roles is the top priority for the team this quarter?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How will the new sales hires work alongside the existing sales team?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Who leads sales hiring and planning today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Size and structure of the sales team",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Current sales tools and reporting setup",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether the open roles are already funded",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw that Zocdoc posted \"Senior Manager, Enterprise Sales, Sohar Health\" in December. Zocdoc also posted \"Manager, Mid-Market Sales\" and \"Senior Account Executive, Enterprise Health Systems\" in December.\n\nWho leads sales hiring on your side right now?\n\n{sender_name}",
+      "cites": [
+       1,
+       7,
+       9
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "The posting \"Senior Manager, Enterprise Sales, Sohar Health\" went up 12 days before the read date and calls the role Sohar's \"first dedicated sales hire\" [1]."
+    },
+    {
+     "text": "Five postings went up in the last 30 days under the titles \"Senior Manager, Enterprise Sales, Sohar Health\", \"Staff Analytics Engineer\", \"Manager, Mid-Market Sales\", \"Director, Strategic Finance, GTM\", and \"Senior Account Executive, Enterprise Health Systems\" [1][2][7][8][9]."
+    },
+    {
+     "text": "The board listed 62 open roles on 2026-12-13 and 82% of the roles that named a place were in the US [0]."
+    }
+   ],
+   "priority": {
+    "text": "The likely priority is the selling work shown by the sales roles \"Manager, Mid-Market Sales\" [7] and \"Senior Account Executive, Enterprise Health Systems\" [9] and by Sohar's move from \"founder-led selling\" to a \"scalable, repeatable sales motion\" [1]."
+   },
+   "questions": [
+    "Which of these open roles is the top priority for the team this quarter?",
+    "How will the new sales hires work alongside the existing sales team?",
+    "Who leads sales hiring and planning today?"
+   ],
+   "unknowns": [
+    "Size and structure of the sales team",
+    "Current sales tools and reporting setup",
+    "Whether the open roles are already funded"
+   ],
+   "first_touch": {
+    "subject": "Sales roles on Zocdoc's job board",
+    "body": "Hi {first_name},\n\nI saw that Zocdoc posted \"Senior Manager, Enterprise Sales, Sohar Health\" in December. Zocdoc also posted \"Manager, Mid-Market Sales\" and \"Senior Account Executive, Enterprise Health Systems\" in December.\n\nWho leads sales hiring on your side right now?\n\n{sender_name}",
+    "cites": [
+     1,
+     7,
+     9
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "The posting \"Senior Manager, Enterprise Sales, Sohar Health\" went up 12 days before the read date and calls the role Sohar's \"first dedicated sales hire\" [1].",
+     "cites": [
+      1
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "Five postings went up in the last 30 days under the titles \"Senior Manager, Enterprise Sales, Sohar Health\", \"Staff Analytics Engineer\", \"Manager, Mid-Market Sales\", \"Director, Strategic Finance, GTM\", and \"Senior Account Executive, Enterprise Health Systems\" [1][2][7][8][9].",
+     "cites": [
+      1,
+      2,
+      7,
+      8,
+      9
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The board listed 62 open roles on 2026-12-13 and 82% of the roles that named a place were in the US [0].",
+     "cites": [
+      0
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The likely priority is the selling work shown by the sales roles \"Manager, Mid-Market Sales\" [7] and \"Senior Account Executive, Enterprise Health Systems\" [9] and by Sohar's move from \"founder-led selling\" to a \"scalable, repeatable sales motion\" [1].",
+     "cites": [
+      7,
+      9,
+      1
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Which of these open roles is the top priority for the team this quarter?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How will the new sales hires work alongside the existing sales team?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Who leads sales hiring and planning today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Size and structure of the sales team",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Current sales tools and reporting setup",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Whether the open roles are already funded",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI saw that Zocdoc posted \"Senior Manager, Enterprise Sales, Sohar Health\" in December. Zocdoc also posted \"Manager, Mid-Market Sales\" and \"Senior Account Executive, Enterprise Health Systems\" in December.\n\nWho leads sales hiring on your side right now?\n\n{sender_name}",
+     "cites": [
+      1,
+      7,
+      9
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.006326,
+ "ms": 39871
+}

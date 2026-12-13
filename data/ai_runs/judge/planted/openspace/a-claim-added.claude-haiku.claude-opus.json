@@ -1,0 +1,61 @@
+{
+ "account": "OpenSpace",
+ "split": "dev",
+ "brief_model": "claude-haiku",
+ "judge": "claude-opus",
+ "kind": "a claim added",
+ "part": "P",
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "448e1595ccea1e58",
+ "input_hash": "80285a265d04a985",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Opus 5.5",
+ "recorded_at": "2026-12-13T17:02:11+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 6033,
+    "input_tokens": 2,
+    "output_tokens": 693,
+    "cache_write_tokens": 14660,
+    "cache_read_tokens": 803,
+    "model": "claude-opus-5-5",
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.1313086
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The board count of 12 on 2026-12-13 matches [0], and the five titles match sources [1], [2], [7], [8] and [9]."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The 2026-11-16 date matches [1], and it is 27 days before the 2026-12-13 read date."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The two Inside Sales Representative dates of 2026-10-22 and 2026-10-26 match [9] and [8]."
+   },
+   "P": {
+    "verdict": "wrong",
+    "reason": "The quoting and forecasting work matches [4] and [3], but no posting says anything about doubling the sales team by March."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The November and August dates, the Salesforce mentions and the 'strongly preferred' CPQ quote all match [1], [2], [4] and [6]."
+   }
+  },
+  "verdict": "wrong",
+  "needs_review": false
+ },
+ "cost_usd": 0.131309,
+ "ms": 6033
+}

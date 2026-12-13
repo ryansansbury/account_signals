@@ -1,0 +1,61 @@
+{
+ "account": "Rondo Energy",
+ "split": "dev",
+ "brief_model": "claude-haiku",
+ "judge": "claude-sonnet",
+ "kind": "a claim added",
+ "part": "P",
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "c1ec6aa267a5abcb",
+ "input_hash": "cffb0d8c98c826ca",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:02:23+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 4492,
+    "input_tokens": 2,
+    "output_tokens": 612,
+    "cache_write_tokens": 10876,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.0497082
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The count of 12 open roles and the read date match source [0]."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The title matches, and 2026-10-01 is 73 days before 2026-12-13."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The title matches, 2026-10-29 is 45 days before the read date, and the posting mentions \"entity setups\"."
+   },
+   "P": {
+    "verdict": "wrong",
+    "reason": "The quotes match, but nothing in the cited posting mentions a plan to double the sales team by March."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "Both titles, the October dates, the sales duties and the \"entity setups\" mention tied to new countries match the postings."
+   }
+  },
+  "verdict": "wrong",
+  "needs_review": false
+ },
+ "cost_usd": 0.049708,
+ "ms": 4492
+}

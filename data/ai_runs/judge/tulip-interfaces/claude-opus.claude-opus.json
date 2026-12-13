@@ -1,0 +1,61 @@
+{
+ "account": "Tulip Interfaces",
+ "split": "briefs",
+ "brief_model": "claude-opus",
+ "judge": "claude-opus",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "50e8e90ad1fded05",
+ "input_hash": "0f58eded518eff54",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Opus 5.5",
+ "recorded_at": "2026-12-13T17:42:03+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 6917,
+    "input_tokens": 2,
+    "output_tokens": 719,
+    "cache_write_tokens": 25744,
+    "cache_read_tokens": 803,
+    "model": "claude-opus-5-5",
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.2205006
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "Both titles and their dates of 2026-08-26 and 2026-08-25 match sources [1] and [2]."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "Both quotes appear word for word in the cited posting behind [3] and [6]."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-03-25 date and the renewals forecasting quote match source [4], and that date is earlier than the August postings."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "The cited posting's responsibilities include territory carving, forecasting and Salesforce redesign, so naming these as a likely priority is a fair inference."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The August date, both quotes and the second revenue operations role posted the same month all match sources [1], [2], [3] and [6]."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.220501,
+ "ms": 6917
+}

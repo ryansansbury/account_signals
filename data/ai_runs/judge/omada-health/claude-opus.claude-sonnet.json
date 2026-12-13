@@ -1,0 +1,61 @@
+{
+ "account": "Omada Health",
+ "split": "briefs",
+ "brief_model": "claude-opus",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "b18b48cf6baad15d",
+ "input_hash": "9f39180421403b7b",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:41:03+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 8771,
+    "input_tokens": 2,
+    "output_tokens": 1216,
+    "cache_write_tokens": 36098,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.1566362
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "Both titles and their dates, 2026-08-25 and 2026-11-11, match sources [2] and [1]."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "Both titles match, and their dates of 2026-11-23 and 2026-11-18 fall within 30 days of the read date."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The title, date and quoted Salesforce requirement match source [4]."
+   },
+   "P": {
+    "verdict": "overreaches",
+    "reason": "The Medicare Advantage and BDR postings mention CRM or Salesforce, but the Revenue Operations posting never mentions CRM, so attributing CRM work to it goes beyond its text."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "All four titles and their August and November posting months match sources [1], [2], [8] and [9]."
+   }
+  },
+  "verdict": "overreaches",
+  "needs_review": false
+ },
+ "cost_usd": 0.156636,
+ "ms": 8771
+}

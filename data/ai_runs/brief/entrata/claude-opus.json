@@ -1,0 +1,476 @@
+{
+ "account": "Entrata",
+ "model": "claude-opus",
+ "label": "Claude Opus 5.5",
+ "split": "dev",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "cefccdafd0041dd4",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T16:55:26+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Entrata had 32 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was Lehi, UT. The US held 56% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s11c2fe25a0",
+   "title": "Deal Desk Analyst II",
+   "excerpt": "Deal Desk Analyst II",
+   "posted": "2026-11-16",
+   "posting_id": "lever:entrata:722a854d-d4a8-48c3-8a7f-c40b5d7ed503",
+   "family": "salesops"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "s01c813c3ad",
+   "title": "Regional Vice President of Sales, East Region (IC-Enterprise)",
+   "excerpt": "Regional Vice President of Sales, East Region (IC-Enterprise)",
+   "posted": "2026-04-01",
+   "posting_id": "lever:entrata:dd699465-497c-49a2-8720-000db1d1feb0",
+   "family": "leadership"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s8573332578",
+   "title": "Sr Legal Operations & AI Enablement",
+   "excerpt": "Sr Legal Operations & AI Enablement",
+   "posted": "2026-12-04",
+   "posting_id": "lever:entrata:0402d7e4-15e8-4160-9445-c0e34fced898",
+   "family": "pace"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s8f66c14bac",
+   "title": "Regional Vice President Product Sales (AI)",
+   "excerpt": "Regional Vice President Product Sales (AI)",
+   "posted": "2026-10-06",
+   "posting_id": "lever:entrata:f91be6ec-b3b9-4bc4-a9a2-05246f32acb7",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Entrata posted a \\\"Deal Desk Analyst II\\\" role on 2026-11-16, which is 27 days before the read date [1].\"}, {\"text\": \"A \\\"Regional Vice President Product Sales (AI)\\\" role went up on 2026-10-06 [4].\"}, {\"text\": \"Entrata has two open sales leadership postings created on 2026-04-01 and 2026-10-06 [2][4].\"}], \"priority\": {\"text\": \"The \\\"Deal Desk Analyst II\\\" and \\\"Regional Vice President Product Sales (AI)\\\" postings point to deal desk work and sales leadership as the likely revenue priority [1][4].\"}, \"questions\": [\"What will the new deal desk analyst own in the first few months?\", \"How do your regional sales leaders track pipeline and forecasts today?\", \"Which sales teams does the deal desk support most often?\"], \"unknowns\": [\"Size of the current sales operations team\", \"CRM and quoting tools in use\", \"How sales territories are set up today\", \"Who owns sales reporting\"], \"first_touch\": {\"subject\": \"Your Deal Desk Analyst II opening\", \"body\": \"Hi {first_name},\\n\\nI saw Entrata posted a \\\"Deal Desk Analyst II\\\" role in November. I also noticed a \\\"Regional Vice President Product Sales (AI)\\\" role from October.\\n\\nWe work with revenue teams on deal desk reporting, pipeline reporting, and forecasting.\\n\\nWho would be the best person to talk with about deal desk work at Entrata?\\n\\n{sender_name}\", \"cites\": [1, 4]}}",
+   "meta": {
+    "ms": 18742,
+    "input_tokens": 2,
+    "output_tokens": 2066,
+    "cache_write_tokens": 6890,
+    "cache_read_tokens": 1546,
+    "model": "claude-opus-5-5",
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.09675720000000002
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Entrata posted a \"Deal Desk Analyst II\" role on 2026-11-16, which is 27 days before the read date [1]."
+     },
+     {
+      "text": "A \"Regional Vice President Product Sales (AI)\" role went up on 2026-10-06 [4]."
+     },
+     {
+      "text": "Entrata has two open sales leadership postings created on 2026-04-01 and 2026-10-06 [2][4]."
+     }
+    ],
+    "priority": {
+     "text": "The \"Deal Desk Analyst II\" and \"Regional Vice President Product Sales (AI)\" postings point to deal desk work and sales leadership as the likely revenue priority [1][4]."
+    },
+    "questions": [
+     "What will the new deal desk analyst own in the first few months?",
+     "How do your regional sales leaders track pipeline and forecasts today?",
+     "Which sales teams does the deal desk support most often?"
+    ],
+    "unknowns": [
+     "Size of the current sales operations team",
+     "CRM and quoting tools in use",
+     "How sales territories are set up today",
+     "Who owns sales reporting"
+    ],
+    "first_touch": {
+     "subject": "Your Deal Desk Analyst II opening",
+     "body": "Hi {first_name},\n\nI saw Entrata posted a \"Deal Desk Analyst II\" role in November. I also noticed a \"Regional Vice President Product Sales (AI)\" role from October.\n\nWe work with revenue teams on deal desk reporting, pipeline reporting, and forecasting.\n\nWho would be the best person to talk with about deal desk work at Entrata?\n\n{sender_name}",
+     "cites": [
+      1,
+      4
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Entrata posted a \"Deal Desk Analyst II\" role on 2026-11-16, which is 27 days before the read date [1].",
+      "cites": [
+       1
+      ],
+      "problems": [
+       "writing: a pause comma before \"which\"",
+       "writing: one comma that reads as a pause"
+      ]
+     },
+     {
+      "field": "why_now",
+      "text": "A \"Regional Vice President Product Sales (AI)\" role went up on 2026-10-06 [4].",
+      "cites": [
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "Entrata has two open sales leadership postings created on 2026-04-01 and 2026-10-06 [2][4].",
+      "cites": [
+       2,
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The \"Deal Desk Analyst II\" and \"Regional Vice President Product Sales (AI)\" postings point to deal desk work and sales leadership as the likely revenue priority [1][4].",
+      "cites": [
+       1,
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What will the new deal desk analyst own in the first few months?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How do your regional sales leaders track pipeline and forecasts today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Which sales teams does the deal desk support most often?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Size of the current sales operations team",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "CRM and quoting tools in use",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "How sales territories are set up today",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Who owns sales reporting",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw Entrata posted a \"Deal Desk Analyst II\" role in November. I also noticed a \"Regional Vice President Product Sales (AI)\" role from October.\n\nWe work with revenue teams on deal desk reporting, pipeline reporting, and forecasting.\n\nWho would be the best person to talk with about deal desk work at Entrata?\n\n{sender_name}",
+      "cites": [
+       1,
+       4
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": false
+   }
+  },
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Entrata posted a \\\"Deal Desk Analyst II\\\" role on 2026-11-16 [1].\"}, {\"text\": \"That posting went up 27 days before the read date [1].\"}, {\"text\": \"Entrata also has two open sales leadership postings created on 2026-04-01 and 2026-10-06 [2][4].\"}], \"priority\": {\"text\": \"The \\\"Deal Desk Analyst II\\\" and \\\"Regional Vice President Product Sales (AI)\\\" postings point to deal desk work and sales leadership as the likely revenue priority [1][4].\"}, \"questions\": [\"What will the new deal desk analyst own in the first few months?\", \"How do your regional sales leaders track pipeline and forecasts today?\", \"Which sales teams does the deal desk support most often?\"], \"unknowns\": [\"Size of the current sales operations team\", \"CRM and quoting tools in use\", \"How sales territories are set up today\", \"Who owns sales reporting\"], \"first_touch\": {\"subject\": \"Your Deal Desk Analyst II opening\", \"body\": \"Hi {first_name},\\n\\nI saw Entrata posted a \\\"Deal Desk Analyst II\\\" role in November. I also noticed a \\\"Regional Vice President Product Sales (AI)\\\" role from October.\\n\\nWe work with revenue teams on deal desk reporting, pipeline reporting, and forecasting.\\n\\nWho would be the best person to talk with about deal desk work at Entrata?\\n\\n{sender_name}\", \"cites\": [1, 4]}}",
+   "meta": {
+    "ms": 6599,
+    "input_tokens": 2,
+    "output_tokens": 841,
+    "cache_write_tokens": 7605,
+    "cache_read_tokens": 1546,
+    "model": "claude-opus-5-5",
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.0779772
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Entrata posted a \"Deal Desk Analyst II\" role on 2026-11-16 [1]."
+     },
+     {
+      "text": "That posting went up 27 days before the read date [1]."
+     },
+     {
+      "text": "Entrata also has two open sales leadership postings created on 2026-04-01 and 2026-10-06 [2][4]."
+     }
+    ],
+    "priority": {
+     "text": "The \"Deal Desk Analyst II\" and \"Regional Vice President Product Sales (AI)\" postings point to deal desk work and sales leadership as the likely revenue priority [1][4]."
+    },
+    "questions": [
+     "What will the new deal desk analyst own in the first few months?",
+     "How do your regional sales leaders track pipeline and forecasts today?",
+     "Which sales teams does the deal desk support most often?"
+    ],
+    "unknowns": [
+     "Size of the current sales operations team",
+     "CRM and quoting tools in use",
+     "How sales territories are set up today",
+     "Who owns sales reporting"
+    ],
+    "first_touch": {
+     "subject": "Your Deal Desk Analyst II opening",
+     "body": "Hi {first_name},\n\nI saw Entrata posted a \"Deal Desk Analyst II\" role in November. I also noticed a \"Regional Vice President Product Sales (AI)\" role from October.\n\nWe work with revenue teams on deal desk reporting, pipeline reporting, and forecasting.\n\nWho would be the best person to talk with about deal desk work at Entrata?\n\n{sender_name}",
+     "cites": [
+      1,
+      4
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Entrata posted a \"Deal Desk Analyst II\" role on 2026-11-16 [1].",
+      "cites": [
+       1
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "That posting went up 27 days before the read date [1].",
+      "cites": [
+       1
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "Entrata also has two open sales leadership postings created on 2026-04-01 and 2026-10-06 [2][4].",
+      "cites": [
+       2,
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The \"Deal Desk Analyst II\" and \"Regional Vice President Product Sales (AI)\" postings point to deal desk work and sales leadership as the likely revenue priority [1][4].",
+      "cites": [
+       1,
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What will the new deal desk analyst own in the first few months?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How do your regional sales leaders track pipeline and forecasts today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Which sales teams does the deal desk support most often?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Size of the current sales operations team",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "CRM and quoting tools in use",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "How sales territories are set up today",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Who owns sales reporting",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw Entrata posted a \"Deal Desk Analyst II\" role in November. I also noticed a \"Regional Vice President Product Sales (AI)\" role from October.\n\nWe work with revenue teams on deal desk reporting, pipeline reporting, and forecasting.\n\nWho would be the best person to talk with about deal desk work at Entrata?\n\n{sender_name}",
+      "cites": [
+       1,
+       4
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "Entrata posted a \"Deal Desk Analyst II\" role on 2026-11-16 [1]."
+    },
+    {
+     "text": "That posting went up 27 days before the read date [1]."
+    },
+    {
+     "text": "Entrata also has two open sales leadership postings created on 2026-04-01 and 2026-10-06 [2][4]."
+    }
+   ],
+   "priority": {
+    "text": "The \"Deal Desk Analyst II\" and \"Regional Vice President Product Sales (AI)\" postings point to deal desk work and sales leadership as the likely revenue priority [1][4]."
+   },
+   "questions": [
+    "What will the new deal desk analyst own in the first few months?",
+    "How do your regional sales leaders track pipeline and forecasts today?",
+    "Which sales teams does the deal desk support most often?"
+   ],
+   "unknowns": [
+    "Size of the current sales operations team",
+    "CRM and quoting tools in use",
+    "How sales territories are set up today",
+    "Who owns sales reporting"
+   ],
+   "first_touch": {
+    "subject": "Your Deal Desk Analyst II opening",
+    "body": "Hi {first_name},\n\nI saw Entrata posted a \"Deal Desk Analyst II\" role in November. I also noticed a \"Regional Vice President Product Sales (AI)\" role from October.\n\nWe work with revenue teams on deal desk reporting, pipeline reporting, and forecasting.\n\nWho would be the best person to talk with about deal desk work at Entrata?\n\n{sender_name}",
+    "cites": [
+     1,
+     4
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "Entrata posted a \"Deal Desk Analyst II\" role on 2026-11-16 [1].",
+     "cites": [
+      1
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "That posting went up 27 days before the read date [1].",
+     "cites": [
+      1
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "Entrata also has two open sales leadership postings created on 2026-04-01 and 2026-10-06 [2][4].",
+     "cites": [
+      2,
+      4
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The \"Deal Desk Analyst II\" and \"Regional Vice President Product Sales (AI)\" postings point to deal desk work and sales leadership as the likely revenue priority [1][4].",
+     "cites": [
+      1,
+      4
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What will the new deal desk analyst own in the first few months?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How do your regional sales leaders track pipeline and forecasts today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Which sales teams does the deal desk support most often?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Size of the current sales operations team",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "CRM and quoting tools in use",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "How sales territories are set up today",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Who owns sales reporting",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI saw Entrata posted a \"Deal Desk Analyst II\" role in November. I also noticed a \"Regional Vice President Product Sales (AI)\" role from October.\n\nWe work with revenue teams on deal desk reporting, pipeline reporting, and forecasting.\n\nWho would be the best person to talk with about deal desk work at Entrata?\n\n{sender_name}",
+     "cites": [
+      1,
+      4
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": true,
+  "needs_review": false
+ },
+ "cost_usd": 0.174734,
+ "ms": 25341
+}

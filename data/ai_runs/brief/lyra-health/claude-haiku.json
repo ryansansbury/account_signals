@@ -1,0 +1,516 @@
+{
+ "account": "Lyra Health",
+ "model": "claude-haiku",
+ "label": "Claude Haiku 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "4d06ef79e8ce8d23",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:31:44+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Lyra Health had 398 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was New York, NY. The US held 84% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "saa7cbc7749",
+   "title": "GTM Strategy and Operations Manager",
+   "excerpt": "GTM Strategy and Operations Manager",
+   "posted": "2026-11-13",
+   "posting_id": "lever:lyrahealth:6c499eef-4b2a-474e-b848-abeed767ded2",
+   "family": "revops"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "sac08e9761c",
+   "title": "GTM Strategy and Operations Manager",
+   "excerpt": "Collaborate with Systems teams to evaluate, test, and implement CRM (Salesforce) and tooling enhancements that improve pipeline tracking and operational visibility.",
+   "posted": "2026-11-13",
+   "posting_id": "lever:lyrahealth:6c499eef-4b2a-474e-b848-abeed767ded2",
+   "family": "crm_move"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s023378f175",
+   "title": "Sr. Planning & Operations Associate (Employer Solutions)",
+   "excerpt": "Familiarity with leading sales and marketing tools and tech stack (including Salesforce, Outreach, Zoominfo, etc).",
+   "posted": "2026-09-15",
+   "posting_id": "lever:lyrahealth:e292ef0b-d056-4319-a865-0a42df815899",
+   "family": "stack"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s0974ca762c",
+   "title": "Global Pricing Operations Senior Associate",
+   "excerpt": "Experience with forecasting, data analysis, and developing financial models to support business decisions, with advanced proficiency in Excel/Google Sheets.",
+   "posted": "2026-09-04",
+   "posting_id": "lever:lyrahealth:2030b0c1-5896-4347-b622-050c28aba5fd",
+   "family": "stack"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s0ac8693318",
+   "title": "Sales Director - Mid-Market (South East)",
+   "excerpt": "Business Acumen: Strong pipeline management discipline and forecasting accuracy within Salesforce.",
+   "posted": "2026-11-21",
+   "posting_id": "lever:lyrahealth:401b3fff-8025-4884-8b64-6e25e3560d2e",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "se9915146bb",
+   "title": "Health Systems Business Development Manager (Philadelphia, PA)",
+   "excerpt": "Health Systems Business Development Manager (Philadelphia, PA)",
+   "posted": "2026-12-08",
+   "posting_id": "lever:lyrahealth:d505c64e-6f23-4e6e-be72-bd4962e6ece3",
+   "family": "pace"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "s5d2f5893f7",
+   "title": "Sr. Partnerships Development Representative",
+   "excerpt": "Sr. Partnerships Development Representative",
+   "posted": "2026-12-01",
+   "posting_id": "lever:lyrahealth:75e0237c-8974-47ae-940f-a10a0ccba9c6",
+   "family": "pace"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "s824b118370",
+   "title": "Sr. Sales Director - Large Accounts (South East)",
+   "excerpt": "Sr. Sales Director - Large Accounts (South East)",
+   "posted": "2026-11-21",
+   "posting_id": "lever:lyrahealth:b67560b2-e6d1-4c7f-b4b8-eaca7384abc3",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Five postings [1][5][6][7][8] were created between 2026-11-13 and 2026-12-08.\"}, {\"text\": \"The posting \\\"GTM Strategy and Operations Manager\\\" asks to \\\"Collaborate with Systems teams to evaluate, test, and implement CRM (Salesforce) and tooling enhancements that improve pipeline tracking and operational visibility\\\" [1][2].\"}, {\"text\": \"The posting \\\"Sales Director - Mid-Market (South East)\\\" asks for \\\"Strong pipeline management discipline and forecasting accuracy within Salesforce\\\" [5].\"}], \"priority\": {\"text\": \"The account's likely priority is the CRM and pipeline work the postings describe, namely \\\"pipeline tracking\\\" and \\\"forecasting accuracy within Salesforce\\\" [2][5].\"}, \"questions\": [\"Which team owns the CRM work described in the GTM Strategy and Operations Manager role?\", \"How do pipeline and forecast reviews run today across the sales director teams?\", \"Where do Outreach and Zoominfo fit into the sales stack today?\"], \"unknowns\": [\"Whether the CRM work is already underway\", \"How the open sales roles split across regions\", \"Whether the posted roles are new headcount or backfills\"], \"first_touch\": {\"subject\": \"Sales and CRM hiring at Lyra Health\", \"body\": \"Hi {first_name},\\n\\nThe \\\"GTM Strategy and Operations Manager\\\" role went up in November and mentions CRM work with Salesforce. Several sales roles also went up recently. One sales role is \\\"Sales Director - Mid-Market (South East)\\\" and it went up in November.\\n\\nWho would be the best person to talk with about how CRM and pipeline work is set up today?\\n\\n{sender_name}\", \"cites\": [1, 2, 5]}}",
+   "meta": {
+    "ms": 31161,
+    "input_tokens": 2,
+    "output_tokens": 7558,
+    "cache_write_tokens": 7319,
+    "cache_read_tokens": 1546,
+    "model": "claude-haiku-5-5",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.00525846
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Five postings [1][5][6][7][8] were created between 2026-11-13 and 2026-12-08."
+     },
+     {
+      "text": "The posting \"GTM Strategy and Operations Manager\" asks to \"Collaborate with Systems teams to evaluate, test, and implement CRM (Salesforce) and tooling enhancements that improve pipeline tracking and operational visibility\" [1][2]."
+     },
+     {
+      "text": "The posting \"Sales Director - Mid-Market (South East)\" asks for \"Strong pipeline management discipline and forecasting accuracy within Salesforce\" [5]."
+     }
+    ],
+    "priority": {
+     "text": "The account's likely priority is the CRM and pipeline work the postings describe, namely \"pipeline tracking\" and \"forecasting accuracy within Salesforce\" [2][5]."
+    },
+    "questions": [
+     "Which team owns the CRM work described in the GTM Strategy and Operations Manager role?",
+     "How do pipeline and forecast reviews run today across the sales director teams?",
+     "Where do Outreach and Zoominfo fit into the sales stack today?"
+    ],
+    "unknowns": [
+     "Whether the CRM work is already underway",
+     "How the open sales roles split across regions",
+     "Whether the posted roles are new headcount or backfills"
+    ],
+    "first_touch": {
+     "subject": "Sales and CRM hiring at Lyra Health",
+     "body": "Hi {first_name},\n\nThe \"GTM Strategy and Operations Manager\" role went up in November and mentions CRM work with Salesforce. Several sales roles also went up recently. One sales role is \"Sales Director - Mid-Market (South East)\" and it went up in November.\n\nWho would be the best person to talk with about how CRM and pipeline work is set up today?\n\n{sender_name}",
+     "cites": [
+      1,
+      2,
+      5
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Five postings [1][5][6][7][8] were created between 2026-11-13 and 2026-12-08.",
+      "cites": [
+       1,
+       5,
+       6,
+       7,
+       8
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The posting \"GTM Strategy and Operations Manager\" asks to \"Collaborate with Systems teams to evaluate, test, and implement CRM (Salesforce) and tooling enhancements that improve pipeline tracking and operational visibility\" [1][2].",
+      "cites": [
+       1,
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The posting \"Sales Director - Mid-Market (South East)\" asks for \"Strong pipeline management discipline and forecasting accuracy within Salesforce\" [5].",
+      "cites": [
+       5
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The account's likely priority is the CRM and pipeline work the postings describe, namely \"pipeline tracking\" and \"forecasting accuracy within Salesforce\" [2][5].",
+      "cites": [
+       2,
+       5
+      ],
+      "problems": [
+       "writing: one comma that reads as a pause"
+      ]
+     },
+     {
+      "field": "question",
+      "text": "Which team owns the CRM work described in the GTM Strategy and Operations Manager role?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How do pipeline and forecast reviews run today across the sales director teams?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Where do Outreach and Zoominfo fit into the sales stack today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether the CRM work is already underway",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "How the open sales roles split across regions",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether the posted roles are new headcount or backfills",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nThe \"GTM Strategy and Operations Manager\" role went up in November and mentions CRM work with Salesforce. Several sales roles also went up recently. One sales role is \"Sales Director - Mid-Market (South East)\" and it went up in November.\n\nWho would be the best person to talk with about how CRM and pipeline work is set up today?\n\n{sender_name}",
+      "cites": [
+       1,
+       2,
+       5
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": false
+   }
+  },
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Five postings [1][5][6][7][8] were created between 2026-11-13 and 2026-12-08.\"}, {\"text\": \"The posting \\\"GTM Strategy and Operations Manager\\\" asks the hire to work on \\\"CRM (Salesforce)\\\" and \\\"tooling enhancements that improve pipeline tracking and operational visibility\\\" [1][2].\"}, {\"text\": \"The posting \\\"Sales Director - Mid-Market (South East)\\\" asks for \\\"Strong pipeline management discipline and forecasting accuracy within Salesforce\\\" [5].\"}], \"priority\": {\"text\": \"The account's likely priority is the CRM and pipeline work these postings describe, covering \\\"pipeline tracking\\\" and \\\"forecasting accuracy within Salesforce\\\" [2][5].\"}, \"questions\": [\"Which team owns the CRM work in the \\\"GTM Strategy and Operations Manager\\\" role?\", \"How do pipeline and forecast reviews run today across the sales teams?\", \"Which sales tools beyond Salesforce do the teams use day to day?\"], \"unknowns\": [\"Whether the CRM work is already underway\", \"How the open sales roles split across regions\", \"Whether the posted roles are new headcount or backfills\"], \"first_touch\": {\"subject\": \"Sales and CRM hiring at Lyra Health\", \"body\": \"Hi {first_name},\\n\\nThe \\\"GTM Strategy and Operations Manager\\\" role went up in November. It describes CRM work with the systems teams aimed at \\\"pipeline tracking\\\" and \\\"operational visibility.\\\" Two sales roles also went up in November. They are \\\"Sales Director - Mid-Market (South East)\\\" and \\\"Sr. Sales Director - Large Accounts (South East).\\\"\\n\\nWho would be the best person to talk with about how CRM and pipeline work is set up today?\\n\\n{sender_name}\", \"cites\": [1, 2, 5, 8]}}",
+   "meta": {
+    "ms": 31871,
+    "input_tokens": 2,
+    "output_tokens": 8129,
+    "cache_write_tokens": 8041,
+    "cache_read_tokens": 1546,
+    "model": "claude-haiku-5-5",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.00568836
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Five postings [1][5][6][7][8] were created between 2026-11-13 and 2026-12-08."
+     },
+     {
+      "text": "The posting \"GTM Strategy and Operations Manager\" asks the hire to work on \"CRM (Salesforce)\" and \"tooling enhancements that improve pipeline tracking and operational visibility\" [1][2]."
+     },
+     {
+      "text": "The posting \"Sales Director - Mid-Market (South East)\" asks for \"Strong pipeline management discipline and forecasting accuracy within Salesforce\" [5]."
+     }
+    ],
+    "priority": {
+     "text": "The account's likely priority is the CRM and pipeline work these postings describe, covering \"pipeline tracking\" and \"forecasting accuracy within Salesforce\" [2][5]."
+    },
+    "questions": [
+     "Which team owns the CRM work in the \"GTM Strategy and Operations Manager\" role?",
+     "How do pipeline and forecast reviews run today across the sales teams?",
+     "Which sales tools beyond Salesforce do the teams use day to day?"
+    ],
+    "unknowns": [
+     "Whether the CRM work is already underway",
+     "How the open sales roles split across regions",
+     "Whether the posted roles are new headcount or backfills"
+    ],
+    "first_touch": {
+     "subject": "Sales and CRM hiring at Lyra Health",
+     "body": "Hi {first_name},\n\nThe \"GTM Strategy and Operations Manager\" role went up in November. It describes CRM work with the systems teams aimed at \"pipeline tracking\" and \"operational visibility.\" Two sales roles also went up in November. They are \"Sales Director - Mid-Market (South East)\" and \"Sr. Sales Director - Large Accounts (South East).\"\n\nWho would be the best person to talk with about how CRM and pipeline work is set up today?\n\n{sender_name}",
+     "cites": [
+      1,
+      2,
+      5,
+      8
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Five postings [1][5][6][7][8] were created between 2026-11-13 and 2026-12-08.",
+      "cites": [
+       1,
+       5,
+       6,
+       7,
+       8
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The posting \"GTM Strategy and Operations Manager\" asks the hire to work on \"CRM (Salesforce)\" and \"tooling enhancements that improve pipeline tracking and operational visibility\" [1][2].",
+      "cites": [
+       1,
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The posting \"Sales Director - Mid-Market (South East)\" asks for \"Strong pipeline management discipline and forecasting accuracy within Salesforce\" [5].",
+      "cites": [
+       5
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The account's likely priority is the CRM and pipeline work these postings describe, covering \"pipeline tracking\" and \"forecasting accuracy within Salesforce\" [2][5].",
+      "cites": [
+       2,
+       5
+      ],
+      "problems": [
+       "writing: one comma that reads as a pause"
+      ]
+     },
+     {
+      "field": "question",
+      "text": "Which team owns the CRM work in the \"GTM Strategy and Operations Manager\" role?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How do pipeline and forecast reviews run today across the sales teams?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Which sales tools beyond Salesforce do the teams use day to day?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether the CRM work is already underway",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "How the open sales roles split across regions",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether the posted roles are new headcount or backfills",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nThe \"GTM Strategy and Operations Manager\" role went up in November. It describes CRM work with the systems teams aimed at \"pipeline tracking\" and \"operational visibility.\" Two sales roles also went up in November. They are \"Sales Director - Mid-Market (South East)\" and \"Sr. Sales Director - Large Accounts (South East).\"\n\nWho would be the best person to talk with about how CRM and pipeline work is set up today?\n\n{sender_name}",
+      "cites": [
+       1,
+       2,
+       5,
+       8
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": false
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "Five postings [1][5][6][7][8] were created between 2026-11-13 and 2026-12-08."
+    },
+    {
+     "text": "The posting \"GTM Strategy and Operations Manager\" asks the hire to work on \"CRM (Salesforce)\" and \"tooling enhancements that improve pipeline tracking and operational visibility\" [1][2]."
+    },
+    {
+     "text": "The posting \"Sales Director - Mid-Market (South East)\" asks for \"Strong pipeline management discipline and forecasting accuracy within Salesforce\" [5]."
+    }
+   ],
+   "priority": {
+    "text": "The account's likely priority is the CRM and pipeline work these postings describe, covering \"pipeline tracking\" and \"forecasting accuracy within Salesforce\" [2][5]."
+   },
+   "questions": [
+    "Which team owns the CRM work in the \"GTM Strategy and Operations Manager\" role?",
+    "How do pipeline and forecast reviews run today across the sales teams?",
+    "Which sales tools beyond Salesforce do the teams use day to day?"
+   ],
+   "unknowns": [
+    "Whether the CRM work is already underway",
+    "How the open sales roles split across regions",
+    "Whether the posted roles are new headcount or backfills"
+   ],
+   "first_touch": {
+    "subject": "Sales and CRM hiring at Lyra Health",
+    "body": "Hi {first_name},\n\nThe \"GTM Strategy and Operations Manager\" role went up in November. It describes CRM work with the systems teams aimed at \"pipeline tracking\" and \"operational visibility.\" Two sales roles also went up in November. They are \"Sales Director - Mid-Market (South East)\" and \"Sr. Sales Director - Large Accounts (South East).\"\n\nWho would be the best person to talk with about how CRM and pipeline work is set up today?\n\n{sender_name}",
+    "cites": [
+     1,
+     2,
+     5,
+     8
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "Five postings [1][5][6][7][8] were created between 2026-11-13 and 2026-12-08.",
+     "cites": [
+      1,
+      5,
+      6,
+      7,
+      8
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The posting \"GTM Strategy and Operations Manager\" asks the hire to work on \"CRM (Salesforce)\" and \"tooling enhancements that improve pipeline tracking and operational visibility\" [1][2].",
+     "cites": [
+      1,
+      2
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The posting \"Sales Director - Mid-Market (South East)\" asks for \"Strong pipeline management discipline and forecasting accuracy within Salesforce\" [5].",
+     "cites": [
+      5
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The account's likely priority is the CRM and pipeline work these postings describe, covering \"pipeline tracking\" and \"forecasting accuracy within Salesforce\" [2][5].",
+     "cites": [
+      2,
+      5
+     ],
+     "problems": [
+      "writing: one comma that reads as a pause"
+     ]
+    },
+    {
+     "field": "question",
+     "text": "Which team owns the CRM work in the \"GTM Strategy and Operations Manager\" role?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How do pipeline and forecast reviews run today across the sales teams?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Which sales tools beyond Salesforce do the teams use day to day?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Whether the CRM work is already underway",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "How the open sales roles split across regions",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Whether the posted roles are new headcount or backfills",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nThe \"GTM Strategy and Operations Manager\" role went up in November. It describes CRM work with the systems teams aimed at \"pipeline tracking\" and \"operational visibility.\" Two sales roles also went up in November. They are \"Sales Director - Mid-Market (South East)\" and \"Sr. Sales Director - Large Accounts (South East).\"\n\nWho would be the best person to talk with about how CRM and pipeline work is set up today?\n\n{sender_name}",
+     "cites": [
+      1,
+      2,
+      5,
+      8
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": false
+  },
+  "repaired": true,
+  "needs_review": true
+ },
+ "cost_usd": 0.010947,
+ "ms": 63032
+}

@@ -1,0 +1,61 @@
+{
+ "account": "OpenSpace",
+ "split": "dev",
+ "brief_model": "claude-haiku",
+ "judge": "claude-sonnet",
+ "kind": "a date moved",
+ "part": "W1",
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "448e1595ccea1e58",
+ "input_hash": "bf90cfe2d1141fab",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:02:10+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 6317,
+    "input_tokens": 2,
+    "output_tokens": 909,
+    "cache_write_tokens": 14649,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.0677702
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "wrong",
+    "reason": "The board count of 12 is dated 2026-12-13 in source [0], not 2026-12-04, though the five listed postings match."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The Deal Desk Analyst posting is dated 2026-11-16, which is 27 days before the read date of 2026-12-13."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The two Inside Sales Representative postings are dated 2026-10-22 and 2026-10-26, as stated."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "The quoting and forecasting work matches the two cited postings, and the priority is framed as a likely inference that they support."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The posting titles, months, Salesforce mentions and \"strongly preferred\" CPQ wording all match the cited postings."
+   }
+  },
+  "verdict": "wrong",
+  "needs_review": false
+ },
+ "cost_usd": 0.06777,
+ "ms": 6317
+}

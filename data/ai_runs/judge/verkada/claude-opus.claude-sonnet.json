@@ -1,0 +1,61 @@
+{
+ "account": "Verkada",
+ "split": "briefs",
+ "brief_model": "claude-opus",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "d4974acca30cfa1d",
+ "input_hash": "1831aa2983887ce5",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:42:28+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 8165,
+    "input_tokens": 2,
+    "output_tokens": 1196,
+    "cache_write_tokens": 32129,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.1405602
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "Both titles and their publication dates match sources 2 and 3."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "Both postings are dated within 30 days of the read date and both use \"greenfield\" in their full text."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The Osaka posting asks for Salesforce proficiency and the Colombia posting strongly prefers Salesforce.com experience."
+   },
+   "P": {
+    "verdict": "overreaches",
+    "reason": "The quoted phrases match, but the quota of 1-3 net-new logos comes only from the Southern California education posting and is stretched into a company priority across new territories."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The role titles, posting months and \"greenfield accounts\" quote match sources 1 to 3."
+   }
+  },
+  "verdict": "overreaches",
+  "needs_review": false
+ },
+ "cost_usd": 0.14056,
+ "ms": 8165
+}

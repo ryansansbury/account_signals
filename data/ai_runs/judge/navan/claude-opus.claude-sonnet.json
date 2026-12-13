@@ -1,0 +1,61 @@
+{
+ "account": "Navan",
+ "split": "briefs",
+ "brief_model": "claude-opus",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "38b82dfa3a3acb42",
+ "input_hash": "109537865a6674eb",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:40:26+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 5701,
+    "input_tokens": 2,
+    "output_tokens": 762,
+    "cache_write_tokens": 20858,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.0911362
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "Both titles and their publication dates, 2026-12-09 and 2026-12-10, match sources [2] and [1]."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "Both titles and dates match sources [3] and [4], and both dates fall in the fall."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The quoted wording and the posting title match source [7] and its full text."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "The titles and quote match, and reading these roles as a likely focus on revenue work is a modest, hedged inference."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The two December postings and the Salesforce forecasting quote match sources [1], [2] and [7]."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.091136,
+ "ms": 5701
+}

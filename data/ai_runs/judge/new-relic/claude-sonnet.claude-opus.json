@@ -1,0 +1,61 @@
+{
+ "account": "New Relic",
+ "split": "briefs",
+ "brief_model": "claude-sonnet",
+ "judge": "claude-opus",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "c08d1baa088b8dac",
+ "input_hash": "31ece3417031b120",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Opus 5.5",
+ "recorded_at": "2026-12-13T17:40:53+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 5811,
+    "input_tokens": 2,
+    "output_tokens": 626,
+    "cache_write_tokens": 22493,
+    "cache_read_tokens": 803,
+    "model": "claude-opus-5-5",
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.1926326
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "Source [6] gives this title and the 2026-11-16 date, and its quote contains the tech stack roadmap wording exactly."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "Source [3] is the same 2026-11-16 posting, and its quote matches the scalable design, territory strategy and forecasting wording."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "Sources [8] and [4] give these titles with the dates 2026-12-10 and 2026-10-22."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "All four quoted phrases appear in sources [3] and [6], so reading revenue operations as the likely priority is a fair inference."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The posting title, its November date and both quotes match sources [3] and [6]."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.192633,
+ "ms": 5811
+}

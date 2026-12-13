@@ -1,0 +1,61 @@
+{
+ "account": "MongoDB",
+ "split": "briefs",
+ "brief_model": "claude-haiku",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "326a28d1bec45559",
+ "input_hash": "b50509fe77b671ad",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:40:07+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 15551,
+    "input_tokens": 2,
+    "output_tokens": 2060,
+    "cache_write_tokens": 27182,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.1294122
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "overreaches",
+    "reason": "The four cited dates fall within 30 days, but these selected sources can't show that only four postings were published in that time on a board with 441 open roles."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-12-09 date and the quoted words match [2], which is the newest of the listed postings."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-12-08 date and the quoted requirement match [10]."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "Both quotes match [2] and [11], and the hedged inference about pipeline, revenue and Salesforce work is a fair reading of the cited postings."
+   },
+   "E": {
+    "verdict": "overreaches",
+    "reason": "The titles, months and quotes match, but [2] gives the Sales Development role's focus as leadership, development and performance culture, with pipeline revenue as only one part of its partnering work."
+   }
+  },
+  "verdict": "overreaches",
+  "needs_review": false
+ },
+ "cost_usd": 0.129412,
+ "ms": 15551
+}

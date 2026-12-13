@@ -1,0 +1,61 @@
+{
+ "account": "Loadsmart",
+ "split": "briefs",
+ "brief_model": "claude-opus",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "518aafceb6de30d7",
+ "input_hash": "563f9abe22c34fff",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:39:28+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 7259,
+    "input_tokens": 2,
+    "output_tokens": 980,
+    "cache_write_tokens": 18967,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.0857522
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "Both titles and dates match the postings behind [2] and [8]."
+   },
+   "W2": {
+    "verdict": "overreaches",
+    "reason": "The titles and age match, but the full texts show one Europe demand generation role posted in English and German, not two distinct roles."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The title, date and quoted Salesloft duty match the GTM Engineer posting."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "The three postings and the quoted duty match, and a priority on sales is a fair, hedged reading of them."
+   },
+   "E": {
+    "verdict": "overreaches",
+    "reason": "The sales and Salesloft details match, but \"two demand generation roles\" counts one role posted in English and German as two."
+   }
+  },
+  "verdict": "overreaches",
+  "needs_review": false
+ },
+ "cost_usd": 0.085752,
+ "ms": 7259
+}

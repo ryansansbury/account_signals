@@ -1,0 +1,391 @@
+{
+ "account": "OpenSpace",
+ "model": "claude-sonnet",
+ "label": "Claude Sonnet 5.5",
+ "split": "dev",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "448e1595ccea1e58",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T16:57:43+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "OpenSpace had 12 open roles on its public job board on 2026-12-13. The US held 0% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s912b9f3016",
+   "title": "Deal Desk Analyst",
+   "excerpt": "Deal Desk Analyst",
+   "posted": "2026-11-16",
+   "posting_id": "greenhouse:openspace:8200991003",
+   "family": "salesops"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "sb35d3fbde6",
+   "title": "Sales Operations Manager",
+   "excerpt": "Sales Operations Manager",
+   "posted": "2026-08-21",
+   "posting_id": "greenhouse:openspace:7930340003",
+   "family": "salesops"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "sd3d32ce50c",
+   "title": "Sales Operations Manager",
+   "excerpt": "Partner directly with Sales leaders to support the forecasting cadence, inspect pipeline, identify risks, and drive forecast accuracy, opportunity hygiene, and adherence to sales processes.",
+   "posted": "2026-08-21",
+   "posting_id": "greenhouse:openspace:7930340003",
+   "family": "forecasting"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s2763572fc0",
+   "title": "Deal Desk Analyst",
+   "excerpt": "Hands-on experience creating customer quotes or order forms in Salesforce and a CPQ solution (Salesforce CPQ or comparable system) strongly preferred; candidates with equivalent order-form systems experience may be considered.",
+   "posted": "2026-11-16",
+   "posting_id": "greenhouse:openspace:8200991003",
+   "family": "stack"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s5400273e41",
+   "title": "Deal Desk Analyst",
+   "excerpt": "This role is suited to a detail-oriented, collaborative professional who already knows how to work in Salesforce and a CPQ/order-form workflow and is motivated to develop deeper skills in commercial contracting and deal execution.",
+   "posted": "2026-11-16",
+   "posting_id": "greenhouse:openspace:8200991003",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s562f48f269",
+   "title": "Sales Operations Manager",
+   "excerpt": "The role: The Sales Operations Manager will own and optimizes core sales operational workflows, Salesforce forecasting hygiene and acts as an architect for scalable reporting and applies and maintains sales infrastructure tools…",
+   "posted": "2026-08-21",
+   "posting_id": "greenhouse:openspace:7930340003",
+   "family": "stack"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "sc2c37d8ab9",
+   "title": "Sr. Account Executive I",
+   "excerpt": "Sr. Account Executive I",
+   "posted": "2026-12-01",
+   "posting_id": "greenhouse:openspace:8221857003",
+   "family": "pace"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "s891c5122ad",
+   "title": "Inside Sales Representative",
+   "excerpt": "Inside Sales Representative",
+   "posted": "2026-10-26",
+   "posting_id": "greenhouse:openspace:8045084003",
+   "family": "pace"
+  },
+  "9": {
+   "kind": "signal",
+   "sid": "s6a960a2f1c",
+   "title": "Inside Sales Representative",
+   "excerpt": "Inside Sales Representative",
+   "posted": "2026-10-22",
+   "posting_id": "greenhouse:openspace:8040476003",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"A \\\"Deal Desk Analyst\\\" posting published 2026-11-16 says hands-on experience creating \\\"customer quotes or order forms in Salesforce and a CPQ solution\\\" is \\\"strongly preferred\\\" [1][4].\"}, {\"text\": \"A \\\"Sales Operations Manager\\\" posting published 2026-08-21 asks the hire to \\\"support the forecasting cadence, inspect pipeline, identify risks, and drive forecast accuracy\\\" and to own \\\"Salesforce forecasting hygiene\\\" [2][3][6].\"}, {\"text\": \"The board also shows a \\\"Sr. Account Executive I\\\" posting published 2026-12-01 and two \\\"Inside Sales Representative\\\" postings published 2026-10-22 and 2026-10-26 [7][8][9].\"}], \"priority\": {\"text\": \"The likely priority is revenue work that these postings describe as driving \\\"forecast accuracy, opportunity hygiene, and adherence to sales processes\\\" and creating \\\"customer quotes or order forms\\\" [3][4].\"}, \"questions\": [\"How does your team run the forecasting cadence today?\", \"How do quotes and order forms move through your Salesforce workflow today?\", \"What would you like the sales operations and deal desk hires to take on first?\"], \"unknowns\": [\"Which CPQ or order-form system is in use\", \"Who makes decisions on revenue operations\", \"Size of the sales team\", \"Interest in outside help\"], \"first_touch\": {\"subject\": \"Forecasting and deal desk work at OpenSpace\", \"body\": \"Hi {first_name},\\n\\nI saw your \\\"Sales Operations Manager\\\" posting from August and your \\\"Deal Desk Analyst\\\" posting from November. The August one includes work to \\\"support the forecasting cadence\\\" and \\\"inspect pipeline\\\". The November one says hands-on experience creating \\\"customer quotes or order forms in Salesforce and a CPQ solution\\\" is \\\"strongly preferred\\\".\\n\\nI work with a team that provides pipeline reporting and forecasting services. How does your team run the forecasting cadence today?\\n\\n{sender_name}\", \"cites\": [1, 2, 3, 4]}}",
+   "meta": {
+    "ms": 18014,
+    "input_tokens": 2,
+    "output_tokens": 2580,
+    "cache_write_tokens": 7395,
+    "cache_read_tokens": 1545,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.05553849999999999
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "A \"Deal Desk Analyst\" posting published 2026-11-16 says hands-on experience creating \"customer quotes or order forms in Salesforce and a CPQ solution\" is \"strongly preferred\" [1][4]."
+     },
+     {
+      "text": "A \"Sales Operations Manager\" posting published 2026-08-21 asks the hire to \"support the forecasting cadence, inspect pipeline, identify risks, and drive forecast accuracy\" and to own \"Salesforce forecasting hygiene\" [2][3][6]."
+     },
+     {
+      "text": "The board also shows a \"Sr. Account Executive I\" posting published 2026-12-01 and two \"Inside Sales Representative\" postings published 2026-10-22 and 2026-10-26 [7][8][9]."
+     }
+    ],
+    "priority": {
+     "text": "The likely priority is revenue work that these postings describe as driving \"forecast accuracy, opportunity hygiene, and adherence to sales processes\" and creating \"customer quotes or order forms\" [3][4]."
+    },
+    "questions": [
+     "How does your team run the forecasting cadence today?",
+     "How do quotes and order forms move through your Salesforce workflow today?",
+     "What would you like the sales operations and deal desk hires to take on first?"
+    ],
+    "unknowns": [
+     "Which CPQ or order-form system is in use",
+     "Who makes decisions on revenue operations",
+     "Size of the sales team",
+     "Interest in outside help"
+    ],
+    "first_touch": {
+     "subject": "Forecasting and deal desk work at OpenSpace",
+     "body": "Hi {first_name},\n\nI saw your \"Sales Operations Manager\" posting from August and your \"Deal Desk Analyst\" posting from November. The August one includes work to \"support the forecasting cadence\" and \"inspect pipeline\". The November one says hands-on experience creating \"customer quotes or order forms in Salesforce and a CPQ solution\" is \"strongly preferred\".\n\nI work with a team that provides pipeline reporting and forecasting services. How does your team run the forecasting cadence today?\n\n{sender_name}",
+     "cites": [
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "A \"Deal Desk Analyst\" posting published 2026-11-16 says hands-on experience creating \"customer quotes or order forms in Salesforce and a CPQ solution\" is \"strongly preferred\" [1][4].",
+      "cites": [
+       1,
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "A \"Sales Operations Manager\" posting published 2026-08-21 asks the hire to \"support the forecasting cadence, inspect pipeline, identify risks, and drive forecast accuracy\" and to own \"Salesforce forecasting hygiene\" [2][3][6].",
+      "cites": [
+       2,
+       3,
+       6
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The board also shows a \"Sr. Account Executive I\" posting published 2026-12-01 and two \"Inside Sales Representative\" postings published 2026-10-22 and 2026-10-26 [7][8][9].",
+      "cites": [
+       7,
+       8,
+       9
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The likely priority is revenue work that these postings describe as driving \"forecast accuracy, opportunity hygiene, and adherence to sales processes\" and creating \"customer quotes or order forms\" [3][4].",
+      "cites": [
+       3,
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How does your team run the forecasting cadence today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How do quotes and order forms move through your Salesforce workflow today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What would you like the sales operations and deal desk hires to take on first?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Which CPQ or order-form system is in use",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Who makes decisions on revenue operations",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Size of the sales team",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Interest in outside help",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw your \"Sales Operations Manager\" posting from August and your \"Deal Desk Analyst\" posting from November. The August one includes work to \"support the forecasting cadence\" and \"inspect pipeline\". The November one says hands-on experience creating \"customer quotes or order forms in Salesforce and a CPQ solution\" is \"strongly preferred\".\n\nI work with a team that provides pipeline reporting and forecasting services. How does your team run the forecasting cadence today?\n\n{sender_name}",
+      "cites": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "A \"Deal Desk Analyst\" posting published 2026-11-16 says hands-on experience creating \"customer quotes or order forms in Salesforce and a CPQ solution\" is \"strongly preferred\" [1][4]."
+    },
+    {
+     "text": "A \"Sales Operations Manager\" posting published 2026-08-21 asks the hire to \"support the forecasting cadence, inspect pipeline, identify risks, and drive forecast accuracy\" and to own \"Salesforce forecasting hygiene\" [2][3][6]."
+    },
+    {
+     "text": "The board also shows a \"Sr. Account Executive I\" posting published 2026-12-01 and two \"Inside Sales Representative\" postings published 2026-10-22 and 2026-10-26 [7][8][9]."
+    }
+   ],
+   "priority": {
+    "text": "The likely priority is revenue work that these postings describe as driving \"forecast accuracy, opportunity hygiene, and adherence to sales processes\" and creating \"customer quotes or order forms\" [3][4]."
+   },
+   "questions": [
+    "How does your team run the forecasting cadence today?",
+    "How do quotes and order forms move through your Salesforce workflow today?",
+    "What would you like the sales operations and deal desk hires to take on first?"
+   ],
+   "unknowns": [
+    "Which CPQ or order-form system is in use",
+    "Who makes decisions on revenue operations",
+    "Size of the sales team",
+    "Interest in outside help"
+   ],
+   "first_touch": {
+    "subject": "Forecasting and deal desk work at OpenSpace",
+    "body": "Hi {first_name},\n\nI saw your \"Sales Operations Manager\" posting from August and your \"Deal Desk Analyst\" posting from November. The August one includes work to \"support the forecasting cadence\" and \"inspect pipeline\". The November one says hands-on experience creating \"customer quotes or order forms in Salesforce and a CPQ solution\" is \"strongly preferred\".\n\nI work with a team that provides pipeline reporting and forecasting services. How does your team run the forecasting cadence today?\n\n{sender_name}",
+    "cites": [
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "A \"Deal Desk Analyst\" posting published 2026-11-16 says hands-on experience creating \"customer quotes or order forms in Salesforce and a CPQ solution\" is \"strongly preferred\" [1][4].",
+     "cites": [
+      1,
+      4
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "A \"Sales Operations Manager\" posting published 2026-08-21 asks the hire to \"support the forecasting cadence, inspect pipeline, identify risks, and drive forecast accuracy\" and to own \"Salesforce forecasting hygiene\" [2][3][6].",
+     "cites": [
+      2,
+      3,
+      6
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The board also shows a \"Sr. Account Executive I\" posting published 2026-12-01 and two \"Inside Sales Representative\" postings published 2026-10-22 and 2026-10-26 [7][8][9].",
+     "cites": [
+      7,
+      8,
+      9
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The likely priority is revenue work that these postings describe as driving \"forecast accuracy, opportunity hygiene, and adherence to sales processes\" and creating \"customer quotes or order forms\" [3][4].",
+     "cites": [
+      3,
+      4
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How does your team run the forecasting cadence today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How do quotes and order forms move through your Salesforce workflow today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What would you like the sales operations and deal desk hires to take on first?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Which CPQ or order-form system is in use",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Who makes decisions on revenue operations",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Size of the sales team",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Interest in outside help",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI saw your \"Sales Operations Manager\" posting from August and your \"Deal Desk Analyst\" posting from November. The August one includes work to \"support the forecasting cadence\" and \"inspect pipeline\". The November one says hands-on experience creating \"customer quotes or order forms in Salesforce and a CPQ solution\" is \"strongly preferred\".\n\nI work with a team that provides pipeline reporting and forecasting services. How does your team run the forecasting cadence today?\n\n{sender_name}",
+     "cites": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.055538,
+ "ms": 18014
+}

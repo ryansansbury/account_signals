@@ -1,0 +1,61 @@
+{
+ "account": "Motive",
+ "split": "briefs",
+ "brief_model": "claude-opus",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "0f22e8a0a35c865f",
+ "input_hash": "c9af06ac1aca77ec",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:40:14+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 5955,
+    "input_tokens": 2,
+    "output_tokens": 850,
+    "cache_write_tokens": 29276,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.1256882
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "All three titles match their sources, and their dates of December 2 and 10 fall within 30 days of the read date."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The December 10 publication date is 3 days before the read date, and the quote matches the posting."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The posting names \"CRM tools (Salesforce)\" for tracking partner leads, deal registration and revenue attribution."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "Both quotes match their cited postings, and calling them a likely priority is a fair inference."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The titles, the quote, the December timing and the shared December 10 publication date all match the cited postings."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.125688,
+ "ms": 5955
+}

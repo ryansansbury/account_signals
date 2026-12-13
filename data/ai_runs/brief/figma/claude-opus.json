@@ -1,0 +1,390 @@
+{
+ "account": "Figma",
+ "model": "claude-opus",
+ "label": "Claude Opus 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "433c5d8ba76a196e",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:04:53+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Figma had 147 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was San Francisco, CA. The US held 26% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s5e8f18ca4c",
+   "title": "Director, Sales Operations",
+   "excerpt": "Director, Sales Operations",
+   "posted": "2026-12-08",
+   "posting_id": "greenhouse:figma:6279008004",
+   "family": "salesops"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "s3e4962ff9d",
+   "title": "Director, Sales Operations",
+   "excerpt": "Lead the regional operating cadence, including forecast inspection and rollups, pipeline and performance reviews, and monthly and quarterly business reviews.",
+   "posted": "2026-12-08",
+   "posting_id": "greenhouse:figma:6279008004",
+   "family": "forecasting"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "sff62105450",
+   "title": "Manager, Deal Desk (London, United Kingdom)",
+   "excerpt": "Manager, Deal Desk (London, United Kingdom)",
+   "posted": "2026-11-20",
+   "posting_id": "greenhouse:figma:6264943004",
+   "family": "salesops"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "sf073fbda0c",
+   "title": "Sales Operations Manager",
+   "excerpt": "Assist the forecasting process for Mid-Market, Enterprise & Strategic, bringing rigor and repeatability to pipeline reviews .",
+   "posted": "2026-10-28",
+   "posting_id": "greenhouse:figma:6235320004",
+   "family": "forecasting"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s00e9865ca7",
+   "title": "Sales Operations Manager",
+   "excerpt": "Strong analytical and technical skills, with proven expertise in Salesforce, SQL and BI tools (specifically Sigma).",
+   "posted": "2026-10-28",
+   "posting_id": "greenhouse:figma:6235320004",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s07ff3f9147",
+   "title": "Data & Integration Engineer, Business Systems",
+   "excerpt": "While it’s not required, it’s an added plus if you also have: Experience with dbt, Airflow, or comparable transformation and orchestration tools, as well as change data capture, streaming pipelines, schema evolution, and historical backfills.",
+   "posted": "2026-10-27",
+   "posting_id": "greenhouse:figma:6233040004",
+   "family": "stack"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "s40da92d54b",
+   "title": "Manager, Strategic Finance",
+   "excerpt": "Proficiency with financial planning tools (e.g., Pigment, Anaplan, Hyperion, Adaptive) or HRIS/Procure-to-Pay systems.",
+   "posted": "2026-11-13",
+   "posting_id": "greenhouse:figma:6252853004",
+   "family": "stack"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "s72c59fe345",
+   "title": "Account Executive, Emerging Enterprise",
+   "excerpt": "Account Executive, Emerging Enterprise",
+   "posted": "2026-12-08",
+   "posting_id": "greenhouse:figma:6280374004",
+   "family": "pace"
+  },
+  "9": {
+   "kind": "signal",
+   "sid": "sb375b78a54",
+   "title": "Product Marketing Manager, [name removed]",
+   "excerpt": "Product Marketing Manager, [name removed]",
+   "posted": "2026-12-08",
+   "posting_id": "greenhouse:figma:6281209004",
+   "family": "pace"
+  },
+  "10": {
+   "kind": "signal",
+   "sid": "sd9d9a3c963",
+   "title": "Marketing Engineer, GTM",
+   "excerpt": "Marketing Engineer, GTM",
+   "posted": "2026-12-08",
+   "posting_id": "greenhouse:figma:6280180004",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Figma published a \\\"Director, Sales Operations\\\" posting on 2026-12-08 that asks someone to \\\"Lead the regional operating cadence\\\" through \\\"forecast inspection and rollups\\\" and \\\"pipeline and performance reviews\\\" [1][2].\"}, {\"text\": \"A \\\"Sales Operations Manager\\\" posting from 2026-10-28 asks someone to \\\"Assist the forecasting process\\\" and lists \\\"Salesforce\\\" and \\\"Sigma\\\" in the expertise it seeks [4][5].\"}, {\"text\": \"A \\\"Manager, Deal Desk (London, United Kingdom)\\\" posting went up on 2026-11-20 [3].\"}], \"priority\": {\"text\": \"Figma's likely priority is its sales operating cadence of \\\"forecast inspection and rollups\\\" and \\\"pipeline reviews\\\" across its sales teams [2][4].\"}, \"questions\": [\"How does the regional operating cadence run today from forecast to quarterly business review?\", \"What would the new sales operations leaders want to change first in forecasting and pipeline reviews?\", \"How do the deal desk and sales operations teams share work on deals and reporting?\"], \"unknowns\": [\"Size of the current sales operations team\", \"How Salesforce data feeds forecast rollups today\", \"Which regions the new director will cover\", \"Timeline and budget for any outside help\"], \"first_touch\": {\"subject\": \"Sales operations hiring at Figma\", \"body\": \"Hi {first_name},\\n\\nI saw that Figma posted a \\\"Director, Sales Operations\\\" role in December. It asks someone to \\\"Lead the regional operating cadence\\\" and names \\\"forecast inspection and rollups\\\" as part of that work. A \\\"Sales Operations Manager\\\" posting from October also mentions \\\"pipeline reviews\\\" and the forecasting process.\\n\\nOur team works with revenue teams on forecasting and pipeline reporting. How is the forecast cadence set up across regions today?\\n\\n{sender_name}\", \"cites\": [1, 2, 4]}}",
+   "meta": {
+    "ms": 21426,
+    "input_tokens": 2,
+    "output_tokens": 2420,
+    "cache_write_tokens": 7441,
+    "cache_read_tokens": 1546,
+    "model": "claude-opus-5-5",
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.1082452
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Figma published a \"Director, Sales Operations\" posting on 2026-12-08 that asks someone to \"Lead the regional operating cadence\" through \"forecast inspection and rollups\" and \"pipeline and performance reviews\" [1][2]."
+     },
+     {
+      "text": "A \"Sales Operations Manager\" posting from 2026-10-28 asks someone to \"Assist the forecasting process\" and lists \"Salesforce\" and \"Sigma\" in the expertise it seeks [4][5]."
+     },
+     {
+      "text": "A \"Manager, Deal Desk (London, United Kingdom)\" posting went up on 2026-11-20 [3]."
+     }
+    ],
+    "priority": {
+     "text": "Figma's likely priority is its sales operating cadence of \"forecast inspection and rollups\" and \"pipeline reviews\" across its sales teams [2][4]."
+    },
+    "questions": [
+     "How does the regional operating cadence run today from forecast to quarterly business review?",
+     "What would the new sales operations leaders want to change first in forecasting and pipeline reviews?",
+     "How do the deal desk and sales operations teams share work on deals and reporting?"
+    ],
+    "unknowns": [
+     "Size of the current sales operations team",
+     "How Salesforce data feeds forecast rollups today",
+     "Which regions the new director will cover",
+     "Timeline and budget for any outside help"
+    ],
+    "first_touch": {
+     "subject": "Sales operations hiring at Figma",
+     "body": "Hi {first_name},\n\nI saw that Figma posted a \"Director, Sales Operations\" role in December. It asks someone to \"Lead the regional operating cadence\" and names \"forecast inspection and rollups\" as part of that work. A \"Sales Operations Manager\" posting from October also mentions \"pipeline reviews\" and the forecasting process.\n\nOur team works with revenue teams on forecasting and pipeline reporting. How is the forecast cadence set up across regions today?\n\n{sender_name}",
+     "cites": [
+      1,
+      2,
+      4
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Figma published a \"Director, Sales Operations\" posting on 2026-12-08 that asks someone to \"Lead the regional operating cadence\" through \"forecast inspection and rollups\" and \"pipeline and performance reviews\" [1][2].",
+      "cites": [
+       1,
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "A \"Sales Operations Manager\" posting from 2026-10-28 asks someone to \"Assist the forecasting process\" and lists \"Salesforce\" and \"Sigma\" in the expertise it seeks [4][5].",
+      "cites": [
+       4,
+       5
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "A \"Manager, Deal Desk (London, United Kingdom)\" posting went up on 2026-11-20 [3].",
+      "cites": [
+       3
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "Figma's likely priority is its sales operating cadence of \"forecast inspection and rollups\" and \"pipeline reviews\" across its sales teams [2][4].",
+      "cites": [
+       2,
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How does the regional operating cadence run today from forecast to quarterly business review?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What would the new sales operations leaders want to change first in forecasting and pipeline reviews?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How do the deal desk and sales operations teams share work on deals and reporting?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Size of the current sales operations team",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "How Salesforce data feeds forecast rollups today",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Which regions the new director will cover",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Timeline and budget for any outside help",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw that Figma posted a \"Director, Sales Operations\" role in December. It asks someone to \"Lead the regional operating cadence\" and names \"forecast inspection and rollups\" as part of that work. A \"Sales Operations Manager\" posting from October also mentions \"pipeline reviews\" and the forecasting process.\n\nOur team works with revenue teams on forecasting and pipeline reporting. How is the forecast cadence set up across regions today?\n\n{sender_name}",
+      "cites": [
+       1,
+       2,
+       4
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "Figma published a \"Director, Sales Operations\" posting on 2026-12-08 that asks someone to \"Lead the regional operating cadence\" through \"forecast inspection and rollups\" and \"pipeline and performance reviews\" [1][2]."
+    },
+    {
+     "text": "A \"Sales Operations Manager\" posting from 2026-10-28 asks someone to \"Assist the forecasting process\" and lists \"Salesforce\" and \"Sigma\" in the expertise it seeks [4][5]."
+    },
+    {
+     "text": "A \"Manager, Deal Desk (London, United Kingdom)\" posting went up on 2026-11-20 [3]."
+    }
+   ],
+   "priority": {
+    "text": "Figma's likely priority is its sales operating cadence of \"forecast inspection and rollups\" and \"pipeline reviews\" across its sales teams [2][4]."
+   },
+   "questions": [
+    "How does the regional operating cadence run today from forecast to quarterly business review?",
+    "What would the new sales operations leaders want to change first in forecasting and pipeline reviews?",
+    "How do the deal desk and sales operations teams share work on deals and reporting?"
+   ],
+   "unknowns": [
+    "Size of the current sales operations team",
+    "How Salesforce data feeds forecast rollups today",
+    "Which regions the new director will cover",
+    "Timeline and budget for any outside help"
+   ],
+   "first_touch": {
+    "subject": "Sales operations hiring at Figma",
+    "body": "Hi {first_name},\n\nI saw that Figma posted a \"Director, Sales Operations\" role in December. It asks someone to \"Lead the regional operating cadence\" and names \"forecast inspection and rollups\" as part of that work. A \"Sales Operations Manager\" posting from October also mentions \"pipeline reviews\" and the forecasting process.\n\nOur team works with revenue teams on forecasting and pipeline reporting. How is the forecast cadence set up across regions today?\n\n{sender_name}",
+    "cites": [
+     1,
+     2,
+     4
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "Figma published a \"Director, Sales Operations\" posting on 2026-12-08 that asks someone to \"Lead the regional operating cadence\" through \"forecast inspection and rollups\" and \"pipeline and performance reviews\" [1][2].",
+     "cites": [
+      1,
+      2
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "A \"Sales Operations Manager\" posting from 2026-10-28 asks someone to \"Assist the forecasting process\" and lists \"Salesforce\" and \"Sigma\" in the expertise it seeks [4][5].",
+     "cites": [
+      4,
+      5
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "A \"Manager, Deal Desk (London, United Kingdom)\" posting went up on 2026-11-20 [3].",
+     "cites": [
+      3
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "Figma's likely priority is its sales operating cadence of \"forecast inspection and rollups\" and \"pipeline reviews\" across its sales teams [2][4].",
+     "cites": [
+      2,
+      4
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How does the regional operating cadence run today from forecast to quarterly business review?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What would the new sales operations leaders want to change first in forecasting and pipeline reviews?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How do the deal desk and sales operations teams share work on deals and reporting?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Size of the current sales operations team",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "How Salesforce data feeds forecast rollups today",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Which regions the new director will cover",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Timeline and budget for any outside help",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI saw that Figma posted a \"Director, Sales Operations\" role in December. It asks someone to \"Lead the regional operating cadence\" and names \"forecast inspection and rollups\" as part of that work. A \"Sales Operations Manager\" posting from October also mentions \"pipeline reviews\" and the forecasting process.\n\nOur team works with revenue teams on forecasting and pipeline reporting. How is the forecast cadence set up across regions today?\n\n{sender_name}",
+     "cites": [
+      1,
+      2,
+      4
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.108245,
+ "ms": 21426
+}

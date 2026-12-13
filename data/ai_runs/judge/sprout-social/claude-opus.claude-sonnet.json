@@ -1,0 +1,61 @@
+{
+ "account": "Sprout Social",
+ "split": "briefs",
+ "brief_model": "claude-opus",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "9003c5065fc31792",
+ "input_hash": "4a3922c21467ef09",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:41:52+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 7033,
+    "input_tokens": 2,
+    "output_tokens": 1059,
+    "cache_write_tokens": 26253,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.11568619999999999
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-11-09 date and the Gong Forecasting UAT quote match the posting."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-11-19 date, the team name and the Salesforce IT quote match the posting."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The posting dates of 2026-12-10, 2026-11-13 and 2026-12-02 all fall within 30 days of the 2026-12-13 read date."
+   },
+   "P": {
+    "verdict": "overreaches",
+    "reason": "The quote matches, but one six-month UAT milestone does not show forecasting is the priority when the same posting gives more weight to CPQ evaluation and attribution work."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The posting titles, the November date, both quotes and the GTM systems context match the cited postings."
+   }
+  },
+  "verdict": "overreaches",
+  "needs_review": false
+ },
+ "cost_usd": 0.115686,
+ "ms": 7033
+}

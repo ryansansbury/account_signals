@@ -1,0 +1,61 @@
+{
+ "account": "Xometry",
+ "split": "briefs",
+ "brief_model": "claude-sonnet",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "8dcc8889ef4bf0fc",
+ "input_hash": "3205f7db83ede5f6",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:42:41+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 6747,
+    "input_tokens": 2,
+    "output_tokens": 953,
+    "cache_write_tokens": 24251,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.10661820000000001
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-11-05 date and the quoted words about quota and forecasting models match the posting."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-10-16 date, the Salesforce engineering partnership and the quoted rebuild wording match the posting."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The source line for [6] gives the same title and the 2026-10-21 date."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "Both quotes match the cited postings, and naming this sales operations work as a likely priority is a fair, hedged inference."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The posting titles, the November and October months and both quotes match the cited postings."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.106618,
+ "ms": 6747
+}

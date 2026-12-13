@@ -1,0 +1,61 @@
+{
+ "account": "Rubrik",
+ "split": "briefs",
+ "brief_model": "claude-haiku",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "af05c942fea29579",
+ "input_hash": "e58705f6820935c1",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:41:37+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 13264,
+    "input_tokens": 2,
+    "output_tokens": 1816,
+    "cache_write_tokens": 28080,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.1305642
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The count of 197 open roles, the public job board and the date all match source [0]."
+   },
+   "W2": {
+    "verdict": "overreaches",
+    "reason": "All six cited dates fall within 30 days, but the wording presents six as the total, which a selection from a board of 197 open roles does not show."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The Sales Operations posting is dated 2026-11-02 and contains both quoted phrases."
+   },
+   "P": {
+    "verdict": "overreaches",
+    "reason": "A Japan-specific operations role and a partner sales role's pipeline and data duties do not show that this work is a likely priority for the whole account."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The role titles, November dates and quoted phrases match the cited postings."
+   }
+  },
+  "verdict": "overreaches",
+  "needs_review": false
+ },
+ "cost_usd": 0.130564,
+ "ms": 13264
+}

@@ -1,0 +1,400 @@
+{
+ "account": "Dropbox",
+ "model": "claude-sonnet",
+ "label": "Claude Sonnet 5.5",
+ "split": "dev",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "9caf829783e215a1",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T16:56:29+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Dropbox had 64 open roles on its public job board on 2026-12-13. The US held 81% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s38b5811f45",
+   "title": "Marketing Analytics Manager, Revenue Operations",
+   "excerpt": "Marketing Analytics Manager, Revenue Operations",
+   "posted": "2026-11-25",
+   "posting_id": "greenhouse:dropbox:8366660",
+   "family": "revops"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "s71b300ae4b",
+   "title": "Marketing Analytics Manager, Revenue Operations",
+   "excerpt": "Marketing Analytics Manager, Revenue Operations",
+   "posted": "2026-11-25",
+   "posting_id": "greenhouse:dropbox:8366661",
+   "family": "revops"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "sc4813217fd",
+   "title": "Strategic Program Manager, GTM Growth",
+   "excerpt": "Dropbox is expanding its role in the infrastructure that powers applications and AI.",
+   "posted": "2026-12-09",
+   "posting_id": "greenhouse:dropbox:8430521",
+   "family": "territory"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s069545279e",
+   "title": "Strategic Account Executive, DBX Platform",
+   "excerpt": "As a Strategic Account Executive, you will own a named greenfield territory of AI labs, AI-native application companies, generative media and physical AI companies, and data-intensive enterprises.",
+   "posted": "2026-12-04",
+   "posting_id": "greenhouse:dropbox:8430106",
+   "family": "territory"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s1210012fa6",
+   "title": "Marketing Analytics Manager, Revenue Operations",
+   "excerpt": "Experience working with Salesforce data and familiarity with Marketo or another B2B marketing automation platform.",
+   "posted": "2026-11-25",
+   "posting_id": "greenhouse:dropbox:8366661",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s2dc468093d",
+   "title": "Global Collections Analyst Intern",
+   "excerpt": "Assist with the Accounts Receivable ticketing queue and maintain it on a daily basis (Zendesk, HighRadius & accounts-receivable email alias).",
+   "posted": "2026-12-10",
+   "posting_id": "greenhouse:dropbox:8471857",
+   "family": "stack"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "s6ec0f79bf3",
+   "title": "Software Asset Management Analyst",
+   "excerpt": "Administer and configure JSM (Jira Service Management) Assets.",
+   "posted": "2026-11-30",
+   "posting_id": "greenhouse:dropbox:8328496",
+   "family": "stack"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "s1d1c54e13b",
+   "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
+   "excerpt": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
+   "posted": "2026-12-10",
+   "posting_id": "greenhouse:dropbox:8301490",
+   "family": "pace"
+  },
+  "9": {
+   "kind": "signal",
+   "sid": "s63ef013efb",
+   "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
+   "excerpt": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
+   "posted": "2026-12-10",
+   "posting_id": "greenhouse:dropbox:8301489",
+   "family": "pace"
+  },
+  "10": {
+   "kind": "signal",
+   "sid": "s4441835901",
+   "title": "Account Executive",
+   "excerpt": "Account Executive",
+   "posted": "2026-12-07",
+   "posting_id": "greenhouse:dropbox:8433783",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Dropbox published two postings titled \\\"Marketing Analytics Manager, Revenue Operations\\\" on 2026-11-25 [1][2].\"}, {\"text\": \"One of them asks for \\\"Experience working with Salesforce data and familiarity with Marketo or another B2B marketing automation platform\\\" [5].\"}, {\"text\": \"The \\\"Strategic Account Executive, DBX Platform\\\" posting from 2026-12-04 says the person in the role \\\"will own a named greenfield territory of AI labs, AI-native application companies, generative media and physical AI companies, and data-intensive enterprises\\\" [4].\"}], \"priority\": {\"text\": \"Dropbox's likely priority is work with \\\"Salesforce data\\\" under \\\"Revenue Operations\\\" and selling in a \\\"named greenfield territory\\\" [4][5].\", \"cites\": [4, 5]}, \"questions\": [\"What will the \\\"Marketing Analytics Manager, Revenue Operations\\\" role focus on first?\", \"How does your team use Salesforce data today?\", \"How are you approaching planning for the \\\"named greenfield territory\\\" in the DBX Platform role?\"], \"unknowns\": [\"Whether the two same-titled postings are separate openings\", \"Who leads revenue operations\", \"Timing for filling these roles\", \"Any current outside help with Salesforce or territory planning\"], \"first_touch\": {\"subject\": \"Your November Revenue Operations postings\", \"body\": \"Hi {first_name},\\n\\nI saw two Dropbox postings in November titled \\\"Marketing Analytics Manager, Revenue Operations\\\". One asks for \\\"Experience working with Salesforce data\\\". A December posting for a \\\"Strategic Account Executive, DBX Platform\\\" also describes a \\\"named greenfield territory\\\".\\n\\nI work with a team that offers revenue operations services like CRM cleanup, pipeline reporting, and territory planning.\\n\\nIs Salesforce data a big part of your team's work today?\\n\\n{sender_name}\", \"cites\": [1, 2, 4, 5]}}",
+   "meta": {
+    "ms": 19870,
+    "input_tokens": 2,
+    "output_tokens": 2710,
+    "cache_write_tokens": 8934,
+    "cache_read_tokens": 0,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.06284000000000001
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Dropbox published two postings titled \"Marketing Analytics Manager, Revenue Operations\" on 2026-11-25 [1][2]."
+     },
+     {
+      "text": "One of them asks for \"Experience working with Salesforce data and familiarity with Marketo or another B2B marketing automation platform\" [5]."
+     },
+     {
+      "text": "The \"Strategic Account Executive, DBX Platform\" posting from 2026-12-04 says the person in the role \"will own a named greenfield territory of AI labs, AI-native application companies, generative media and physical AI companies, and data-intensive enterprises\" [4]."
+     }
+    ],
+    "priority": {
+     "text": "Dropbox's likely priority is work with \"Salesforce data\" under \"Revenue Operations\" and selling in a \"named greenfield territory\" [4][5].",
+     "cites": [
+      4,
+      5
+     ]
+    },
+    "questions": [
+     "What will the \"Marketing Analytics Manager, Revenue Operations\" role focus on first?",
+     "How does your team use Salesforce data today?",
+     "How are you approaching planning for the \"named greenfield territory\" in the DBX Platform role?"
+    ],
+    "unknowns": [
+     "Whether the two same-titled postings are separate openings",
+     "Who leads revenue operations",
+     "Timing for filling these roles",
+     "Any current outside help with Salesforce or territory planning"
+    ],
+    "first_touch": {
+     "subject": "Your November Revenue Operations postings",
+     "body": "Hi {first_name},\n\nI saw two Dropbox postings in November titled \"Marketing Analytics Manager, Revenue Operations\". One asks for \"Experience working with Salesforce data\". A December posting for a \"Strategic Account Executive, DBX Platform\" also describes a \"named greenfield territory\".\n\nI work with a team that offers revenue operations services like CRM cleanup, pipeline reporting, and territory planning.\n\nIs Salesforce data a big part of your team's work today?\n\n{sender_name}",
+     "cites": [
+      1,
+      2,
+      4,
+      5
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Dropbox published two postings titled \"Marketing Analytics Manager, Revenue Operations\" on 2026-11-25 [1][2].",
+      "cites": [
+       1,
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "One of them asks for \"Experience working with Salesforce data and familiarity with Marketo or another B2B marketing automation platform\" [5].",
+      "cites": [
+       5
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Strategic Account Executive, DBX Platform\" posting from 2026-12-04 says the person in the role \"will own a named greenfield territory of AI labs, AI-native application companies, generative media and physical AI companies, and data-intensive enterprises\" [4].",
+      "cites": [
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "Dropbox's likely priority is work with \"Salesforce data\" under \"Revenue Operations\" and selling in a \"named greenfield territory\" [4][5].",
+      "cites": [
+       4,
+       5
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What will the \"Marketing Analytics Manager, Revenue Operations\" role focus on first?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How does your team use Salesforce data today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How are you approaching planning for the \"named greenfield territory\" in the DBX Platform role?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether the two same-titled postings are separate openings",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Who leads revenue operations",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Timing for filling these roles",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Any current outside help with Salesforce or territory planning",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw two Dropbox postings in November titled \"Marketing Analytics Manager, Revenue Operations\". One asks for \"Experience working with Salesforce data\". A December posting for a \"Strategic Account Executive, DBX Platform\" also describes a \"named greenfield territory\".\n\nI work with a team that offers revenue operations services like CRM cleanup, pipeline reporting, and territory planning.\n\nIs Salesforce data a big part of your team's work today?\n\n{sender_name}",
+      "cites": [
+       1,
+       2,
+       4,
+       5
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "Dropbox published two postings titled \"Marketing Analytics Manager, Revenue Operations\" on 2026-11-25 [1][2]."
+    },
+    {
+     "text": "One of them asks for \"Experience working with Salesforce data and familiarity with Marketo or another B2B marketing automation platform\" [5]."
+    },
+    {
+     "text": "The \"Strategic Account Executive, DBX Platform\" posting from 2026-12-04 says the person in the role \"will own a named greenfield territory of AI labs, AI-native application companies, generative media and physical AI companies, and data-intensive enterprises\" [4]."
+    }
+   ],
+   "priority": {
+    "text": "Dropbox's likely priority is work with \"Salesforce data\" under \"Revenue Operations\" and selling in a \"named greenfield territory\" [4][5].",
+    "cites": [
+     4,
+     5
+    ]
+   },
+   "questions": [
+    "What will the \"Marketing Analytics Manager, Revenue Operations\" role focus on first?",
+    "How does your team use Salesforce data today?",
+    "How are you approaching planning for the \"named greenfield territory\" in the DBX Platform role?"
+   ],
+   "unknowns": [
+    "Whether the two same-titled postings are separate openings",
+    "Who leads revenue operations",
+    "Timing for filling these roles",
+    "Any current outside help with Salesforce or territory planning"
+   ],
+   "first_touch": {
+    "subject": "Your November Revenue Operations postings",
+    "body": "Hi {first_name},\n\nI saw two Dropbox postings in November titled \"Marketing Analytics Manager, Revenue Operations\". One asks for \"Experience working with Salesforce data\". A December posting for a \"Strategic Account Executive, DBX Platform\" also describes a \"named greenfield territory\".\n\nI work with a team that offers revenue operations services like CRM cleanup, pipeline reporting, and territory planning.\n\nIs Salesforce data a big part of your team's work today?\n\n{sender_name}",
+    "cites": [
+     1,
+     2,
+     4,
+     5
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "Dropbox published two postings titled \"Marketing Analytics Manager, Revenue Operations\" on 2026-11-25 [1][2].",
+     "cites": [
+      1,
+      2
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "One of them asks for \"Experience working with Salesforce data and familiarity with Marketo or another B2B marketing automation platform\" [5].",
+     "cites": [
+      5
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Strategic Account Executive, DBX Platform\" posting from 2026-12-04 says the person in the role \"will own a named greenfield territory of AI labs, AI-native application companies, generative media and physical AI companies, and data-intensive enterprises\" [4].",
+     "cites": [
+      4
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "Dropbox's likely priority is work with \"Salesforce data\" under \"Revenue Operations\" and selling in a \"named greenfield territory\" [4][5].",
+     "cites": [
+      4,
+      5
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What will the \"Marketing Analytics Manager, Revenue Operations\" role focus on first?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How does your team use Salesforce data today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How are you approaching planning for the \"named greenfield territory\" in the DBX Platform role?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Whether the two same-titled postings are separate openings",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Who leads revenue operations",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Timing for filling these roles",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Any current outside help with Salesforce or territory planning",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI saw two Dropbox postings in November titled \"Marketing Analytics Manager, Revenue Operations\". One asks for \"Experience working with Salesforce data\". A December posting for a \"Strategic Account Executive, DBX Platform\" also describes a \"named greenfield territory\".\n\nI work with a team that offers revenue operations services like CRM cleanup, pipeline reporting, and territory planning.\n\nIs Salesforce data a big part of your team's work today?\n\n{sender_name}",
+     "cites": [
+      1,
+      2,
+      4,
+      5
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.06284,
+ "ms": 19870
+}

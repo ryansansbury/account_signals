@@ -1,0 +1,402 @@
+{
+ "account": "MongoDB",
+ "model": "claude-haiku",
+ "label": "Claude Haiku 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "326a28d1bec45559",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:24:56+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "MongoDB had 441 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was New York, NY. The US held 34% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s5dd0f0f03f",
+   "title": "Manager, GTM Operations",
+   "excerpt": "Manager, GTM Operations",
+   "posted": "2026-11-25",
+   "posting_id": "greenhouse:mongodb:8411524",
+   "family": "revops"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "s34217ee1f7",
+   "title": "Manager, Sales Development - GCP",
+   "excerpt": "…across our sales organization, you will be a crucial part of uncovering new opportunities, determining how to unlock new territories, and driving revenue into our pipeline.",
+   "posted": "2026-12-09",
+   "posting_id": "greenhouse:mongodb:8468225",
+   "family": "territory"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s33b54ab821",
+   "title": "SVP, Revenue Marketing",
+   "excerpt": "Marketing-sourced revenue: Own the sales-led marketing revenue target, regional forecasts, and performance; Anticipate pipeline gaps, diagnose performance, and adjust investment and execution to deliver the number.",
+   "posted": "2026-10-28",
+   "posting_id": "greenhouse:mongodb:8331479",
+   "family": "forecasting"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s671fcc15de",
+   "title": "SVP, Revenue Marketing",
+   "excerpt": "SVP, Revenue Marketing",
+   "posted": "2026-10-28",
+   "posting_id": "greenhouse:mongodb:8331479",
+   "family": "leadership"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "sbab36ef9aa",
+   "title": "Senior Manager, Revenue",
+   "excerpt": "…revenue treatment for new and existing product offerings, maintains controls over revenue reporting, and supports revenue forecasting and analytics.",
+   "posted": "2026-09-21",
+   "posting_id": "greenhouse:mongodb:8201521",
+   "family": "forecasting"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s32704d2f28",
+   "title": "Senior Sales Compensation Engineer",
+   "excerpt": "Senior Sales Compensation Engineer",
+   "posted": "2026-09-11",
+   "posting_id": "greenhouse:mongodb:8121701",
+   "family": "salesops"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "s275ed94b59",
+   "title": "Salesforce Developer III",
+   "excerpt": "Salesforce Developer III",
+   "posted": "2026-09-10",
+   "posting_id": "greenhouse:mongodb:8122751",
+   "family": "crm"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "s7dd39f2ae2",
+   "title": "Commercial Growth Account Executive - Acquisition",
+   "excerpt": "MongoDB is expanding its presence in the Israeli startup ecosystem.",
+   "posted": "2026-08-21",
+   "posting_id": "greenhouse:mongodb:8143761",
+   "family": "territory"
+  },
+  "9": {
+   "kind": "signal",
+   "sid": "s08f668a6ea",
+   "title": "Senior Salesforce Developer",
+   "excerpt": "Senior Salesforce Developer",
+   "posted": "2026-07-14",
+   "posting_id": "greenhouse:mongodb:8008794",
+   "family": "crm"
+  },
+  "10": {
+   "kind": "signal",
+   "sid": "s01fbbd6bfe",
+   "title": "Deal Strategy Manager",
+   "excerpt": "Advanced proficiency in MS Excel and Salesforce; experience with CPQ or deal desk systems a plus.",
+   "posted": "2026-12-08",
+   "posting_id": "greenhouse:mongodb:8418896",
+   "family": "stack"
+  },
+  "11": {
+   "kind": "signal",
+   "sid": "s0406a39f0e",
+   "title": "Account Executive - Mid Market (Spanish Speaker)",
+   "excerpt": "Run a data-driven discovery process, structure and forecast consumption and commitment deals, and keep a disciplined pipeline in Salesforce.",
+   "posted": "2026-11-26",
+   "posting_id": "greenhouse:mongodb:8418808",
+   "family": "stack"
+  },
+  "12": {
+   "kind": "signal",
+   "sid": "s15a86e3c52",
+   "title": "Senior Manager, Revenue",
+   "excerpt": "Experience with ERP and CRM systems; NetSuite and Salesforce experience preferred.",
+   "posted": "2026-09-21",
+   "posting_id": "greenhouse:mongodb:8201521",
+   "family": "stack"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Four postings were published in the last 30 days [1][2][10][11].\"}, {\"text\": \"The newest is \\\"Manager, Sales Development - GCP\\\" from 2026-12-09, and it asks for \\\"driving revenue into our pipeline\\\" [2].\"}, {\"text\": \"The \\\"Deal Strategy Manager\\\" posting from 2026-12-08 lists \\\"Advanced proficiency in MS Excel and Salesforce\\\" [10].\"}], \"priority\": {\"text\": \"The likely priority is revenue work on the pipeline and in Salesforce, and the postings describe it in \\\"driving revenue into our pipeline\\\" and \\\"keep a disciplined pipeline in Salesforce\\\" [2][10][11].\"}, \"questions\": [\"Which team will own the new territory work tied to the Sales Development role?\", \"How does the team currently manage its pipeline and forecast?\", \"Are CPQ or deal desk tools in use today?\"], \"unknowns\": [\"Whether these roles are new or backfills\", \"Team size and the current Salesforce setup\", \"How many of the roles are in revenue work\"], \"first_touch\": {\"subject\": \"Revenue work in MongoDB's recent job posts\", \"body\": \"Hi {first_name},\\n\\nI noticed several recent postings on MongoDB's job board. In November you posted \\\"Manager, GTM Operations\\\" and a mid market role that asks for \\\"keep a disciplined pipeline in Salesforce.\\\" In December you posted a \\\"Deal Strategy Manager\\\" role and a Sales Development role focused on \\\"driving revenue into our pipeline.\\\"\\n\\nThat points to a lot of work around pipeline and Salesforce. Which of those areas is your team focused on this quarter?\\n\\n{sender_name}\", \"cites\": [1, 2, 10, 11]}}",
+   "meta": {
+    "ms": 35278,
+    "input_tokens": 2,
+    "output_tokens": 8173,
+    "cache_write_tokens": 7598,
+    "cache_read_tokens": 1546,
+    "model": "claude-haiku-5-5",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.00562176
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Four postings were published in the last 30 days [1][2][10][11]."
+     },
+     {
+      "text": "The newest is \"Manager, Sales Development - GCP\" from 2026-12-09, and it asks for \"driving revenue into our pipeline\" [2]."
+     },
+     {
+      "text": "The \"Deal Strategy Manager\" posting from 2026-12-08 lists \"Advanced proficiency in MS Excel and Salesforce\" [10]."
+     }
+    ],
+    "priority": {
+     "text": "The likely priority is revenue work on the pipeline and in Salesforce, and the postings describe it in \"driving revenue into our pipeline\" and \"keep a disciplined pipeline in Salesforce\" [2][10][11]."
+    },
+    "questions": [
+     "Which team will own the new territory work tied to the Sales Development role?",
+     "How does the team currently manage its pipeline and forecast?",
+     "Are CPQ or deal desk tools in use today?"
+    ],
+    "unknowns": [
+     "Whether these roles are new or backfills",
+     "Team size and the current Salesforce setup",
+     "How many of the roles are in revenue work"
+    ],
+    "first_touch": {
+     "subject": "Revenue work in MongoDB's recent job posts",
+     "body": "Hi {first_name},\n\nI noticed several recent postings on MongoDB's job board. In November you posted \"Manager, GTM Operations\" and a mid market role that asks for \"keep a disciplined pipeline in Salesforce.\" In December you posted a \"Deal Strategy Manager\" role and a Sales Development role focused on \"driving revenue into our pipeline.\"\n\nThat points to a lot of work around pipeline and Salesforce. Which of those areas is your team focused on this quarter?\n\n{sender_name}",
+     "cites": [
+      1,
+      2,
+      10,
+      11
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Four postings were published in the last 30 days [1][2][10][11].",
+      "cites": [
+       1,
+       2,
+       10,
+       11
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The newest is \"Manager, Sales Development - GCP\" from 2026-12-09, and it asks for \"driving revenue into our pipeline\" [2].",
+      "cites": [
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Deal Strategy Manager\" posting from 2026-12-08 lists \"Advanced proficiency in MS Excel and Salesforce\" [10].",
+      "cites": [
+       10
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The likely priority is revenue work on the pipeline and in Salesforce, and the postings describe it in \"driving revenue into our pipeline\" and \"keep a disciplined pipeline in Salesforce\" [2][10][11].",
+      "cites": [
+       2,
+       10,
+       11
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Which team will own the new territory work tied to the Sales Development role?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How does the team currently manage its pipeline and forecast?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Are CPQ or deal desk tools in use today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether these roles are new or backfills",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Team size and the current Salesforce setup",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "How many of the roles are in revenue work",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI noticed several recent postings on MongoDB's job board. In November you posted \"Manager, GTM Operations\" and a mid market role that asks for \"keep a disciplined pipeline in Salesforce.\" In December you posted a \"Deal Strategy Manager\" role and a Sales Development role focused on \"driving revenue into our pipeline.\"\n\nThat points to a lot of work around pipeline and Salesforce. Which of those areas is your team focused on this quarter?\n\n{sender_name}",
+      "cites": [
+       1,
+       2,
+       10,
+       11
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "Four postings were published in the last 30 days [1][2][10][11]."
+    },
+    {
+     "text": "The newest is \"Manager, Sales Development - GCP\" from 2026-12-09, and it asks for \"driving revenue into our pipeline\" [2]."
+    },
+    {
+     "text": "The \"Deal Strategy Manager\" posting from 2026-12-08 lists \"Advanced proficiency in MS Excel and Salesforce\" [10]."
+    }
+   ],
+   "priority": {
+    "text": "The likely priority is revenue work on the pipeline and in Salesforce, and the postings describe it in \"driving revenue into our pipeline\" and \"keep a disciplined pipeline in Salesforce\" [2][10][11]."
+   },
+   "questions": [
+    "Which team will own the new territory work tied to the Sales Development role?",
+    "How does the team currently manage its pipeline and forecast?",
+    "Are CPQ or deal desk tools in use today?"
+   ],
+   "unknowns": [
+    "Whether these roles are new or backfills",
+    "Team size and the current Salesforce setup",
+    "How many of the roles are in revenue work"
+   ],
+   "first_touch": {
+    "subject": "Revenue work in MongoDB's recent job posts",
+    "body": "Hi {first_name},\n\nI noticed several recent postings on MongoDB's job board. In November you posted \"Manager, GTM Operations\" and a mid market role that asks for \"keep a disciplined pipeline in Salesforce.\" In December you posted a \"Deal Strategy Manager\" role and a Sales Development role focused on \"driving revenue into our pipeline.\"\n\nThat points to a lot of work around pipeline and Salesforce. Which of those areas is your team focused on this quarter?\n\n{sender_name}",
+    "cites": [
+     1,
+     2,
+     10,
+     11
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "Four postings were published in the last 30 days [1][2][10][11].",
+     "cites": [
+      1,
+      2,
+      10,
+      11
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The newest is \"Manager, Sales Development - GCP\" from 2026-12-09, and it asks for \"driving revenue into our pipeline\" [2].",
+     "cites": [
+      2
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Deal Strategy Manager\" posting from 2026-12-08 lists \"Advanced proficiency in MS Excel and Salesforce\" [10].",
+     "cites": [
+      10
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The likely priority is revenue work on the pipeline and in Salesforce, and the postings describe it in \"driving revenue into our pipeline\" and \"keep a disciplined pipeline in Salesforce\" [2][10][11].",
+     "cites": [
+      2,
+      10,
+      11
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Which team will own the new territory work tied to the Sales Development role?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How does the team currently manage its pipeline and forecast?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Are CPQ or deal desk tools in use today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Whether these roles are new or backfills",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Team size and the current Salesforce setup",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "How many of the roles are in revenue work",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI noticed several recent postings on MongoDB's job board. In November you posted \"Manager, GTM Operations\" and a mid market role that asks for \"keep a disciplined pipeline in Salesforce.\" In December you posted a \"Deal Strategy Manager\" role and a Sales Development role focused on \"driving revenue into our pipeline.\"\n\nThat points to a lot of work around pipeline and Salesforce. Which of those areas is your team focused on this quarter?\n\n{sender_name}",
+     "cites": [
+      1,
+      2,
+      10,
+      11
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.005622,
+ "ms": 35278
+}

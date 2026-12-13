@@ -1,0 +1,61 @@
+{
+ "account": "Verkada",
+ "split": "briefs",
+ "brief_model": "claude-haiku",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "d4974acca30cfa1d",
+ "input_hash": "b2d86a3e8549fa79",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:42:23+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 7316,
+    "input_tokens": 2,
+    "output_tokens": 1045,
+    "cache_write_tokens": 32000,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.1385342
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The count of 336 open roles and the date match source [0]."
+   },
+   "W2": {
+    "verdict": "overreaches",
+    "reason": "All nine cited postings fall within 30 days, but they are a selection from 336 open roles and don't show that only nine went up in that period."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "Both titles and their 2026-12-09 publication date match sources [6] and [10]."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "Both quoted phrases appear in the cited postings, and a priority on new-business revenue is a fair, hedged reading of them."
+   },
+   "E": {
+    "verdict": "wrong",
+    "reason": "The Southern California posting is dated 2026-11-24, before the Toronto posting of 2026-12-04, so it did not follow it."
+   }
+  },
+  "verdict": "wrong",
+  "needs_review": false
+ },
+ "cost_usd": 0.138534,
+ "ms": 7316
+}

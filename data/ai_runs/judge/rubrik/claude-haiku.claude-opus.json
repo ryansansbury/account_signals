@@ -1,0 +1,61 @@
+{
+ "account": "Rubrik",
+ "split": "briefs",
+ "brief_model": "claude-haiku",
+ "judge": "claude-opus",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "af05c942fea29579",
+ "input_hash": "e58705f6820935c1",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Opus 5.5",
+ "recorded_at": "2026-12-13T17:41:26+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 5986,
+    "input_tokens": 2,
+    "output_tokens": 727,
+    "cache_write_tokens": 28076,
+    "cache_read_tokens": 803,
+    "model": "claude-opus-5-5",
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.2393166
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "Source [0] gives 197 open roles on the public job board on 2026-12-13."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The six cited postings are dated between 2026-11-24 and 2026-12-10, all within 30 days of the read date, and no other source falls in that window."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The Sales Operations posting is dated 2026-11-02, and its full text includes both \"forecast process\" and \"pipeline hygiene.\""
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "The forecast process and pipeline hygiene appear in [2][3], and clean Salesforce data appears in [6], so a revenue operations priority is a fair reading."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The Sales Operations role is dated 2026-11-02 and the GSI Account Executive role 2026-11-24, both in November, and the quoted phrases match the postings."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.239317,
+ "ms": 5986
+}

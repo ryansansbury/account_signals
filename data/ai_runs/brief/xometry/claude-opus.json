@@ -1,0 +1,414 @@
+{
+ "account": "Xometry",
+ "model": "claude-opus",
+ "label": "Claude Opus 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "8dcc8889ef4bf0fc",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:03:40+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Xometry had 144 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was North Bethesda, MD. The US held 81% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s4389bf19a3",
+   "title": "Staff Data Engineer (Analytics Engineer)",
+   "excerpt": "Staff Data Engineer (Analytics Engineer)",
+   "posted": "2026-11-24",
+   "posting_id": "greenhouse:xometry:5308759007",
+   "family": "analytics"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "se7b7e205d2",
+   "title": "Staff Data Engineer (Analytics Engineer)",
+   "excerpt": "Staff Data Engineer (Analytics Engineer)",
+   "posted": "2026-11-24",
+   "posting_id": "greenhouse:xometry:5308760007",
+   "family": "analytics"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s7f5b49ecd3",
+   "title": "Senior Sales Operations Analyst",
+   "excerpt": "Senior Sales Operations Analyst",
+   "posted": "2026-11-05",
+   "posting_id": "greenhouse:xometry:5286505007",
+   "family": "salesops"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s8c6fc31161",
+   "title": "Director of Global Revenue Accounting",
+   "excerpt": "Partner with FP&A on revenue flux analyses, variance commentary, and forecasting accuracy.",
+   "posted": "2026-11-13",
+   "posting_id": "greenhouse:xometry:5294533007",
+   "family": "forecasting"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s7ef560b799",
+   "title": "Senior Sales Operations Analyst",
+   "excerpt": "In this role, you'll own the Sales analytics function end-to-end — architecting the dashboard and data ecosystem, building the quota and forecasting models the business runs on, and setting the standards other analysts follow.",
+   "posted": "2026-11-05",
+   "posting_id": "greenhouse:xometry:5286505007",
+   "family": "forecasting"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s48d4a33521",
+   "title": "Staff Salesforce Engineer, Thomas",
+   "excerpt": "Staff Salesforce Engineer, Thomas",
+   "posted": "2026-10-21",
+   "posting_id": "greenhouse:xometry:5268775007",
+   "family": "crm"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "s1ae6217988",
+   "title": "Staff Product Manager, Sales Operations",
+   "excerpt": "Staff Product Manager, Sales Operations",
+   "posted": "2026-10-16",
+   "posting_id": "greenhouse:xometry:5264539007",
+   "family": "salesops"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "s0ccd4ba201",
+   "title": "SEC Reporting & Technical Accounting Intern",
+   "excerpt": "Sage Intacct or NetSuite) .",
+   "posted": "2026-12-04",
+   "posting_id": "greenhouse:xometry:5317427007",
+   "family": "stack"
+  },
+  "9": {
+   "kind": "signal",
+   "sid": "s197c628e4b",
+   "title": "Staff Product Manager, Sales Operations",
+   "excerpt": "You will partner with our VP of Sales Operations, commercial leaders, and Salesforce engineering teams to rebuild our core sales tech infrastructure into a unified revenue and account management engine,…",
+   "posted": "2026-10-16",
+   "posting_id": "greenhouse:xometry:5264539007",
+   "family": "stack"
+  },
+  "10": {
+   "kind": "signal",
+   "sid": "s3ad18a145b",
+   "title": "Staff Data Engineer (Analytics Engineer)",
+   "excerpt": "Deep expertise with cloud data warehouses – Snowflake strongly preferred – including optimization, best practices, and performance tuning .",
+   "posted": "2026-11-24",
+   "posting_id": "greenhouse:xometry:5308760007",
+   "family": "stack"
+  },
+  "11": {
+   "kind": "signal",
+   "sid": "s48d49fe86f",
+   "title": "Digital Marketing Account Manager",
+   "excerpt": "Digital Marketing Account Manager",
+   "posted": "2026-12-11",
+   "posting_id": "greenhouse:xometry:5324427007",
+   "family": "pace"
+  },
+  "12": {
+   "kind": "signal",
+   "sid": "s66032e7c07",
+   "title": "Digital Marketing Account Manager",
+   "excerpt": "Digital Marketing Account Manager",
+   "posted": "2026-12-11",
+   "posting_id": "greenhouse:xometry:5324428007",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"The \\\"Senior Sales Operations Analyst\\\" posting from 2026-11-05 says the role includes \\\"building the quota and forecasting models the business runs on\\\" [3][5].\"}, {\"text\": \"The \\\"Staff Product Manager, Sales Operations\\\" posting from 2026-10-16 describes work to \\\"rebuild our core sales tech infrastructure into a unified revenue and account management engine\\\" [7][9].\"}, {\"text\": \"A \\\"Staff Data Engineer (Analytics Engineer)\\\" posting from 2026-11-24 lists \\\"Snowflake strongly preferred\\\" for cloud data warehouses [2][10].\"}], \"priority\": {\"text\": \"Xometry's likely priority is the revenue work these postings describe as \\\"building the quota and forecasting models the business runs on\\\" and a plan to \\\"rebuild our core sales tech infrastructure into a unified revenue and account management engine\\\" [5][9].\"}, \"questions\": [\"How will the new sales analytics function share its quota and forecasting models with sales leaders?\", \"What part of the core sales tech infrastructure rebuild comes first?\", \"How does sales data in Salesforce reach your data warehouse today?\"], \"unknowns\": [\"Current state of Salesforce data\", \"Timeline for the sales tech rebuild\", \"Who owns forecasting today\", \"Size of the sales team\"], \"first_touch\": {\"subject\": \"Your sales operations hiring this fall\", \"body\": \"Hi {first_name},\\n\\nI saw the \\\"Senior Sales Operations Analyst\\\" posting from November. It talks about building \\\"the quota and forecasting models the business runs on\\\" for the team.\\n\\nI also noticed the \\\"Staff Product Manager, Sales Operations\\\" posting from October. That one mentions a plan to \\\"rebuild our core sales tech infrastructure into a unified revenue and account management engine\\\" with Salesforce engineering.\\n\\nWe help teams with CRM cleanup and migration, pipeline reporting, and forecasting.\\n\\nWho is leading the sales tech rebuild on your side?\\n\\n{sender_name}\", \"cites\": [3, 5, 7, 9]}}",
+   "meta": {
+    "ms": 19413,
+    "input_tokens": 2,
+    "output_tokens": 2242,
+    "cache_write_tokens": 7529,
+    "cache_read_tokens": 1546,
+    "model": "claude-opus-5-5",
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.10538920000000002
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "The \"Senior Sales Operations Analyst\" posting from 2026-11-05 says the role includes \"building the quota and forecasting models the business runs on\" [3][5]."
+     },
+     {
+      "text": "The \"Staff Product Manager, Sales Operations\" posting from 2026-10-16 describes work to \"rebuild our core sales tech infrastructure into a unified revenue and account management engine\" [7][9]."
+     },
+     {
+      "text": "A \"Staff Data Engineer (Analytics Engineer)\" posting from 2026-11-24 lists \"Snowflake strongly preferred\" for cloud data warehouses [2][10]."
+     }
+    ],
+    "priority": {
+     "text": "Xometry's likely priority is the revenue work these postings describe as \"building the quota and forecasting models the business runs on\" and a plan to \"rebuild our core sales tech infrastructure into a unified revenue and account management engine\" [5][9]."
+    },
+    "questions": [
+     "How will the new sales analytics function share its quota and forecasting models with sales leaders?",
+     "What part of the core sales tech infrastructure rebuild comes first?",
+     "How does sales data in Salesforce reach your data warehouse today?"
+    ],
+    "unknowns": [
+     "Current state of Salesforce data",
+     "Timeline for the sales tech rebuild",
+     "Who owns forecasting today",
+     "Size of the sales team"
+    ],
+    "first_touch": {
+     "subject": "Your sales operations hiring this fall",
+     "body": "Hi {first_name},\n\nI saw the \"Senior Sales Operations Analyst\" posting from November. It talks about building \"the quota and forecasting models the business runs on\" for the team.\n\nI also noticed the \"Staff Product Manager, Sales Operations\" posting from October. That one mentions a plan to \"rebuild our core sales tech infrastructure into a unified revenue and account management engine\" with Salesforce engineering.\n\nWe help teams with CRM cleanup and migration, pipeline reporting, and forecasting.\n\nWho is leading the sales tech rebuild on your side?\n\n{sender_name}",
+     "cites": [
+      3,
+      5,
+      7,
+      9
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "The \"Senior Sales Operations Analyst\" posting from 2026-11-05 says the role includes \"building the quota and forecasting models the business runs on\" [3][5].",
+      "cites": [
+       3,
+       5
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Staff Product Manager, Sales Operations\" posting from 2026-10-16 describes work to \"rebuild our core sales tech infrastructure into a unified revenue and account management engine\" [7][9].",
+      "cites": [
+       7,
+       9
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "A \"Staff Data Engineer (Analytics Engineer)\" posting from 2026-11-24 lists \"Snowflake strongly preferred\" for cloud data warehouses [2][10].",
+      "cites": [
+       2,
+       10
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "Xometry's likely priority is the revenue work these postings describe as \"building the quota and forecasting models the business runs on\" and a plan to \"rebuild our core sales tech infrastructure into a unified revenue and account management engine\" [5][9].",
+      "cites": [
+       5,
+       9
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How will the new sales analytics function share its quota and forecasting models with sales leaders?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What part of the core sales tech infrastructure rebuild comes first?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How does sales data in Salesforce reach your data warehouse today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Current state of Salesforce data",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Timeline for the sales tech rebuild",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Who owns forecasting today",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Size of the sales team",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw the \"Senior Sales Operations Analyst\" posting from November. It talks about building \"the quota and forecasting models the business runs on\" for the team.\n\nI also noticed the \"Staff Product Manager, Sales Operations\" posting from October. That one mentions a plan to \"rebuild our core sales tech infrastructure into a unified revenue and account management engine\" with Salesforce engineering.\n\nWe help teams with CRM cleanup and migration, pipeline reporting, and forecasting.\n\nWho is leading the sales tech rebuild on your side?\n\n{sender_name}",
+      "cites": [
+       3,
+       5,
+       7,
+       9
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "The \"Senior Sales Operations Analyst\" posting from 2026-11-05 says the role includes \"building the quota and forecasting models the business runs on\" [3][5]."
+    },
+    {
+     "text": "The \"Staff Product Manager, Sales Operations\" posting from 2026-10-16 describes work to \"rebuild our core sales tech infrastructure into a unified revenue and account management engine\" [7][9]."
+    },
+    {
+     "text": "A \"Staff Data Engineer (Analytics Engineer)\" posting from 2026-11-24 lists \"Snowflake strongly preferred\" for cloud data warehouses [2][10]."
+    }
+   ],
+   "priority": {
+    "text": "Xometry's likely priority is the revenue work these postings describe as \"building the quota and forecasting models the business runs on\" and a plan to \"rebuild our core sales tech infrastructure into a unified revenue and account management engine\" [5][9]."
+   },
+   "questions": [
+    "How will the new sales analytics function share its quota and forecasting models with sales leaders?",
+    "What part of the core sales tech infrastructure rebuild comes first?",
+    "How does sales data in Salesforce reach your data warehouse today?"
+   ],
+   "unknowns": [
+    "Current state of Salesforce data",
+    "Timeline for the sales tech rebuild",
+    "Who owns forecasting today",
+    "Size of the sales team"
+   ],
+   "first_touch": {
+    "subject": "Your sales operations hiring this fall",
+    "body": "Hi {first_name},\n\nI saw the \"Senior Sales Operations Analyst\" posting from November. It talks about building \"the quota and forecasting models the business runs on\" for the team.\n\nI also noticed the \"Staff Product Manager, Sales Operations\" posting from October. That one mentions a plan to \"rebuild our core sales tech infrastructure into a unified revenue and account management engine\" with Salesforce engineering.\n\nWe help teams with CRM cleanup and migration, pipeline reporting, and forecasting.\n\nWho is leading the sales tech rebuild on your side?\n\n{sender_name}",
+    "cites": [
+     3,
+     5,
+     7,
+     9
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "The \"Senior Sales Operations Analyst\" posting from 2026-11-05 says the role includes \"building the quota and forecasting models the business runs on\" [3][5].",
+     "cites": [
+      3,
+      5
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Staff Product Manager, Sales Operations\" posting from 2026-10-16 describes work to \"rebuild our core sales tech infrastructure into a unified revenue and account management engine\" [7][9].",
+     "cites": [
+      7,
+      9
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "A \"Staff Data Engineer (Analytics Engineer)\" posting from 2026-11-24 lists \"Snowflake strongly preferred\" for cloud data warehouses [2][10].",
+     "cites": [
+      2,
+      10
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "Xometry's likely priority is the revenue work these postings describe as \"building the quota and forecasting models the business runs on\" and a plan to \"rebuild our core sales tech infrastructure into a unified revenue and account management engine\" [5][9].",
+     "cites": [
+      5,
+      9
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How will the new sales analytics function share its quota and forecasting models with sales leaders?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What part of the core sales tech infrastructure rebuild comes first?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How does sales data in Salesforce reach your data warehouse today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Current state of Salesforce data",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Timeline for the sales tech rebuild",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Who owns forecasting today",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Size of the sales team",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI saw the \"Senior Sales Operations Analyst\" posting from November. It talks about building \"the quota and forecasting models the business runs on\" for the team.\n\nI also noticed the \"Staff Product Manager, Sales Operations\" posting from October. That one mentions a plan to \"rebuild our core sales tech infrastructure into a unified revenue and account management engine\" with Salesforce engineering.\n\nWe help teams with CRM cleanup and migration, pipeline reporting, and forecasting.\n\nWho is leading the sales tech rebuild on your side?\n\n{sender_name}",
+     "cites": [
+      3,
+      5,
+      7,
+      9
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.105389,
+ "ms": 19413
+}

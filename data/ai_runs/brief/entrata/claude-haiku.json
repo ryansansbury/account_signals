@@ -1,0 +1,316 @@
+{
+ "account": "Entrata",
+ "model": "claude-haiku",
+ "label": "Claude Haiku 5.5",
+ "split": "dev",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "cefccdafd0041dd4",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:00:24+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Entrata had 32 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was Lehi, UT. The US held 56% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s11c2fe25a0",
+   "title": "Deal Desk Analyst II",
+   "excerpt": "Deal Desk Analyst II",
+   "posted": "2026-11-16",
+   "posting_id": "lever:entrata:722a854d-d4a8-48c3-8a7f-c40b5d7ed503",
+   "family": "salesops"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "s01c813c3ad",
+   "title": "Regional Vice President of Sales, East Region (IC-Enterprise)",
+   "excerpt": "Regional Vice President of Sales, East Region (IC-Enterprise)",
+   "posted": "2026-04-01",
+   "posting_id": "lever:entrata:dd699465-497c-49a2-8720-000db1d1feb0",
+   "family": "leadership"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s8573332578",
+   "title": "Sr Legal Operations & AI Enablement",
+   "excerpt": "Sr Legal Operations & AI Enablement",
+   "posted": "2026-12-04",
+   "posting_id": "lever:entrata:0402d7e4-15e8-4160-9445-c0e34fced898",
+   "family": "pace"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s8f66c14bac",
+   "title": "Regional Vice President Product Sales (AI)",
+   "excerpt": "Regional Vice President Product Sales (AI)",
+   "posted": "2026-10-06",
+   "posting_id": "lever:entrata:f91be6ec-b3b9-4bc4-a9a2-05246f32acb7",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Entrata's public job board listed 32 open roles on 2026-12-13 [0].\"}, {\"text\": \"The posting \\\"Deal Desk Analyst II\\\" was created 27 days before the read date [1].\"}, {\"text\": \"A \\\"Regional Vice President Product Sales (AI)\\\" posting was created on 2026-10-06 [4], and a sales leadership posting for the East Region was created on 2026-04-01 [2].\"}], \"priority\": {\"text\": \"The account's likely priority is the revenue work the cited postings describe, and those postings cover deal desk work in \\\"Deal Desk Analyst II\\\" and sales leadership in \\\"Regional Vice President Product Sales (AI)\\\" [1][4].\"}, \"questions\": [\"Which team owns the deal desk work that the \\\"Deal Desk Analyst II\\\" role would support?\", \"How many of the open roles on the board sit on revenue teams?\", \"Is the \\\"Regional Vice President Product Sales (AI)\\\" role meant to add to the sales team or to fill an open seat?\"], \"unknowns\": [\"What the deal desk work involves day to day\", \"Which systems the sales teams use\", \"Whether these roles are still open\"], \"first_touch\": {\"subject\": \"Deal desk and sales roles at Entrata\", \"body\": \"Hi {first_name},\\n\\nI noticed Entrata's job board listed \\\"Deal Desk Analyst II\\\" in November and \\\"Regional Vice President Product Sales (AI)\\\" in October. Both postings point to revenue work, and I would like to hear how your team approaches it. Could you tell me which group owns the deal desk work today?\\n\\n{sender_name}\", \"cites\": [1, 4]}}",
+   "meta": {
+    "ms": 23660,
+    "input_tokens": 2,
+    "output_tokens": 5554,
+    "cache_write_tokens": 6916,
+    "cache_read_tokens": 1546,
+    "model": "claude-haiku-5-5",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.00417586
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Entrata's public job board listed 32 open roles on 2026-12-13 [0]."
+     },
+     {
+      "text": "The posting \"Deal Desk Analyst II\" was created 27 days before the read date [1]."
+     },
+     {
+      "text": "A \"Regional Vice President Product Sales (AI)\" posting was created on 2026-10-06 [4], and a sales leadership posting for the East Region was created on 2026-04-01 [2]."
+     }
+    ],
+    "priority": {
+     "text": "The account's likely priority is the revenue work the cited postings describe, and those postings cover deal desk work in \"Deal Desk Analyst II\" and sales leadership in \"Regional Vice President Product Sales (AI)\" [1][4]."
+    },
+    "questions": [
+     "Which team owns the deal desk work that the \"Deal Desk Analyst II\" role would support?",
+     "How many of the open roles on the board sit on revenue teams?",
+     "Is the \"Regional Vice President Product Sales (AI)\" role meant to add to the sales team or to fill an open seat?"
+    ],
+    "unknowns": [
+     "What the deal desk work involves day to day",
+     "Which systems the sales teams use",
+     "Whether these roles are still open"
+    ],
+    "first_touch": {
+     "subject": "Deal desk and sales roles at Entrata",
+     "body": "Hi {first_name},\n\nI noticed Entrata's job board listed \"Deal Desk Analyst II\" in November and \"Regional Vice President Product Sales (AI)\" in October. Both postings point to revenue work, and I would like to hear how your team approaches it. Could you tell me which group owns the deal desk work today?\n\n{sender_name}",
+     "cites": [
+      1,
+      4
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Entrata's public job board listed 32 open roles on 2026-12-13 [0].",
+      "cites": [
+       0
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The posting \"Deal Desk Analyst II\" was created 27 days before the read date [1].",
+      "cites": [
+       1
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "A \"Regional Vice President Product Sales (AI)\" posting was created on 2026-10-06 [4], and a sales leadership posting for the East Region was created on 2026-04-01 [2].",
+      "cites": [
+       4,
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The account's likely priority is the revenue work the cited postings describe, and those postings cover deal desk work in \"Deal Desk Analyst II\" and sales leadership in \"Regional Vice President Product Sales (AI)\" [1][4].",
+      "cites": [
+       1,
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Which team owns the deal desk work that the \"Deal Desk Analyst II\" role would support?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How many of the open roles on the board sit on revenue teams?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Is the \"Regional Vice President Product Sales (AI)\" role meant to add to the sales team or to fill an open seat?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "What the deal desk work involves day to day",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Which systems the sales teams use",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether these roles are still open",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI noticed Entrata's job board listed \"Deal Desk Analyst II\" in November and \"Regional Vice President Product Sales (AI)\" in October. Both postings point to revenue work, and I would like to hear how your team approaches it. Could you tell me which group owns the deal desk work today?\n\n{sender_name}",
+      "cites": [
+       1,
+       4
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "Entrata's public job board listed 32 open roles on 2026-12-13 [0]."
+    },
+    {
+     "text": "The posting \"Deal Desk Analyst II\" was created 27 days before the read date [1]."
+    },
+    {
+     "text": "A \"Regional Vice President Product Sales (AI)\" posting was created on 2026-10-06 [4], and a sales leadership posting for the East Region was created on 2026-04-01 [2]."
+    }
+   ],
+   "priority": {
+    "text": "The account's likely priority is the revenue work the cited postings describe, and those postings cover deal desk work in \"Deal Desk Analyst II\" and sales leadership in \"Regional Vice President Product Sales (AI)\" [1][4]."
+   },
+   "questions": [
+    "Which team owns the deal desk work that the \"Deal Desk Analyst II\" role would support?",
+    "How many of the open roles on the board sit on revenue teams?",
+    "Is the \"Regional Vice President Product Sales (AI)\" role meant to add to the sales team or to fill an open seat?"
+   ],
+   "unknowns": [
+    "What the deal desk work involves day to day",
+    "Which systems the sales teams use",
+    "Whether these roles are still open"
+   ],
+   "first_touch": {
+    "subject": "Deal desk and sales roles at Entrata",
+    "body": "Hi {first_name},\n\nI noticed Entrata's job board listed \"Deal Desk Analyst II\" in November and \"Regional Vice President Product Sales (AI)\" in October. Both postings point to revenue work, and I would like to hear how your team approaches it. Could you tell me which group owns the deal desk work today?\n\n{sender_name}",
+    "cites": [
+     1,
+     4
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "Entrata's public job board listed 32 open roles on 2026-12-13 [0].",
+     "cites": [
+      0
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The posting \"Deal Desk Analyst II\" was created 27 days before the read date [1].",
+     "cites": [
+      1
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "A \"Regional Vice President Product Sales (AI)\" posting was created on 2026-10-06 [4], and a sales leadership posting for the East Region was created on 2026-04-01 [2].",
+     "cites": [
+      4,
+      2
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The account's likely priority is the revenue work the cited postings describe, and those postings cover deal desk work in \"Deal Desk Analyst II\" and sales leadership in \"Regional Vice President Product Sales (AI)\" [1][4].",
+     "cites": [
+      1,
+      4
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Which team owns the deal desk work that the \"Deal Desk Analyst II\" role would support?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How many of the open roles on the board sit on revenue teams?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Is the \"Regional Vice President Product Sales (AI)\" role meant to add to the sales team or to fill an open seat?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "What the deal desk work involves day to day",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Which systems the sales teams use",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Whether these roles are still open",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI noticed Entrata's job board listed \"Deal Desk Analyst II\" in November and \"Regional Vice President Product Sales (AI)\" in October. Both postings point to revenue work, and I would like to hear how your team approaches it. Could you tell me which group owns the deal desk work today?\n\n{sender_name}",
+     "cites": [
+      1,
+      4
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.004176,
+ "ms": 23660
+}

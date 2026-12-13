@@ -1,0 +1,61 @@
+{
+ "account": "Rubrik",
+ "split": "briefs",
+ "brief_model": "claude-opus",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "af05c942fea29579",
+ "input_hash": "57add2bc86865307",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:41:34+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 8116,
+    "input_tokens": 2,
+    "output_tokens": 1117,
+    "cache_write_tokens": 28201,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.12405820000000001
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "Both titles and publication dates match sources [1] and [2]."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The Japan posting says the role will own the forecast process and pipeline hygiene for Japan."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The title, date and both quoted phrases match source [6], including that the work is with each partner."
+   },
+   "P": {
+    "verdict": "overreaches",
+    "reason": "The cited posting describes one Japan role's duties, which does not show that this work is a likely priority for Rubrik as a whole."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The Japan and RubrikX roles, their posting months and the quoted duties match sources [1] to [3]."
+   }
+  },
+  "verdict": "overreaches",
+  "needs_review": false
+ },
+ "cost_usd": 0.124058,
+ "ms": 8116
+}

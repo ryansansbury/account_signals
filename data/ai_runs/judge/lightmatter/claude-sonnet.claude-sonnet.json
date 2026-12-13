@@ -1,0 +1,61 @@
+{
+ "account": "Lightmatter",
+ "split": "briefs",
+ "brief_model": "claude-sonnet",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "1a025417b739ce67",
+ "input_hash": "383fcab5acac062b",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:39:20+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 4749,
+    "input_tokens": 2,
+    "output_tokens": 695,
+    "cache_write_tokens": 16084,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.07137020000000001
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-11-19 date and the forecasting quote all match the posting."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-11-12 date and the quoted ownership of revenue forecasting and sales pipeline auditing match the posting."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The same posting contains the quoted familiarity phrase and lists Salesforce among its example tools."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "All quoted phrases appear in the two cited postings, and a likely priority on forecasting and pipeline work is a fair reading of them."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "Both titles, their November dates and the described forecasting and pipeline duties match the cited postings."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.07137,
+ "ms": 4749
+}

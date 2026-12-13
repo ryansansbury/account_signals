@@ -1,0 +1,408 @@
+{
+ "account": "Xometry",
+ "model": "claude-haiku",
+ "label": "Claude Haiku 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "8dcc8889ef4bf0fc",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:22:34+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Xometry had 144 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was North Bethesda, MD. The US held 81% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s4389bf19a3",
+   "title": "Staff Data Engineer (Analytics Engineer)",
+   "excerpt": "Staff Data Engineer (Analytics Engineer)",
+   "posted": "2026-11-24",
+   "posting_id": "greenhouse:xometry:5308759007",
+   "family": "analytics"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "se7b7e205d2",
+   "title": "Staff Data Engineer (Analytics Engineer)",
+   "excerpt": "Staff Data Engineer (Analytics Engineer)",
+   "posted": "2026-11-24",
+   "posting_id": "greenhouse:xometry:5308760007",
+   "family": "analytics"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s7f5b49ecd3",
+   "title": "Senior Sales Operations Analyst",
+   "excerpt": "Senior Sales Operations Analyst",
+   "posted": "2026-11-05",
+   "posting_id": "greenhouse:xometry:5286505007",
+   "family": "salesops"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s8c6fc31161",
+   "title": "Director of Global Revenue Accounting",
+   "excerpt": "Partner with FP&A on revenue flux analyses, variance commentary, and forecasting accuracy.",
+   "posted": "2026-11-13",
+   "posting_id": "greenhouse:xometry:5294533007",
+   "family": "forecasting"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s7ef560b799",
+   "title": "Senior Sales Operations Analyst",
+   "excerpt": "In this role, you'll own the Sales analytics function end-to-end — architecting the dashboard and data ecosystem, building the quota and forecasting models the business runs on, and setting the standards other analysts follow.",
+   "posted": "2026-11-05",
+   "posting_id": "greenhouse:xometry:5286505007",
+   "family": "forecasting"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s48d4a33521",
+   "title": "Staff Salesforce Engineer, Thomas",
+   "excerpt": "Staff Salesforce Engineer, Thomas",
+   "posted": "2026-10-21",
+   "posting_id": "greenhouse:xometry:5268775007",
+   "family": "crm"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "s1ae6217988",
+   "title": "Staff Product Manager, Sales Operations",
+   "excerpt": "Staff Product Manager, Sales Operations",
+   "posted": "2026-10-16",
+   "posting_id": "greenhouse:xometry:5264539007",
+   "family": "salesops"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "s0ccd4ba201",
+   "title": "SEC Reporting & Technical Accounting Intern",
+   "excerpt": "Sage Intacct or NetSuite) .",
+   "posted": "2026-12-04",
+   "posting_id": "greenhouse:xometry:5317427007",
+   "family": "stack"
+  },
+  "9": {
+   "kind": "signal",
+   "sid": "s197c628e4b",
+   "title": "Staff Product Manager, Sales Operations",
+   "excerpt": "You will partner with our VP of Sales Operations, commercial leaders, and Salesforce engineering teams to rebuild our core sales tech infrastructure into a unified revenue and account management engine,…",
+   "posted": "2026-10-16",
+   "posting_id": "greenhouse:xometry:5264539007",
+   "family": "stack"
+  },
+  "10": {
+   "kind": "signal",
+   "sid": "s3ad18a145b",
+   "title": "Staff Data Engineer (Analytics Engineer)",
+   "excerpt": "Deep expertise with cloud data warehouses – Snowflake strongly preferred – including optimization, best practices, and performance tuning .",
+   "posted": "2026-11-24",
+   "posting_id": "greenhouse:xometry:5308760007",
+   "family": "stack"
+  },
+  "11": {
+   "kind": "signal",
+   "sid": "s48d49fe86f",
+   "title": "Digital Marketing Account Manager",
+   "excerpt": "Digital Marketing Account Manager",
+   "posted": "2026-12-11",
+   "posting_id": "greenhouse:xometry:5324427007",
+   "family": "pace"
+  },
+  "12": {
+   "kind": "signal",
+   "sid": "s66032e7c07",
+   "title": "Digital Marketing Account Manager",
+   "excerpt": "Digital Marketing Account Manager",
+   "posted": "2026-12-11",
+   "posting_id": "greenhouse:xometry:5324428007",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"The account had 144 open roles on its public job board on 2026-12-13 [0].\"}, {\"text\": \"Four postings published between 2026-10-16 and 2026-11-13 touch revenue work through \\\"Staff Product Manager, Sales Operations,\\\" \\\"Senior Sales Operations Analyst,\\\" \\\"Director of Global Revenue Accounting,\\\" and a Salesforce engineering role [3][4][5][6][7][9].\"}, {\"text\": \"The \\\"Director of Global Revenue Accounting\\\" posting reads \\\"Partner with FP&A on revenue flux analyses, variance commentary, and forecasting accuracy\\\" [4].\"}], \"priority\": {\"text\": \"The likely priority is the revenue work that the sales operations postings describe through phrases such as \\\"building the quota and forecasting models the business runs on\\\" and \\\"rebuild our core sales tech infrastructure into a unified revenue and account management engine\\\" [3][5][7][9].\"}, \"questions\": [\"Which team will own the rebuild of the core sales tech infrastructure?\", \"How does the revenue accounting team work with sales operations on forecast accuracy?\", \"Which sales and finance systems will the new hires use day to day?\"], \"unknowns\": [\"Team sizes and budgets behind these roles\", \"Which sales and finance systems the teams use today\", \"Whether these roles are still being filled\"], \"first_touch\": {\"subject\": \"Sales operations roles at Xometry\", \"body\": \"Hi {first_name},\\n\\nYour job board has a few sales operations roles. A \\\"Staff Product Manager, Sales Operations\\\" role went up in October, and it describes helping to \\\"rebuild our core sales tech infrastructure into a unified revenue and account management engine.\\\" A \\\"Senior Sales Operations Analyst\\\" role went up in November, and it describes \\\"building the quota and forecasting models the business runs on.\\\"\\n\\nWho on your team should I speak with about these roles?\\n\\n{sender_name}\", \"cites\": [3, 5, 7, 9]}}",
+   "meta": {
+    "ms": 48727,
+    "input_tokens": 2,
+    "output_tokens": 11530,
+    "cache_write_tokens": 7553,
+    "cache_read_tokens": 1546,
+    "model": "claude-haiku-5-5",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.00729126
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "The account had 144 open roles on its public job board on 2026-12-13 [0]."
+     },
+     {
+      "text": "Four postings published between 2026-10-16 and 2026-11-13 touch revenue work through \"Staff Product Manager, Sales Operations,\" \"Senior Sales Operations Analyst,\" \"Director of Global Revenue Accounting,\" and a Salesforce engineering role [3][4][5][6][7][9]."
+     },
+     {
+      "text": "The \"Director of Global Revenue Accounting\" posting reads \"Partner with FP&A on revenue flux analyses, variance commentary, and forecasting accuracy\" [4]."
+     }
+    ],
+    "priority": {
+     "text": "The likely priority is the revenue work that the sales operations postings describe through phrases such as \"building the quota and forecasting models the business runs on\" and \"rebuild our core sales tech infrastructure into a unified revenue and account management engine\" [3][5][7][9]."
+    },
+    "questions": [
+     "Which team will own the rebuild of the core sales tech infrastructure?",
+     "How does the revenue accounting team work with sales operations on forecast accuracy?",
+     "Which sales and finance systems will the new hires use day to day?"
+    ],
+    "unknowns": [
+     "Team sizes and budgets behind these roles",
+     "Which sales and finance systems the teams use today",
+     "Whether these roles are still being filled"
+    ],
+    "first_touch": {
+     "subject": "Sales operations roles at Xometry",
+     "body": "Hi {first_name},\n\nYour job board has a few sales operations roles. A \"Staff Product Manager, Sales Operations\" role went up in October, and it describes helping to \"rebuild our core sales tech infrastructure into a unified revenue and account management engine.\" A \"Senior Sales Operations Analyst\" role went up in November, and it describes \"building the quota and forecasting models the business runs on.\"\n\nWho on your team should I speak with about these roles?\n\n{sender_name}",
+     "cites": [
+      3,
+      5,
+      7,
+      9
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "The account had 144 open roles on its public job board on 2026-12-13 [0].",
+      "cites": [
+       0
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "Four postings published between 2026-10-16 and 2026-11-13 touch revenue work through \"Staff Product Manager, Sales Operations,\" \"Senior Sales Operations Analyst,\" \"Director of Global Revenue Accounting,\" and a Salesforce engineering role [3][4][5][6][7][9].",
+      "cites": [
+       3,
+       4,
+       5,
+       6,
+       7,
+       9
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Director of Global Revenue Accounting\" posting reads \"Partner with FP&A on revenue flux analyses, variance commentary, and forecasting accuracy\" [4].",
+      "cites": [
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The likely priority is the revenue work that the sales operations postings describe through phrases such as \"building the quota and forecasting models the business runs on\" and \"rebuild our core sales tech infrastructure into a unified revenue and account management engine\" [3][5][7][9].",
+      "cites": [
+       3,
+       5,
+       7,
+       9
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Which team will own the rebuild of the core sales tech infrastructure?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How does the revenue accounting team work with sales operations on forecast accuracy?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Which sales and finance systems will the new hires use day to day?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Team sizes and budgets behind these roles",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Which sales and finance systems the teams use today",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether these roles are still being filled",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nYour job board has a few sales operations roles. A \"Staff Product Manager, Sales Operations\" role went up in October, and it describes helping to \"rebuild our core sales tech infrastructure into a unified revenue and account management engine.\" A \"Senior Sales Operations Analyst\" role went up in November, and it describes \"building the quota and forecasting models the business runs on.\"\n\nWho on your team should I speak with about these roles?\n\n{sender_name}",
+      "cites": [
+       3,
+       5,
+       7,
+       9
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "The account had 144 open roles on its public job board on 2026-12-13 [0]."
+    },
+    {
+     "text": "Four postings published between 2026-10-16 and 2026-11-13 touch revenue work through \"Staff Product Manager, Sales Operations,\" \"Senior Sales Operations Analyst,\" \"Director of Global Revenue Accounting,\" and a Salesforce engineering role [3][4][5][6][7][9]."
+    },
+    {
+     "text": "The \"Director of Global Revenue Accounting\" posting reads \"Partner with FP&A on revenue flux analyses, variance commentary, and forecasting accuracy\" [4]."
+    }
+   ],
+   "priority": {
+    "text": "The likely priority is the revenue work that the sales operations postings describe through phrases such as \"building the quota and forecasting models the business runs on\" and \"rebuild our core sales tech infrastructure into a unified revenue and account management engine\" [3][5][7][9]."
+   },
+   "questions": [
+    "Which team will own the rebuild of the core sales tech infrastructure?",
+    "How does the revenue accounting team work with sales operations on forecast accuracy?",
+    "Which sales and finance systems will the new hires use day to day?"
+   ],
+   "unknowns": [
+    "Team sizes and budgets behind these roles",
+    "Which sales and finance systems the teams use today",
+    "Whether these roles are still being filled"
+   ],
+   "first_touch": {
+    "subject": "Sales operations roles at Xometry",
+    "body": "Hi {first_name},\n\nYour job board has a few sales operations roles. A \"Staff Product Manager, Sales Operations\" role went up in October, and it describes helping to \"rebuild our core sales tech infrastructure into a unified revenue and account management engine.\" A \"Senior Sales Operations Analyst\" role went up in November, and it describes \"building the quota and forecasting models the business runs on.\"\n\nWho on your team should I speak with about these roles?\n\n{sender_name}",
+    "cites": [
+     3,
+     5,
+     7,
+     9
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "The account had 144 open roles on its public job board on 2026-12-13 [0].",
+     "cites": [
+      0
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "Four postings published between 2026-10-16 and 2026-11-13 touch revenue work through \"Staff Product Manager, Sales Operations,\" \"Senior Sales Operations Analyst,\" \"Director of Global Revenue Accounting,\" and a Salesforce engineering role [3][4][5][6][7][9].",
+     "cites": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      9
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Director of Global Revenue Accounting\" posting reads \"Partner with FP&A on revenue flux analyses, variance commentary, and forecasting accuracy\" [4].",
+     "cites": [
+      4
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The likely priority is the revenue work that the sales operations postings describe through phrases such as \"building the quota and forecasting models the business runs on\" and \"rebuild our core sales tech infrastructure into a unified revenue and account management engine\" [3][5][7][9].",
+     "cites": [
+      3,
+      5,
+      7,
+      9
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Which team will own the rebuild of the core sales tech infrastructure?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How does the revenue accounting team work with sales operations on forecast accuracy?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Which sales and finance systems will the new hires use day to day?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Team sizes and budgets behind these roles",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Which sales and finance systems the teams use today",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Whether these roles are still being filled",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nYour job board has a few sales operations roles. A \"Staff Product Manager, Sales Operations\" role went up in October, and it describes helping to \"rebuild our core sales tech infrastructure into a unified revenue and account management engine.\" A \"Senior Sales Operations Analyst\" role went up in November, and it describes \"building the quota and forecasting models the business runs on.\"\n\nWho on your team should I speak with about these roles?\n\n{sender_name}",
+     "cites": [
+      3,
+      5,
+      7,
+      9
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.007291,
+ "ms": 48727
+}

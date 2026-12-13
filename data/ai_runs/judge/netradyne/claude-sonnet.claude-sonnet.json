@@ -1,0 +1,61 @@
+{
+ "account": "Netradyne",
+ "split": "briefs",
+ "brief_model": "claude-sonnet",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "e6fd1bc529fd2db7",
+ "input_hash": "4a0e18d2bde7cc3a",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:40:43+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 6842,
+    "input_tokens": 2,
+    "output_tokens": 959,
+    "cache_write_tokens": 27604,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.12009020000000001
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The title and the 2026-11-09 publication date match source 1."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-09-08 date and the quoted line match the posting behind source 2."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-11-06 date and the quoted Salesforce line match source 6."
+   },
+   "P": {
+    "verdict": "overreaches",
+    "reason": "The postings list these as duties of individual roles, including single bullets on forecasting and record keeping, and do not show that together they are the company's likely revenue priority."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The posting titles, the November and September dates and the quoted forecasting phrase match sources 1 and 2."
+   }
+  },
+  "verdict": "overreaches",
+  "needs_review": false
+ },
+ "cost_usd": 0.12009,
+ "ms": 6842
+}

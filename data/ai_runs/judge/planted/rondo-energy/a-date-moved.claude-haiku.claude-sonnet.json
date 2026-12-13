@@ -1,0 +1,61 @@
+{
+ "account": "Rondo Energy",
+ "split": "dev",
+ "brief_model": "claude-haiku",
+ "judge": "claude-sonnet",
+ "kind": "a date moved",
+ "part": "W1",
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "c1ec6aa267a5abcb",
+ "input_hash": "69bc4ba5bcb503bd",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:02:22+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 6844,
+    "input_tokens": 2,
+    "output_tokens": 878,
+    "cache_write_tokens": 10859,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.052300200000000005
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "wrong",
+    "reason": "Source [0] gives the 12 open roles as of 2026-12-13, not 2026-12-04."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The title matches, and 2026-10-01 is 73 days before the 2026-12-13 read date."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The title and the \"entity setups\" wording match, and 2026-10-29 is 45 days before the read date."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "Both quotes match the posting, and the hedged reading that sales work is a priority is fair for a role in what it calls one of the most important growth regions."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "Both titles, the October publication dates, the account duties and the \"entity setups\" expansion wording match the two postings."
+   }
+  },
+  "verdict": "wrong",
+  "needs_review": false
+ },
+ "cost_usd": 0.0523,
+ "ms": 6844
+}

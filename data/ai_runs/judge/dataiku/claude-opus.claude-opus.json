@@ -1,0 +1,61 @@
+{
+ "account": "Dataiku",
+ "split": "briefs",
+ "brief_model": "claude-opus",
+ "judge": "claude-opus",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "d4d9cff3241fc128",
+ "input_hash": "2265acf8676a83a2",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Opus 5.5",
+ "recorded_at": "2026-12-13T17:38:24+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 7690,
+    "input_tokens": 2,
+    "output_tokens": 879,
+    "cache_write_tokens": 20876,
+    "cache_read_tokens": 803,
+    "model": "claude-opus-5-5",
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.1847566
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The Salesforce Administrator posting dated 2026-12-08 names NetSuite and Workato as connected and contains the quoted phrase."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The three cited titles match, with dates of 2026-12-11, 2026-12-10 and 2026-12-10, all inside the stated range."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The Business Development Representative posting is dated 2026-11-23 and contains the quoted pipeline phrase."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "The cited postings add account executive roles for business expansion, a pipeline-building BDR and a Salesforce admin, so a sales and pipeline priority is a fair reading."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The months, titles, connected tools and quotes all match the cited postings for the Salesforce Administrator, the two account executive roles and the BDR."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.184757,
+ "ms": 7690
+}

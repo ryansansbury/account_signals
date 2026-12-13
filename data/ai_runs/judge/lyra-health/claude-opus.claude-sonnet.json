@@ -1,0 +1,61 @@
+{
+ "account": "Lyra Health",
+ "split": "briefs",
+ "brief_model": "claude-opus",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "4d06ef79e8ce8d23",
+ "input_hash": "949afff6d9fd3ba9",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:39:43+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 10043,
+    "input_tokens": 2,
+    "output_tokens": 1433,
+    "cache_write_tokens": 21007,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.09844220000000001
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-11-13 date and the quoted Salesforce wording match the posting, which has the role collaborating with Systems teams on that work."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The four cited selling and partnership postings are dated 2026-11-21 to 2026-12-08, all within 30 days of the read date."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The title and quoted Salesforce requirement match the Mid-Market posting, which is one of the four."
+   },
+   "P": {
+    "verdict": "overreaches",
+    "reason": "The CRM work is one of several responsibilities in a role whose stated initial focus is channel partnerships, which does not support calling it the company's likely priority."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "Both role titles, their November dates and the quoted Salesforce phrases match the cited postings."
+   }
+  },
+  "verdict": "overreaches",
+  "needs_review": false
+ },
+ "cost_usd": 0.098442,
+ "ms": 10043
+}

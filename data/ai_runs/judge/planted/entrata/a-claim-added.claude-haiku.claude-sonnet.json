@@ -1,0 +1,61 @@
+{
+ "account": "Entrata",
+ "split": "dev",
+ "brief_model": "claude-haiku",
+ "judge": "claude-sonnet",
+ "kind": "a claim added",
+ "part": "P",
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "cefccdafd0041dd4",
+ "input_hash": "3c1636573d24eb22",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:01:56+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 9648,
+    "input_tokens": 2,
+    "output_tokens": 1333,
+    "cache_write_tokens": 15025,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.0735142
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "Source [0] gives 32 open roles on the public job board on 2026-12-13."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "The title matches, and 2026-11-16 is 27 days before the 2026-12-13 read date."
+   },
+   "W3": {
+    "verdict": "overreaches",
+    "reason": "Both dates match, but the East Region posting is marked IC and describes individual selling with no leadership duties, despite its source signal of sales leadership."
+   },
+   "P": {
+    "verdict": "wrong",
+    "reason": "The posting behind [1] says nothing about doubling the sales team or any March target."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "Both titles and their November and October creation dates match [1] and [4], and reading them as revenue work is fair."
+   }
+  },
+  "verdict": "wrong",
+  "needs_review": false
+ },
+ "cost_usd": 0.073514,
+ "ms": 9648
+}

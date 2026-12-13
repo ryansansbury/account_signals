@@ -1,0 +1,366 @@
+{
+ "account": "Loadsmart",
+ "model": "claude-sonnet",
+ "label": "Claude Sonnet 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "518aafceb6de30d7",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:17:55+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Loadsmart had 19 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was Chicago, IL. The US held 100% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s565edf7b1f",
+   "title": "GTM Engineer",
+   "excerpt": "GTM Engineer",
+   "posted": "2026-10-06",
+   "posting_id": "lever:loadsmart:cb901648-bc3b-4429-b0d8-098769322099",
+   "family": "revops"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "sed90fdb281",
+   "title": "Head of Global Sales",
+   "excerpt": "Head of Global Sales",
+   "posted": "2026-09-22",
+   "posting_id": "lever:loadsmart:c165cd34-9891-4fab-a22b-2ea3c96a7368",
+   "family": "leadership"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s0b959390ef",
+   "title": "Segment Marketing Manager",
+   "excerpt": "You'll run it in Asana, use Slack for check-ins, and clear blockers so the team can deliver.",
+   "posted": "2026-11-10",
+   "posting_id": "lever:loadsmart:d05cca8d-a041-4274-a2a7-5d8f290234ce",
+   "family": "stack"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s1844027439",
+   "title": "GTM Engineer",
+   "excerpt": "Build, run, and maintain role × product sequences in Salesloft, including deliverability, A/B testing, and retiring what loses.",
+   "posted": "2026-10-06",
+   "posting_id": "lever:loadsmart:cb901648-bc3b-4429-b0d8-098769322099",
+   "family": "stack"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s202e0fbc5a",
+   "title": "Segment Marketing Manager",
+   "excerpt": "Strong funnel analytics in Salesforce, HubSpot and Google Analytics.",
+   "posted": "2026-11-10",
+   "posting_id": "lever:loadsmart:d05cca8d-a041-4274-a2a7-5d8f290234ce",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s1dea5951b1",
+   "title": "Marketing Demand Generation Manager, Europe",
+   "excerpt": "Marketing Demand Generation Manager, Europe",
+   "posted": "2026-12-08",
+   "posting_id": "lever:loadsmart:cd15092d-d78b-425b-ac3c-d5300bf2e5da",
+   "family": "pace"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "sc3a5a15ad4",
+   "title": "Marketing Demand Generation Manager, UK/Poland",
+   "excerpt": "Marketing Demand Generation Manager, UK/Poland",
+   "posted": "2026-12-08",
+   "posting_id": "lever:loadsmart:444d762f-1f9a-4126-aa3e-4c3a030f1d9a",
+   "family": "pace"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "s576476b613",
+   "title": "Enterprise Sales Executive",
+   "excerpt": "Enterprise Sales Executive",
+   "posted": "2026-11-18",
+   "posting_id": "lever:loadsmart:c61ba8cb-edaa-48d4-90f1-c64b14793030",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"The \\\"GTM Engineer\\\" posting created 2026-10-06 asks the hire to \\\"Build, run, and maintain role × product sequences in Salesloft\\\" [1][4].\"}, {\"text\": \"The \\\"Head of Global Sales\\\" posting is dated 2026-09-22, and the \\\"Enterprise Sales Executive\\\" posting is dated 2026-11-18 [2][8].\"}, {\"text\": \"The \\\"Segment Marketing Manager\\\" posting created 2026-11-10 mentions \\\"Strong funnel analytics in Salesforce, HubSpot and Google Analytics\\\" [5].\"}], \"priority\": {\"text\": \"The likely revenue priority is selling motion work described as \\\"Build, run, and maintain role × product sequences in Salesloft\\\" in the \\\"GTM Engineer\\\" posting [1][4].\", \"cites\": [1, 4]}, \"questions\": [\"How does your team run sequences in Salesloft today?\", \"What does funnel reporting in Salesforce and HubSpot look like for your team?\", \"What are the main priorities for global sales over the coming year?\"], \"unknowns\": [\"Who owns the CRM and pipeline reporting\", \"How forecasting and territory planning are handled\", \"Budget and timing for outside help\"], \"first_touch\": {\"subject\": \"Salesloft sequences and your GTM Engineer posting\", \"body\": \"Hi {first_name},\\n\\nI saw the \\\"GTM Engineer\\\" posting that went up in October. It asks the hire to \\\"Build, run, and maintain role × product sequences in Salesloft\\\" and covers deliverability and A/B testing. The \\\"Segment Marketing Manager\\\" posting from November also mentions \\\"Strong funnel analytics in Salesforce, HubSpot and Google Analytics.\\\"\\n\\nOur company provides revenue operations services such as CRM cleanup and pipeline reporting. Is funnel reporting something your team is working on right now?\\n\\n{sender_name}\", \"cites\": [1, 4, 5]}}",
+   "meta": {
+    "ms": 17197,
+    "input_tokens": 2,
+    "output_tokens": 2417,
+    "cache_write_tokens": 7181,
+    "cache_read_tokens": 1545,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.053052499999999995
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "The \"GTM Engineer\" posting created 2026-10-06 asks the hire to \"Build, run, and maintain role × product sequences in Salesloft\" [1][4]."
+     },
+     {
+      "text": "The \"Head of Global Sales\" posting is dated 2026-09-22, and the \"Enterprise Sales Executive\" posting is dated 2026-11-18 [2][8]."
+     },
+     {
+      "text": "The \"Segment Marketing Manager\" posting created 2026-11-10 mentions \"Strong funnel analytics in Salesforce, HubSpot and Google Analytics\" [5]."
+     }
+    ],
+    "priority": {
+     "text": "The likely revenue priority is selling motion work described as \"Build, run, and maintain role × product sequences in Salesloft\" in the \"GTM Engineer\" posting [1][4].",
+     "cites": [
+      1,
+      4
+     ]
+    },
+    "questions": [
+     "How does your team run sequences in Salesloft today?",
+     "What does funnel reporting in Salesforce and HubSpot look like for your team?",
+     "What are the main priorities for global sales over the coming year?"
+    ],
+    "unknowns": [
+     "Who owns the CRM and pipeline reporting",
+     "How forecasting and territory planning are handled",
+     "Budget and timing for outside help"
+    ],
+    "first_touch": {
+     "subject": "Salesloft sequences and your GTM Engineer posting",
+     "body": "Hi {first_name},\n\nI saw the \"GTM Engineer\" posting that went up in October. It asks the hire to \"Build, run, and maintain role × product sequences in Salesloft\" and covers deliverability and A/B testing. The \"Segment Marketing Manager\" posting from November also mentions \"Strong funnel analytics in Salesforce, HubSpot and Google Analytics.\"\n\nOur company provides revenue operations services such as CRM cleanup and pipeline reporting. Is funnel reporting something your team is working on right now?\n\n{sender_name}",
+     "cites": [
+      1,
+      4,
+      5
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "The \"GTM Engineer\" posting created 2026-10-06 asks the hire to \"Build, run, and maintain role × product sequences in Salesloft\" [1][4].",
+      "cites": [
+       1,
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Head of Global Sales\" posting is dated 2026-09-22, and the \"Enterprise Sales Executive\" posting is dated 2026-11-18 [2][8].",
+      "cites": [
+       2,
+       8
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Segment Marketing Manager\" posting created 2026-11-10 mentions \"Strong funnel analytics in Salesforce, HubSpot and Google Analytics\" [5].",
+      "cites": [
+       5
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The likely revenue priority is selling motion work described as \"Build, run, and maintain role × product sequences in Salesloft\" in the \"GTM Engineer\" posting [1][4].",
+      "cites": [
+       1,
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How does your team run sequences in Salesloft today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What does funnel reporting in Salesforce and HubSpot look like for your team?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What are the main priorities for global sales over the coming year?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Who owns the CRM and pipeline reporting",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "How forecasting and territory planning are handled",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Budget and timing for outside help",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw the \"GTM Engineer\" posting that went up in October. It asks the hire to \"Build, run, and maintain role × product sequences in Salesloft\" and covers deliverability and A/B testing. The \"Segment Marketing Manager\" posting from November also mentions \"Strong funnel analytics in Salesforce, HubSpot and Google Analytics.\"\n\nOur company provides revenue operations services such as CRM cleanup and pipeline reporting. Is funnel reporting something your team is working on right now?\n\n{sender_name}",
+      "cites": [
+       1,
+       4,
+       5
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "The \"GTM Engineer\" posting created 2026-10-06 asks the hire to \"Build, run, and maintain role × product sequences in Salesloft\" [1][4]."
+    },
+    {
+     "text": "The \"Head of Global Sales\" posting is dated 2026-09-22, and the \"Enterprise Sales Executive\" posting is dated 2026-11-18 [2][8]."
+    },
+    {
+     "text": "The \"Segment Marketing Manager\" posting created 2026-11-10 mentions \"Strong funnel analytics in Salesforce, HubSpot and Google Analytics\" [5]."
+    }
+   ],
+   "priority": {
+    "text": "The likely revenue priority is selling motion work described as \"Build, run, and maintain role × product sequences in Salesloft\" in the \"GTM Engineer\" posting [1][4].",
+    "cites": [
+     1,
+     4
+    ]
+   },
+   "questions": [
+    "How does your team run sequences in Salesloft today?",
+    "What does funnel reporting in Salesforce and HubSpot look like for your team?",
+    "What are the main priorities for global sales over the coming year?"
+   ],
+   "unknowns": [
+    "Who owns the CRM and pipeline reporting",
+    "How forecasting and territory planning are handled",
+    "Budget and timing for outside help"
+   ],
+   "first_touch": {
+    "subject": "Salesloft sequences and your GTM Engineer posting",
+    "body": "Hi {first_name},\n\nI saw the \"GTM Engineer\" posting that went up in October. It asks the hire to \"Build, run, and maintain role × product sequences in Salesloft\" and covers deliverability and A/B testing. The \"Segment Marketing Manager\" posting from November also mentions \"Strong funnel analytics in Salesforce, HubSpot and Google Analytics.\"\n\nOur company provides revenue operations services such as CRM cleanup and pipeline reporting. Is funnel reporting something your team is working on right now?\n\n{sender_name}",
+    "cites": [
+     1,
+     4,
+     5
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "The \"GTM Engineer\" posting created 2026-10-06 asks the hire to \"Build, run, and maintain role × product sequences in Salesloft\" [1][4].",
+     "cites": [
+      1,
+      4
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Head of Global Sales\" posting is dated 2026-09-22, and the \"Enterprise Sales Executive\" posting is dated 2026-11-18 [2][8].",
+     "cites": [
+      2,
+      8
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Segment Marketing Manager\" posting created 2026-11-10 mentions \"Strong funnel analytics in Salesforce, HubSpot and Google Analytics\" [5].",
+     "cites": [
+      5
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The likely revenue priority is selling motion work described as \"Build, run, and maintain role × product sequences in Salesloft\" in the \"GTM Engineer\" posting [1][4].",
+     "cites": [
+      1,
+      4
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How does your team run sequences in Salesloft today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What does funnel reporting in Salesforce and HubSpot look like for your team?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What are the main priorities for global sales over the coming year?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Who owns the CRM and pipeline reporting",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "How forecasting and territory planning are handled",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Budget and timing for outside help",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI saw the \"GTM Engineer\" posting that went up in October. It asks the hire to \"Build, run, and maintain role × product sequences in Salesloft\" and covers deliverability and A/B testing. The \"Segment Marketing Manager\" posting from November also mentions \"Strong funnel analytics in Salesforce, HubSpot and Google Analytics.\"\n\nOur company provides revenue operations services such as CRM cleanup and pipeline reporting. Is funnel reporting something your team is working on right now?\n\n{sender_name}",
+     "cites": [
+      1,
+      4,
+      5
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.053052,
+ "ms": 17197
+}

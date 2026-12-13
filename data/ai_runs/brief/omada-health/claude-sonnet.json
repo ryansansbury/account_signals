@@ -1,0 +1,381 @@
+{
+ "account": "Omada Health",
+ "model": "claude-sonnet",
+ "label": "Claude Sonnet 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "b18b48cf6baad15d",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:17:38+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Omada Health had 27 open roles on its public job board on 2026-12-13. The US held 100% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s0ff4d9c534",
+   "title": "Director of Engineering, Eligibility & Revenue Systems",
+   "excerpt": "Director of Engineering, Eligibility & Revenue Systems",
+   "posted": "2026-11-11",
+   "posting_id": "greenhouse:omadahealth:8355741",
+   "family": "revops"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "sc8792b6a97",
+   "title": "Senior Manager, Revenue Operations",
+   "excerpt": "Senior Manager, Revenue Operations",
+   "posted": "2026-08-25",
+   "posting_id": "greenhouse:omadahealth:8114215",
+   "family": "revops"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s843196aaad",
+   "title": "Chief Revenue Officer",
+   "excerpt": "Chief Revenue Officer",
+   "posted": "2026-04-17",
+   "posting_id": "greenhouse:omadahealth:7816243",
+   "family": "leadership"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "sf0ff2af420",
+   "title": "Consultant Relations, Business Development Rep (BDR)",
+   "excerpt": "Proficiency with Salesforce (or comparable CRM), Google Workspace/Microsoft Office, and sales-engagement tools.",
+   "posted": "2026-11-24",
+   "posting_id": "greenhouse:omadahealth:8397950",
+   "family": "stack"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s2b3eed5774",
+   "title": "Associate Product Manager, Data Governance",
+   "excerpt": "Familiarity with semantic or metrics layers, data catalogs and cloud data platforms (such as Databricks, dbt or OpenMetadata) .",
+   "posted": "2026-11-24",
+   "posting_id": "greenhouse:omadahealth:8259191",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s518707a6e3",
+   "title": "Senior Engineering Manager, Data Engineering",
+   "excerpt": "Recent hands-on experience with modern data technologies such as Databricks, Spark, Airflow, Redshift, Python, SQL, Graph DB and AWS.",
+   "posted": "2026-12-10",
+   "posting_id": "greenhouse:omadahealth:8464626",
+   "family": "stack"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "s28df77a067",
+   "title": "Director, Legal - Customer Contracting & Business Development",
+   "excerpt": "Director, Legal - Customer Contracting & Business Development",
+   "posted": "2026-12-02",
+   "posting_id": "greenhouse:omadahealth:8396279",
+   "family": "pace"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "s752107f092",
+   "title": "Head of Medicare Advantage Sales",
+   "excerpt": "Head of Medicare Advantage Sales",
+   "posted": "2026-11-23",
+   "posting_id": "greenhouse:omadahealth:8397944",
+   "family": "pace"
+  },
+  "9": {
+   "kind": "signal",
+   "sid": "s04cacc5f96",
+   "title": "Regional Vice President, GLP-1 Sales",
+   "excerpt": "Regional Vice President, GLP-1 Sales",
+   "posted": "2026-11-18",
+   "posting_id": "greenhouse:omadahealth:8383833",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Omada Health published a posting for a \\\"Senior Manager, Revenue Operations\\\" on 2026-08-25 [2].\"}, {\"text\": \"Its postings for a \\\"Head of Medicare Advantage Sales\\\" and a \\\"Regional Vice President, GLP-1 Sales\\\" are dated 2026-11-23 and 2026-11-18 [8][9].\"}, {\"text\": \"A \\\"Consultant Relations, Business Development Rep (BDR)\\\" posting dated 2026-11-24 asks for \\\"Proficiency with Salesforce (or comparable CRM), Google Workspace/Microsoft Office, and sales-engagement tools.\\\" [4]\"}], \"priority\": {\"text\": \"Omada Health's likely priority is revenue work in \\\"Revenue Operations\\\" and selling in \\\"Medicare Advantage Sales\\\" and \\\"GLP-1 Sales\\\" [2][8][9].\"}, \"questions\": [\"What do you want the \\\"Senior Manager, Revenue Operations\\\" role to take on first?\", \"How do your sales teams use your CRM today?\", \"How do you handle pipeline reporting and forecasting across your sales teams?\"], \"unknowns\": [\"Whether the revenue operations hire is close\", \"Which CRM the sales teams use\", \"Duties of the revenue operations role\", \"Budget for outside help\"], \"first_touch\": {\"subject\": \"Your revenue operations posting\", \"body\": \"Hi {first_name},\\n\\nI saw your August posting for a \\\"Senior Manager, Revenue Operations\\\" and your November postings for a \\\"Head of Medicare Advantage Sales\\\" and a \\\"Regional Vice President, GLP-1 Sales\\\". Our work covers CRM cleanup and migration, pipeline reporting, forecasting, and territory planning.\\n\\nWhich of those areas matters most to your team right now?\\n\\n{sender_name}\", \"cites\": [2, 8, 9]}}",
+   "meta": {
+    "ms": 15974,
+    "input_tokens": 2,
+    "output_tokens": 2296,
+    "cache_write_tokens": 7269,
+    "cache_read_tokens": 1545,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.0521945
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Omada Health published a posting for a \"Senior Manager, Revenue Operations\" on 2026-08-25 [2]."
+     },
+     {
+      "text": "Its postings for a \"Head of Medicare Advantage Sales\" and a \"Regional Vice President, GLP-1 Sales\" are dated 2026-11-23 and 2026-11-18 [8][9]."
+     },
+     {
+      "text": "A \"Consultant Relations, Business Development Rep (BDR)\" posting dated 2026-11-24 asks for \"Proficiency with Salesforce (or comparable CRM), Google Workspace/Microsoft Office, and sales-engagement tools.\" [4]"
+     }
+    ],
+    "priority": {
+     "text": "Omada Health's likely priority is revenue work in \"Revenue Operations\" and selling in \"Medicare Advantage Sales\" and \"GLP-1 Sales\" [2][8][9]."
+    },
+    "questions": [
+     "What do you want the \"Senior Manager, Revenue Operations\" role to take on first?",
+     "How do your sales teams use your CRM today?",
+     "How do you handle pipeline reporting and forecasting across your sales teams?"
+    ],
+    "unknowns": [
+     "Whether the revenue operations hire is close",
+     "Which CRM the sales teams use",
+     "Duties of the revenue operations role",
+     "Budget for outside help"
+    ],
+    "first_touch": {
+     "subject": "Your revenue operations posting",
+     "body": "Hi {first_name},\n\nI saw your August posting for a \"Senior Manager, Revenue Operations\" and your November postings for a \"Head of Medicare Advantage Sales\" and a \"Regional Vice President, GLP-1 Sales\". Our work covers CRM cleanup and migration, pipeline reporting, forecasting, and territory planning.\n\nWhich of those areas matters most to your team right now?\n\n{sender_name}",
+     "cites": [
+      2,
+      8,
+      9
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Omada Health published a posting for a \"Senior Manager, Revenue Operations\" on 2026-08-25 [2].",
+      "cites": [
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "Its postings for a \"Head of Medicare Advantage Sales\" and a \"Regional Vice President, GLP-1 Sales\" are dated 2026-11-23 and 2026-11-18 [8][9].",
+      "cites": [
+       8,
+       9
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "A \"Consultant Relations, Business Development Rep (BDR)\" posting dated 2026-11-24 asks for \"Proficiency with Salesforce (or comparable CRM), Google Workspace/Microsoft Office, and sales-engagement tools.\" [4]",
+      "cites": [
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "Omada Health's likely priority is revenue work in \"Revenue Operations\" and selling in \"Medicare Advantage Sales\" and \"GLP-1 Sales\" [2][8][9].",
+      "cites": [
+       2,
+       8,
+       9
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What do you want the \"Senior Manager, Revenue Operations\" role to take on first?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How do your sales teams use your CRM today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How do you handle pipeline reporting and forecasting across your sales teams?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether the revenue operations hire is close",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Which CRM the sales teams use",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Duties of the revenue operations role",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Budget for outside help",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw your August posting for a \"Senior Manager, Revenue Operations\" and your November postings for a \"Head of Medicare Advantage Sales\" and a \"Regional Vice President, GLP-1 Sales\". Our work covers CRM cleanup and migration, pipeline reporting, forecasting, and territory planning.\n\nWhich of those areas matters most to your team right now?\n\n{sender_name}",
+      "cites": [
+       2,
+       8,
+       9
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "Omada Health published a posting for a \"Senior Manager, Revenue Operations\" on 2026-08-25 [2]."
+    },
+    {
+     "text": "Its postings for a \"Head of Medicare Advantage Sales\" and a \"Regional Vice President, GLP-1 Sales\" are dated 2026-11-23 and 2026-11-18 [8][9]."
+    },
+    {
+     "text": "A \"Consultant Relations, Business Development Rep (BDR)\" posting dated 2026-11-24 asks for \"Proficiency with Salesforce (or comparable CRM), Google Workspace/Microsoft Office, and sales-engagement tools.\" [4]"
+    }
+   ],
+   "priority": {
+    "text": "Omada Health's likely priority is revenue work in \"Revenue Operations\" and selling in \"Medicare Advantage Sales\" and \"GLP-1 Sales\" [2][8][9]."
+   },
+   "questions": [
+    "What do you want the \"Senior Manager, Revenue Operations\" role to take on first?",
+    "How do your sales teams use your CRM today?",
+    "How do you handle pipeline reporting and forecasting across your sales teams?"
+   ],
+   "unknowns": [
+    "Whether the revenue operations hire is close",
+    "Which CRM the sales teams use",
+    "Duties of the revenue operations role",
+    "Budget for outside help"
+   ],
+   "first_touch": {
+    "subject": "Your revenue operations posting",
+    "body": "Hi {first_name},\n\nI saw your August posting for a \"Senior Manager, Revenue Operations\" and your November postings for a \"Head of Medicare Advantage Sales\" and a \"Regional Vice President, GLP-1 Sales\". Our work covers CRM cleanup and migration, pipeline reporting, forecasting, and territory planning.\n\nWhich of those areas matters most to your team right now?\n\n{sender_name}",
+    "cites": [
+     2,
+     8,
+     9
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "Omada Health published a posting for a \"Senior Manager, Revenue Operations\" on 2026-08-25 [2].",
+     "cites": [
+      2
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "Its postings for a \"Head of Medicare Advantage Sales\" and a \"Regional Vice President, GLP-1 Sales\" are dated 2026-11-23 and 2026-11-18 [8][9].",
+     "cites": [
+      8,
+      9
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "A \"Consultant Relations, Business Development Rep (BDR)\" posting dated 2026-11-24 asks for \"Proficiency with Salesforce (or comparable CRM), Google Workspace/Microsoft Office, and sales-engagement tools.\" [4]",
+     "cites": [
+      4
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "Omada Health's likely priority is revenue work in \"Revenue Operations\" and selling in \"Medicare Advantage Sales\" and \"GLP-1 Sales\" [2][8][9].",
+     "cites": [
+      2,
+      8,
+      9
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What do you want the \"Senior Manager, Revenue Operations\" role to take on first?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How do your sales teams use your CRM today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How do you handle pipeline reporting and forecasting across your sales teams?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Whether the revenue operations hire is close",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Which CRM the sales teams use",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Duties of the revenue operations role",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Budget for outside help",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI saw your August posting for a \"Senior Manager, Revenue Operations\" and your November postings for a \"Head of Medicare Advantage Sales\" and a \"Regional Vice President, GLP-1 Sales\". Our work covers CRM cleanup and migration, pipeline reporting, forecasting, and territory planning.\n\nWhich of those areas matters most to your team right now?\n\n{sender_name}",
+     "cites": [
+      2,
+      8,
+      9
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.052194,
+ "ms": 15974
+}

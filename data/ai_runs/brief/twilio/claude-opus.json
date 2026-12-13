@@ -1,0 +1,392 @@
+{
+ "account": "Twilio",
+ "model": "claude-opus",
+ "label": "Claude Opus 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "3e2e2c5ac425d16d",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:04:06+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Twilio had 110 open roles on its public job board on 2026-12-13. The US held 45% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s040dd7ac6e",
+   "title": "RevOps Business Automation Manager (AI Workflows & GTM Systems)",
+   "excerpt": "RevOps Business Automation Manager (AI Workflows & GTM Systems)",
+   "posted": "2026-12-07",
+   "posting_id": "greenhouse:twilio:8460569",
+   "family": "revops"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "s96ace14f7c",
+   "title": "RevOps Business Automation Manager (AI Workflows & GTM Systems)",
+   "excerpt": "Revenue Engine Mastery: Strong command of core RevOps mechanics—including territory design, quota and capacity planning, pipeline forecasting, deal structuring, and account handoffs.",
+   "posted": "2026-12-07",
+   "posting_id": "greenhouse:twilio:8460569",
+   "family": "forecasting"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s7f22576f2a",
+   "title": "Sales Compensation Manager",
+   "excerpt": "Sales Compensation Manager",
+   "posted": "2026-11-24",
+   "posting_id": "greenhouse:twilio:8405799",
+   "family": "salesops"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s9ae2410a71",
+   "title": "Senior Analytics Engineer",
+   "excerpt": "Senior Analytics Engineer",
+   "posted": "2026-07-28",
+   "posting_id": "greenhouse:twilio:8044650",
+   "family": "analytics"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s020eb8710c",
+   "title": "Sales Development Representative 2",
+   "excerpt": "Become a master of Salesforce, Outreach, Sales Navigator, and other tools essential for efficient workflows.",
+   "posted": "2026-08-18",
+   "posting_id": "greenhouse:twilio:8112239",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s0a9e18e2eb",
+   "title": "Staff Data Engineer",
+   "excerpt": "Design robust ETL pipelines and data integration frameworks using Spark, dbt, and AWS to support rapidly growing enterprise data needs.",
+   "posted": "2026-11-26",
+   "posting_id": "greenhouse:twilio:8393933",
+   "family": "stack"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "s1e51770aad",
+   "title": "Sales Compensation Manager",
+   "excerpt": "Gather and manage quotas, employee, and hierarchy data from cross-functional teams to ensure precise Xactly set up and accurate compensation payments .",
+   "posted": "2026-11-24",
+   "posting_id": "greenhouse:twilio:8405799",
+   "family": "stack"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "s017d909a81",
+   "title": "Technical Account Manager 3",
+   "excerpt": "Technical Account Manager 3",
+   "posted": "2026-12-11",
+   "posting_id": "greenhouse:twilio:8470840",
+   "family": "pace"
+  },
+  "9": {
+   "kind": "signal",
+   "sid": "sd5e32db82a",
+   "title": "Senior Strategic Account Executive",
+   "excerpt": "Senior Strategic Account Executive",
+   "posted": "2026-12-11",
+   "posting_id": "greenhouse:twilio:8469226",
+   "family": "pace"
+  },
+  "10": {
+   "kind": "signal",
+   "sid": "sa530778ece",
+   "title": "Regulated Verticals Senior Strategic Account Executive",
+   "excerpt": "Regulated Verticals Senior Strategic Account Executive",
+   "posted": "2026-12-09",
+   "posting_id": "greenhouse:twilio:8469581",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"Twilio published the \\\"RevOps Business Automation Manager (AI Workflows & GTM Systems)\\\" posting on 2026-12-07 [1].\"}, {\"text\": \"That posting asks for command of \\\"territory design, quota and capacity planning, pipeline forecasting, deal structuring, and account handoffs\\\" [2].\"}, {\"text\": \"The \\\"Sales Compensation Manager\\\" posting from 2026-11-24 covers work to \\\"Gather and manage quotas, employee, and hierarchy data from cross-functional teams to ensure precise Xactly set up and accurate compensation payments\\\" [3][7].\"}], \"priority\": {\"text\": \"Twilio's likely priority is revenue operations work that the postings describe as \\\"territory design, quota and capacity planning, pipeline forecasting, deal structuring, and account handoffs\\\" and sales compensation work that needs \\\"precise Xactly set up and accurate compensation payments\\\" [2][7].\"}, \"questions\": [\"How will the \\\"RevOps Business Automation Manager (AI Workflows & GTM Systems)\\\" role divide its time between GTM systems and forecasting work?\", \"How does quota and hierarchy data reach Xactly today?\", \"What does pipeline reporting look like for the strategic account teams?\"], \"unknowns\": [\"Who leads RevOps and sales compensation\", \"Condition of CRM data today\", \"Timing of the next planning cycle\", \"Size of the sales team\"], \"first_touch\": {\"subject\": \"Your RevOps and sales compensation postings\", \"body\": \"Hi {first_name},\\n\\nI saw the \\\"RevOps Business Automation Manager (AI Workflows & GTM Systems)\\\" posting from December. It lists \\\"territory design\\\" and \\\"pipeline forecasting\\\" among the core mechanics for the role. I also noticed the \\\"Sales Compensation Manager\\\" posting from November that mentions quotas and \\\"Xactly set up\\\" in its duties.\\n\\nWe help revenue teams with CRM cleanup, pipeline reporting, forecasting, and territory planning.\\n\\nIs territory and quota planning on your team's list for the coming months?\\n\\n{sender_name}\", \"cites\": [1, 2, 3, 7]}}",
+   "meta": {
+    "ms": 24795,
+    "input_tokens": 2,
+    "output_tokens": 2842,
+    "cache_write_tokens": 7366,
+    "cache_read_tokens": 1546,
+    "model": "claude-opus-5-5",
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.1160852
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "Twilio published the \"RevOps Business Automation Manager (AI Workflows & GTM Systems)\" posting on 2026-12-07 [1]."
+     },
+     {
+      "text": "That posting asks for command of \"territory design, quota and capacity planning, pipeline forecasting, deal structuring, and account handoffs\" [2]."
+     },
+     {
+      "text": "The \"Sales Compensation Manager\" posting from 2026-11-24 covers work to \"Gather and manage quotas, employee, and hierarchy data from cross-functional teams to ensure precise Xactly set up and accurate compensation payments\" [3][7]."
+     }
+    ],
+    "priority": {
+     "text": "Twilio's likely priority is revenue operations work that the postings describe as \"territory design, quota and capacity planning, pipeline forecasting, deal structuring, and account handoffs\" and sales compensation work that needs \"precise Xactly set up and accurate compensation payments\" [2][7]."
+    },
+    "questions": [
+     "How will the \"RevOps Business Automation Manager (AI Workflows & GTM Systems)\" role divide its time between GTM systems and forecasting work?",
+     "How does quota and hierarchy data reach Xactly today?",
+     "What does pipeline reporting look like for the strategic account teams?"
+    ],
+    "unknowns": [
+     "Who leads RevOps and sales compensation",
+     "Condition of CRM data today",
+     "Timing of the next planning cycle",
+     "Size of the sales team"
+    ],
+    "first_touch": {
+     "subject": "Your RevOps and sales compensation postings",
+     "body": "Hi {first_name},\n\nI saw the \"RevOps Business Automation Manager (AI Workflows & GTM Systems)\" posting from December. It lists \"territory design\" and \"pipeline forecasting\" among the core mechanics for the role. I also noticed the \"Sales Compensation Manager\" posting from November that mentions quotas and \"Xactly set up\" in its duties.\n\nWe help revenue teams with CRM cleanup, pipeline reporting, forecasting, and territory planning.\n\nIs territory and quota planning on your team's list for the coming months?\n\n{sender_name}",
+     "cites": [
+      1,
+      2,
+      3,
+      7
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "Twilio published the \"RevOps Business Automation Manager (AI Workflows & GTM Systems)\" posting on 2026-12-07 [1].",
+      "cites": [
+       1
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "That posting asks for command of \"territory design, quota and capacity planning, pipeline forecasting, deal structuring, and account handoffs\" [2].",
+      "cites": [
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Sales Compensation Manager\" posting from 2026-11-24 covers work to \"Gather and manage quotas, employee, and hierarchy data from cross-functional teams to ensure precise Xactly set up and accurate compensation payments\" [3][7].",
+      "cites": [
+       3,
+       7
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "Twilio's likely priority is revenue operations work that the postings describe as \"territory design, quota and capacity planning, pipeline forecasting, deal structuring, and account handoffs\" and sales compensation work that needs \"precise Xactly set up and accurate compensation payments\" [2][7].",
+      "cites": [
+       2,
+       7
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How will the \"RevOps Business Automation Manager (AI Workflows & GTM Systems)\" role divide its time between GTM systems and forecasting work?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How does quota and hierarchy data reach Xactly today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What does pipeline reporting look like for the strategic account teams?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Who leads RevOps and sales compensation",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Condition of CRM data today",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Timing of the next planning cycle",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Size of the sales team",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw the \"RevOps Business Automation Manager (AI Workflows & GTM Systems)\" posting from December. It lists \"territory design\" and \"pipeline forecasting\" among the core mechanics for the role. I also noticed the \"Sales Compensation Manager\" posting from November that mentions quotas and \"Xactly set up\" in its duties.\n\nWe help revenue teams with CRM cleanup, pipeline reporting, forecasting, and territory planning.\n\nIs territory and quota planning on your team's list for the coming months?\n\n{sender_name}",
+      "cites": [
+       1,
+       2,
+       3,
+       7
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "Twilio published the \"RevOps Business Automation Manager (AI Workflows & GTM Systems)\" posting on 2026-12-07 [1]."
+    },
+    {
+     "text": "That posting asks for command of \"territory design, quota and capacity planning, pipeline forecasting, deal structuring, and account handoffs\" [2]."
+    },
+    {
+     "text": "The \"Sales Compensation Manager\" posting from 2026-11-24 covers work to \"Gather and manage quotas, employee, and hierarchy data from cross-functional teams to ensure precise Xactly set up and accurate compensation payments\" [3][7]."
+    }
+   ],
+   "priority": {
+    "text": "Twilio's likely priority is revenue operations work that the postings describe as \"territory design, quota and capacity planning, pipeline forecasting, deal structuring, and account handoffs\" and sales compensation work that needs \"precise Xactly set up and accurate compensation payments\" [2][7]."
+   },
+   "questions": [
+    "How will the \"RevOps Business Automation Manager (AI Workflows & GTM Systems)\" role divide its time between GTM systems and forecasting work?",
+    "How does quota and hierarchy data reach Xactly today?",
+    "What does pipeline reporting look like for the strategic account teams?"
+   ],
+   "unknowns": [
+    "Who leads RevOps and sales compensation",
+    "Condition of CRM data today",
+    "Timing of the next planning cycle",
+    "Size of the sales team"
+   ],
+   "first_touch": {
+    "subject": "Your RevOps and sales compensation postings",
+    "body": "Hi {first_name},\n\nI saw the \"RevOps Business Automation Manager (AI Workflows & GTM Systems)\" posting from December. It lists \"territory design\" and \"pipeline forecasting\" among the core mechanics for the role. I also noticed the \"Sales Compensation Manager\" posting from November that mentions quotas and \"Xactly set up\" in its duties.\n\nWe help revenue teams with CRM cleanup, pipeline reporting, forecasting, and territory planning.\n\nIs territory and quota planning on your team's list for the coming months?\n\n{sender_name}",
+    "cites": [
+     1,
+     2,
+     3,
+     7
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "Twilio published the \"RevOps Business Automation Manager (AI Workflows & GTM Systems)\" posting on 2026-12-07 [1].",
+     "cites": [
+      1
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "That posting asks for command of \"territory design, quota and capacity planning, pipeline forecasting, deal structuring, and account handoffs\" [2].",
+     "cites": [
+      2
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Sales Compensation Manager\" posting from 2026-11-24 covers work to \"Gather and manage quotas, employee, and hierarchy data from cross-functional teams to ensure precise Xactly set up and accurate compensation payments\" [3][7].",
+     "cites": [
+      3,
+      7
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "Twilio's likely priority is revenue operations work that the postings describe as \"territory design, quota and capacity planning, pipeline forecasting, deal structuring, and account handoffs\" and sales compensation work that needs \"precise Xactly set up and accurate compensation payments\" [2][7].",
+     "cites": [
+      2,
+      7
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How will the \"RevOps Business Automation Manager (AI Workflows & GTM Systems)\" role divide its time between GTM systems and forecasting work?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How does quota and hierarchy data reach Xactly today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What does pipeline reporting look like for the strategic account teams?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Who leads RevOps and sales compensation",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Condition of CRM data today",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Timing of the next planning cycle",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Size of the sales team",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI saw the \"RevOps Business Automation Manager (AI Workflows & GTM Systems)\" posting from December. It lists \"territory design\" and \"pipeline forecasting\" among the core mechanics for the role. I also noticed the \"Sales Compensation Manager\" posting from November that mentions quotas and \"Xactly set up\" in its duties.\n\nWe help revenue teams with CRM cleanup, pipeline reporting, forecasting, and territory planning.\n\nIs territory and quota planning on your team's list for the coming months?\n\n{sender_name}",
+     "cites": [
+      1,
+      2,
+      3,
+      7
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.116085,
+ "ms": 24795
+}

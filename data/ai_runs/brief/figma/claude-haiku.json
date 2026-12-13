@@ -1,0 +1,386 @@
+{
+ "account": "Figma",
+ "model": "claude-haiku",
+ "label": "Claude Haiku 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "433c5d8ba76a196e",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:24:20+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Figma had 147 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was San Francisco, CA. The US held 26% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s5e8f18ca4c",
+   "title": "Director, Sales Operations",
+   "excerpt": "Director, Sales Operations",
+   "posted": "2026-12-08",
+   "posting_id": "greenhouse:figma:6279008004",
+   "family": "salesops"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "s3e4962ff9d",
+   "title": "Director, Sales Operations",
+   "excerpt": "Lead the regional operating cadence, including forecast inspection and rollups, pipeline and performance reviews, and monthly and quarterly business reviews.",
+   "posted": "2026-12-08",
+   "posting_id": "greenhouse:figma:6279008004",
+   "family": "forecasting"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "sff62105450",
+   "title": "Manager, Deal Desk (London, United Kingdom)",
+   "excerpt": "Manager, Deal Desk (London, United Kingdom)",
+   "posted": "2026-11-20",
+   "posting_id": "greenhouse:figma:6264943004",
+   "family": "salesops"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "sf073fbda0c",
+   "title": "Sales Operations Manager",
+   "excerpt": "Assist the forecasting process for Mid-Market, Enterprise & Strategic, bringing rigor and repeatability to pipeline reviews .",
+   "posted": "2026-10-28",
+   "posting_id": "greenhouse:figma:6235320004",
+   "family": "forecasting"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s00e9865ca7",
+   "title": "Sales Operations Manager",
+   "excerpt": "Strong analytical and technical skills, with proven expertise in Salesforce, SQL and BI tools (specifically Sigma).",
+   "posted": "2026-10-28",
+   "posting_id": "greenhouse:figma:6235320004",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s07ff3f9147",
+   "title": "Data & Integration Engineer, Business Systems",
+   "excerpt": "While it’s not required, it’s an added plus if you also have: Experience with dbt, Airflow, or comparable transformation and orchestration tools, as well as change data capture, streaming pipelines, schema evolution, and historical backfills.",
+   "posted": "2026-10-27",
+   "posting_id": "greenhouse:figma:6233040004",
+   "family": "stack"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "s40da92d54b",
+   "title": "Manager, Strategic Finance",
+   "excerpt": "Proficiency with financial planning tools (e.g., Pigment, Anaplan, Hyperion, Adaptive) or HRIS/Procure-to-Pay systems.",
+   "posted": "2026-11-13",
+   "posting_id": "greenhouse:figma:6252853004",
+   "family": "stack"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "s72c59fe345",
+   "title": "Account Executive, Emerging Enterprise",
+   "excerpt": "Account Executive, Emerging Enterprise",
+   "posted": "2026-12-08",
+   "posting_id": "greenhouse:figma:6280374004",
+   "family": "pace"
+  },
+  "9": {
+   "kind": "signal",
+   "sid": "sb375b78a54",
+   "title": "Product Marketing Manager, [name removed]",
+   "excerpt": "Product Marketing Manager, [name removed]",
+   "posted": "2026-12-08",
+   "posting_id": "greenhouse:figma:6281209004",
+   "family": "pace"
+  },
+  "10": {
+   "kind": "signal",
+   "sid": "sd9d9a3c963",
+   "title": "Marketing Engineer, GTM",
+   "excerpt": "Marketing Engineer, GTM",
+   "posted": "2026-12-08",
+   "posting_id": "greenhouse:figma:6280180004",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"The \\\"Director, Sales Operations\\\" posting went up 5 days before the read date, and it asks the team to \\\"Lead the regional operating cadence\\\" [1][2].\"}, {\"text\": \"A \\\"Manager, Deal Desk (London, United Kingdom)\\\" posting went up 23 days before the read date [3].\"}, {\"text\": \"A \\\"Sales Operations Manager\\\" posting went up on 2026-10-28 and asks the team to \\\"Assist the forecasting process\\\" [4][5].\"}], \"priority\": {\"text\": \"The cited postings describe revenue work in \\\"forecast inspection and rollups\\\" and \\\"pipeline and performance reviews,\\\" and that forecasting and pipeline work is the account's likely priority [1][2][4].\"}, \"questions\": [\"Which team will the \\\"Director, Sales Operations\\\" role lead first?\", \"Is \\\"Sigma\\\" the main tool the sales team uses for reporting today?\", \"Is the London deal desk role part of the same group as the forecasting work?\"], \"unknowns\": [\"Team size and headcount behind the open roles\", \"Current CRM and forecasting setup\", \"Budget and timing for any new project\"], \"first_touch\": {\"subject\": \"Sales ops hiring and your forecasting work\", \"body\": \"Hi {first_name},\\n\\nYour public job board has a \\\"Director, Sales Operations\\\" posting that went up in December. It asks for someone to \\\"Lead the regional operating cadence.\\\" A \\\"Sales Operations Manager\\\" posting went up in October and asks the team to \\\"Assist the forecasting process.\\\" A \\\"Manager, Deal Desk (London, United Kingdom)\\\" posting went up in November.\\n\\nIs the forecasting work something your team is planning to grow over the next few months?\\n\\n{sender_name}\", \"cites\": [1, 2, 3, 4, 5]}}",
+   "meta": {
+    "ms": 35019,
+    "input_tokens": 2,
+    "output_tokens": 8413,
+    "cache_write_tokens": 7466,
+    "cache_read_tokens": 1546,
+    "model": "claude-haiku-5-5",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.00571536
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "The \"Director, Sales Operations\" posting went up 5 days before the read date, and it asks the team to \"Lead the regional operating cadence\" [1][2]."
+     },
+     {
+      "text": "A \"Manager, Deal Desk (London, United Kingdom)\" posting went up 23 days before the read date [3]."
+     },
+     {
+      "text": "A \"Sales Operations Manager\" posting went up on 2026-10-28 and asks the team to \"Assist the forecasting process\" [4][5]."
+     }
+    ],
+    "priority": {
+     "text": "The cited postings describe revenue work in \"forecast inspection and rollups\" and \"pipeline and performance reviews,\" and that forecasting and pipeline work is the account's likely priority [1][2][4]."
+    },
+    "questions": [
+     "Which team will the \"Director, Sales Operations\" role lead first?",
+     "Is \"Sigma\" the main tool the sales team uses for reporting today?",
+     "Is the London deal desk role part of the same group as the forecasting work?"
+    ],
+    "unknowns": [
+     "Team size and headcount behind the open roles",
+     "Current CRM and forecasting setup",
+     "Budget and timing for any new project"
+    ],
+    "first_touch": {
+     "subject": "Sales ops hiring and your forecasting work",
+     "body": "Hi {first_name},\n\nYour public job board has a \"Director, Sales Operations\" posting that went up in December. It asks for someone to \"Lead the regional operating cadence.\" A \"Sales Operations Manager\" posting went up in October and asks the team to \"Assist the forecasting process.\" A \"Manager, Deal Desk (London, United Kingdom)\" posting went up in November.\n\nIs the forecasting work something your team is planning to grow over the next few months?\n\n{sender_name}",
+     "cites": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "The \"Director, Sales Operations\" posting went up 5 days before the read date, and it asks the team to \"Lead the regional operating cadence\" [1][2].",
+      "cites": [
+       1,
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "A \"Manager, Deal Desk (London, United Kingdom)\" posting went up 23 days before the read date [3].",
+      "cites": [
+       3
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "A \"Sales Operations Manager\" posting went up on 2026-10-28 and asks the team to \"Assist the forecasting process\" [4][5].",
+      "cites": [
+       4,
+       5
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The cited postings describe revenue work in \"forecast inspection and rollups\" and \"pipeline and performance reviews,\" and that forecasting and pipeline work is the account's likely priority [1][2][4].",
+      "cites": [
+       1,
+       2,
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Which team will the \"Director, Sales Operations\" role lead first?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Is \"Sigma\" the main tool the sales team uses for reporting today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Is the London deal desk role part of the same group as the forecasting work?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Team size and headcount behind the open roles",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Current CRM and forecasting setup",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Budget and timing for any new project",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nYour public job board has a \"Director, Sales Operations\" posting that went up in December. It asks for someone to \"Lead the regional operating cadence.\" A \"Sales Operations Manager\" posting went up in October and asks the team to \"Assist the forecasting process.\" A \"Manager, Deal Desk (London, United Kingdom)\" posting went up in November.\n\nIs the forecasting work something your team is planning to grow over the next few months?\n\n{sender_name}",
+      "cites": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "The \"Director, Sales Operations\" posting went up 5 days before the read date, and it asks the team to \"Lead the regional operating cadence\" [1][2]."
+    },
+    {
+     "text": "A \"Manager, Deal Desk (London, United Kingdom)\" posting went up 23 days before the read date [3]."
+    },
+    {
+     "text": "A \"Sales Operations Manager\" posting went up on 2026-10-28 and asks the team to \"Assist the forecasting process\" [4][5]."
+    }
+   ],
+   "priority": {
+    "text": "The cited postings describe revenue work in \"forecast inspection and rollups\" and \"pipeline and performance reviews,\" and that forecasting and pipeline work is the account's likely priority [1][2][4]."
+   },
+   "questions": [
+    "Which team will the \"Director, Sales Operations\" role lead first?",
+    "Is \"Sigma\" the main tool the sales team uses for reporting today?",
+    "Is the London deal desk role part of the same group as the forecasting work?"
+   ],
+   "unknowns": [
+    "Team size and headcount behind the open roles",
+    "Current CRM and forecasting setup",
+    "Budget and timing for any new project"
+   ],
+   "first_touch": {
+    "subject": "Sales ops hiring and your forecasting work",
+    "body": "Hi {first_name},\n\nYour public job board has a \"Director, Sales Operations\" posting that went up in December. It asks for someone to \"Lead the regional operating cadence.\" A \"Sales Operations Manager\" posting went up in October and asks the team to \"Assist the forecasting process.\" A \"Manager, Deal Desk (London, United Kingdom)\" posting went up in November.\n\nIs the forecasting work something your team is planning to grow over the next few months?\n\n{sender_name}",
+    "cites": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "The \"Director, Sales Operations\" posting went up 5 days before the read date, and it asks the team to \"Lead the regional operating cadence\" [1][2].",
+     "cites": [
+      1,
+      2
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "A \"Manager, Deal Desk (London, United Kingdom)\" posting went up 23 days before the read date [3].",
+     "cites": [
+      3
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "A \"Sales Operations Manager\" posting went up on 2026-10-28 and asks the team to \"Assist the forecasting process\" [4][5].",
+     "cites": [
+      4,
+      5
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The cited postings describe revenue work in \"forecast inspection and rollups\" and \"pipeline and performance reviews,\" and that forecasting and pipeline work is the account's likely priority [1][2][4].",
+     "cites": [
+      1,
+      2,
+      4
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Which team will the \"Director, Sales Operations\" role lead first?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Is \"Sigma\" the main tool the sales team uses for reporting today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Is the London deal desk role part of the same group as the forecasting work?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Team size and headcount behind the open roles",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Current CRM and forecasting setup",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Budget and timing for any new project",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nYour public job board has a \"Director, Sales Operations\" posting that went up in December. It asks for someone to \"Lead the regional operating cadence.\" A \"Sales Operations Manager\" posting went up in October and asks the team to \"Assist the forecasting process.\" A \"Manager, Deal Desk (London, United Kingdom)\" posting went up in November.\n\nIs the forecasting work something your team is planning to grow over the next few months?\n\n{sender_name}",
+     "cites": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.005715,
+ "ms": 35019
+}

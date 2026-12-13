@@ -1,0 +1,374 @@
+{
+ "account": "Loadsmart",
+ "model": "claude-haiku",
+ "label": "Claude Haiku 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "518aafceb6de30d7",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:33:07+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Loadsmart had 19 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was Chicago, IL. The US held 100% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s565edf7b1f",
+   "title": "GTM Engineer",
+   "excerpt": "GTM Engineer",
+   "posted": "2026-10-06",
+   "posting_id": "lever:loadsmart:cb901648-bc3b-4429-b0d8-098769322099",
+   "family": "revops"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "sed90fdb281",
+   "title": "Head of Global Sales",
+   "excerpt": "Head of Global Sales",
+   "posted": "2026-09-22",
+   "posting_id": "lever:loadsmart:c165cd34-9891-4fab-a22b-2ea3c96a7368",
+   "family": "leadership"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "s0b959390ef",
+   "title": "Segment Marketing Manager",
+   "excerpt": "You'll run it in Asana, use Slack for check-ins, and clear blockers so the team can deliver.",
+   "posted": "2026-11-10",
+   "posting_id": "lever:loadsmart:d05cca8d-a041-4274-a2a7-5d8f290234ce",
+   "family": "stack"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s1844027439",
+   "title": "GTM Engineer",
+   "excerpt": "Build, run, and maintain role × product sequences in Salesloft, including deliverability, A/B testing, and retiring what loses.",
+   "posted": "2026-10-06",
+   "posting_id": "lever:loadsmart:cb901648-bc3b-4429-b0d8-098769322099",
+   "family": "stack"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "s202e0fbc5a",
+   "title": "Segment Marketing Manager",
+   "excerpt": "Strong funnel analytics in Salesforce, HubSpot and Google Analytics.",
+   "posted": "2026-11-10",
+   "posting_id": "lever:loadsmart:d05cca8d-a041-4274-a2a7-5d8f290234ce",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s1dea5951b1",
+   "title": "Marketing Demand Generation Manager, Europe",
+   "excerpt": "Marketing Demand Generation Manager, Europe",
+   "posted": "2026-12-08",
+   "posting_id": "lever:loadsmart:cd15092d-d78b-425b-ac3c-d5300bf2e5da",
+   "family": "pace"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "sc3a5a15ad4",
+   "title": "Marketing Demand Generation Manager, UK/Poland",
+   "excerpt": "Marketing Demand Generation Manager, UK/Poland",
+   "posted": "2026-12-08",
+   "posting_id": "lever:loadsmart:444d762f-1f9a-4126-aa3e-4c3a030f1d9a",
+   "family": "pace"
+  },
+  "8": {
+   "kind": "signal",
+   "sid": "s576476b613",
+   "title": "Enterprise Sales Executive",
+   "excerpt": "Enterprise Sales Executive",
+   "posted": "2026-11-18",
+   "posting_id": "lever:loadsmart:c61ba8cb-edaa-48d4-90f1-c64b14793030",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"The public job board had 19 open roles on 2026-12-13 [0].\"}, {\"text\": \"Six postings in these signals were created between 2026-09-22 and 2026-12-08 [1][2][3][6][7][8].\"}, {\"text\": \"The \\\"Segment Marketing Manager\\\" posting was created 33 days before the read date [3][5].\"}], \"priority\": {\"text\": \"The likely priority is revenue work, and the \\\"GTM Engineer\\\" posting asks for \\\"Build, run, and maintain role × product sequences\\\" in \\\"Salesloft\\\" [1][4].\"}, \"questions\": [\"Who on the team owns the \\\"role × product sequences\\\" work today?\", \"How are the sales and marketing roles split between the teams?\", \"Which of these open roles do you expect to fill first?\"], \"unknowns\": [\"Hiring plans for the rest of the open roles\", \"Whether these roles are new or replacements\", \"Which tools the team uses day to day\"], \"first_touch\": {\"subject\": \"Sales sequences and demand gen hiring at Loadsmart\", \"body\": \"Hi {first_name},\\n\\nYour public job board has a \\\"GTM Engineer\\\" role from October that asks for someone to \\\"Build, run, and maintain role × product sequences in Salesloft.\\\"\\n\\nThe \\\"Marketing Demand Generation Manager, Europe\\\" role went up in December. A \\\"Marketing Demand Generation Manager, UK/Poland\\\" role went up the same month. An \\\"Enterprise Sales Executive\\\" role went up in November.\\n\\nWho on your team owns the sequence work in Salesloft today?\\n\\n{sender_name}\", \"cites\": [1, 4, 6, 7, 8]}}",
+   "meta": {
+    "ms": 44641,
+    "input_tokens": 2,
+    "output_tokens": 10495,
+    "cache_write_tokens": 7202,
+    "cache_read_tokens": 1546,
+    "model": "claude-haiku-5-5",
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.006703560000000001
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "The public job board had 19 open roles on 2026-12-13 [0]."
+     },
+     {
+      "text": "Six postings in these signals were created between 2026-09-22 and 2026-12-08 [1][2][3][6][7][8]."
+     },
+     {
+      "text": "The \"Segment Marketing Manager\" posting was created 33 days before the read date [3][5]."
+     }
+    ],
+    "priority": {
+     "text": "The likely priority is revenue work, and the \"GTM Engineer\" posting asks for \"Build, run, and maintain role × product sequences\" in \"Salesloft\" [1][4]."
+    },
+    "questions": [
+     "Who on the team owns the \"role × product sequences\" work today?",
+     "How are the sales and marketing roles split between the teams?",
+     "Which of these open roles do you expect to fill first?"
+    ],
+    "unknowns": [
+     "Hiring plans for the rest of the open roles",
+     "Whether these roles are new or replacements",
+     "Which tools the team uses day to day"
+    ],
+    "first_touch": {
+     "subject": "Sales sequences and demand gen hiring at Loadsmart",
+     "body": "Hi {first_name},\n\nYour public job board has a \"GTM Engineer\" role from October that asks for someone to \"Build, run, and maintain role × product sequences in Salesloft.\"\n\nThe \"Marketing Demand Generation Manager, Europe\" role went up in December. A \"Marketing Demand Generation Manager, UK/Poland\" role went up the same month. An \"Enterprise Sales Executive\" role went up in November.\n\nWho on your team owns the sequence work in Salesloft today?\n\n{sender_name}",
+     "cites": [
+      1,
+      4,
+      6,
+      7,
+      8
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "The public job board had 19 open roles on 2026-12-13 [0].",
+      "cites": [
+       0
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "Six postings in these signals were created between 2026-09-22 and 2026-12-08 [1][2][3][6][7][8].",
+      "cites": [
+       1,
+       2,
+       3,
+       6,
+       7,
+       8
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"Segment Marketing Manager\" posting was created 33 days before the read date [3][5].",
+      "cites": [
+       3,
+       5
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The likely priority is revenue work, and the \"GTM Engineer\" posting asks for \"Build, run, and maintain role × product sequences\" in \"Salesloft\" [1][4].",
+      "cites": [
+       1,
+       4
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Who on the team owns the \"role × product sequences\" work today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How are the sales and marketing roles split between the teams?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "Which of these open roles do you expect to fill first?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Hiring plans for the rest of the open roles",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether these roles are new or replacements",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Which tools the team uses day to day",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nYour public job board has a \"GTM Engineer\" role from October that asks for someone to \"Build, run, and maintain role × product sequences in Salesloft.\"\n\nThe \"Marketing Demand Generation Manager, Europe\" role went up in December. A \"Marketing Demand Generation Manager, UK/Poland\" role went up the same month. An \"Enterprise Sales Executive\" role went up in November.\n\nWho on your team owns the sequence work in Salesloft today?\n\n{sender_name}",
+      "cites": [
+       1,
+       4,
+       6,
+       7,
+       8
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "The public job board had 19 open roles on 2026-12-13 [0]."
+    },
+    {
+     "text": "Six postings in these signals were created between 2026-09-22 and 2026-12-08 [1][2][3][6][7][8]."
+    },
+    {
+     "text": "The \"Segment Marketing Manager\" posting was created 33 days before the read date [3][5]."
+    }
+   ],
+   "priority": {
+    "text": "The likely priority is revenue work, and the \"GTM Engineer\" posting asks for \"Build, run, and maintain role × product sequences\" in \"Salesloft\" [1][4]."
+   },
+   "questions": [
+    "Who on the team owns the \"role × product sequences\" work today?",
+    "How are the sales and marketing roles split between the teams?",
+    "Which of these open roles do you expect to fill first?"
+   ],
+   "unknowns": [
+    "Hiring plans for the rest of the open roles",
+    "Whether these roles are new or replacements",
+    "Which tools the team uses day to day"
+   ],
+   "first_touch": {
+    "subject": "Sales sequences and demand gen hiring at Loadsmart",
+    "body": "Hi {first_name},\n\nYour public job board has a \"GTM Engineer\" role from October that asks for someone to \"Build, run, and maintain role × product sequences in Salesloft.\"\n\nThe \"Marketing Demand Generation Manager, Europe\" role went up in December. A \"Marketing Demand Generation Manager, UK/Poland\" role went up the same month. An \"Enterprise Sales Executive\" role went up in November.\n\nWho on your team owns the sequence work in Salesloft today?\n\n{sender_name}",
+    "cites": [
+     1,
+     4,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "The public job board had 19 open roles on 2026-12-13 [0].",
+     "cites": [
+      0
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "Six postings in these signals were created between 2026-09-22 and 2026-12-08 [1][2][3][6][7][8].",
+     "cites": [
+      1,
+      2,
+      3,
+      6,
+      7,
+      8
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"Segment Marketing Manager\" posting was created 33 days before the read date [3][5].",
+     "cites": [
+      3,
+      5
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The likely priority is revenue work, and the \"GTM Engineer\" posting asks for \"Build, run, and maintain role × product sequences\" in \"Salesloft\" [1][4].",
+     "cites": [
+      1,
+      4
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Who on the team owns the \"role × product sequences\" work today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How are the sales and marketing roles split between the teams?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "Which of these open roles do you expect to fill first?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Hiring plans for the rest of the open roles",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Whether these roles are new or replacements",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Which tools the team uses day to day",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nYour public job board has a \"GTM Engineer\" role from October that asks for someone to \"Build, run, and maintain role × product sequences in Salesloft.\"\n\nThe \"Marketing Demand Generation Manager, Europe\" role went up in December. A \"Marketing Demand Generation Manager, UK/Poland\" role went up the same month. An \"Enterprise Sales Executive\" role went up in November.\n\nWho on your team owns the sequence work in Salesloft today?\n\n{sender_name}",
+     "cites": [
+      1,
+      4,
+      6,
+      7,
+      8
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.006704,
+ "ms": 44641
+}

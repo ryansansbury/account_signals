@@ -1,0 +1,5 @@
+# Boards whose public page doesn't open for a visitor, and the link the page shows instead (12/13).
+# The read and the ranking keep the board as read. A row changes the page's link only while the ranking's
+# board is the one it names. Checked in Chrome on the day given.
+company,board,link,checked,why
+Watershed,https://job-boards.greenhouse.io/watershed,https://boards.greenhouse.io/embed/job_board?for=watershed,2026-12-13,its public board sends visitors on to the company's careers page and that page answers 404

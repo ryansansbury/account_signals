@@ -1,0 +1,361 @@
+{
+ "account": "Lightmatter",
+ "model": "claude-sonnet",
+ "label": "Claude Sonnet 5.5",
+ "split": "briefs",
+ "prompt_hash": "512983c0f5880795",
+ "input_hash": "1a025417b739ce67",
+ "read_on": "2026-12-13",
+ "recorded_at": "2026-12-13T17:16:43+00:00",
+ "sources": {
+  "0": {
+   "kind": "board",
+   "text": "Lightmatter had 83 open roles on its public job board on 2026-12-13. The US city with the most of its open roles was Mountain View, CA. The US held 87% of the roles that named a place.",
+   "posted": ""
+  },
+  "1": {
+   "kind": "signal",
+   "sid": "s6a305060c9",
+   "title": "Head of Sales Operations",
+   "excerpt": "Head of Sales Operations",
+   "posted": "2026-11-19",
+   "posting_id": "greenhouse:lightmatter:5487059008",
+   "family": "salesops"
+  },
+  "2": {
+   "kind": "signal",
+   "sid": "sca25d86611",
+   "title": "Head of Sales Operations",
+   "excerpt": "Own the forecasting process and cadence, including weekly pipeline reviews, monthly and quarterly forecast calls, and board-level revenue reporting.",
+   "posted": "2026-11-19",
+   "posting_id": "greenhouse:lightmatter:5487059008",
+   "family": "forecasting"
+  },
+  "3": {
+   "kind": "signal",
+   "sid": "scaebf82b89",
+   "title": "FP&A Manager, Supply Chain & Revenue",
+   "excerpt": "You will have full ownership of revenue forecasting, sales pipeline auditing, COGS forecasting, wafer economics, yield optimization, and R&D compute infrastructure…",
+   "posted": "2026-11-12",
+   "posting_id": "greenhouse:lightmatter:5478937008",
+   "family": "forecasting"
+  },
+  "4": {
+   "kind": "signal",
+   "sid": "s6d9cc0401a",
+   "title": "Senior Digital & AI Marketing Expert",
+   "excerpt": "Manage paid search and HubSpot email programs, and keep our contact database up-to-date and compliant.",
+   "posted": "2026-11-12",
+   "posting_id": "greenhouse:lightmatter:5478918008",
+   "family": "stack"
+  },
+  "5": {
+   "kind": "signal",
+   "sid": "sa196a9d23c",
+   "title": "Data & AI Platform, Intern - Summer 2027",
+   "excerpt": "This team is Lightmatter's Central Data Platform, the Snowflake foundation that engineering, product, and analytics teams across the company build on.",
+   "posted": "2026-11-12",
+   "posting_id": "greenhouse:lightmatter:5474807008",
+   "family": "stack"
+  },
+  "6": {
+   "kind": "signal",
+   "sid": "s18f87795b5",
+   "title": "FP&A Manager, Supply Chain & Revenue",
+   "excerpt": "Familiarity with enterprise ERP, CRM, and FP&A tools (e.g., Salesforce, NetSuite, Anaplan, Pigment, Workday Adaptive).",
+   "posted": "2026-11-12",
+   "posting_id": "greenhouse:lightmatter:5478937008",
+   "family": "stack"
+  },
+  "7": {
+   "kind": "signal",
+   "sid": "s1b695181c6",
+   "title": "Senior Account Manager",
+   "excerpt": "Senior Account Manager",
+   "posted": "2026-08-24",
+   "posting_id": "greenhouse:lightmatter:5393601008",
+   "family": "pace"
+  }
+ },
+ "attempts": [
+  {
+   "reply": "{\"why_now\": [{\"text\": \"The \\\"Head of Sales Operations\\\" posting published on 2026-11-19 says to \\\"Own the forecasting process and cadence, including weekly pipeline reviews, monthly and quarterly forecast calls, and board-level revenue reporting.\\\" [1][2]\"}, {\"text\": \"The \\\"FP&A Manager, Supply Chain & Revenue\\\" posting published on 2026-11-12 includes \\\"full ownership of revenue forecasting, sales pipeline auditing\\\" in its scope [3].\"}, {\"text\": \"The same posting mentions \\\"Familiarity with enterprise ERP, CRM, and FP&A tools\\\" and gives \\\"Salesforce\\\" as one example [6].\"}], \"priority\": {\"text\": \"The likely priority is forecasting and pipeline work described as \\\"weekly pipeline reviews\\\", \\\"monthly and quarterly forecast calls\\\", \\\"board-level revenue reporting\\\", \\\"revenue forecasting\\\", and \\\"sales pipeline auditing\\\" [2][3].\"}, \"questions\": [\"How does your weekly pipeline review feed into the monthly and quarterly forecast calls today?\", \"How do you expect the sales operations and FP&A roles to share forecasting work?\", \"What would you want a new sales operations leader to tackle first?\"], \"unknowns\": [\"Whether either role has been filled\", \"Which CRM the sales team uses today\", \"How the current forecast process performs\", \"Budget for outside help\"], \"first_touch\": {\"subject\": \"Forecasting in your November postings\", \"body\": \"Hi {first_name},\\n\\nI saw your \\\"Head of Sales Operations\\\" posting from November. It describes owning the forecasting process and cadence. That includes weekly pipeline reviews and monthly and quarterly forecast calls.\\n\\nYour \\\"FP&A Manager, Supply Chain & Revenue\\\" posting from the same month also names revenue forecasting and sales pipeline auditing.\\n\\nOur team works on pipeline reporting and forecasting. How do you run the forecast today?\\n\\n{sender_name}\", \"cites\": [1, 2, 3]}}",
+   "meta": {
+    "ms": 12866,
+    "input_tokens": 2,
+    "output_tokens": 1828,
+    "cache_write_tokens": 7323,
+    "cache_read_tokens": 1545,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.047730499999999995
+   },
+   "shape_errors": [],
+   "brief": {
+    "why_now": [
+     {
+      "text": "The \"Head of Sales Operations\" posting published on 2026-11-19 says to \"Own the forecasting process and cadence, including weekly pipeline reviews, monthly and quarterly forecast calls, and board-level revenue reporting.\" [1][2]"
+     },
+     {
+      "text": "The \"FP&A Manager, Supply Chain & Revenue\" posting published on 2026-11-12 includes \"full ownership of revenue forecasting, sales pipeline auditing\" in its scope [3]."
+     },
+     {
+      "text": "The same posting mentions \"Familiarity with enterprise ERP, CRM, and FP&A tools\" and gives \"Salesforce\" as one example [6]."
+     }
+    ],
+    "priority": {
+     "text": "The likely priority is forecasting and pipeline work described as \"weekly pipeline reviews\", \"monthly and quarterly forecast calls\", \"board-level revenue reporting\", \"revenue forecasting\", and \"sales pipeline auditing\" [2][3]."
+    },
+    "questions": [
+     "How does your weekly pipeline review feed into the monthly and quarterly forecast calls today?",
+     "How do you expect the sales operations and FP&A roles to share forecasting work?",
+     "What would you want a new sales operations leader to tackle first?"
+    ],
+    "unknowns": [
+     "Whether either role has been filled",
+     "Which CRM the sales team uses today",
+     "How the current forecast process performs",
+     "Budget for outside help"
+    ],
+    "first_touch": {
+     "subject": "Forecasting in your November postings",
+     "body": "Hi {first_name},\n\nI saw your \"Head of Sales Operations\" posting from November. It describes owning the forecasting process and cadence. That includes weekly pipeline reviews and monthly and quarterly forecast calls.\n\nYour \"FP&A Manager, Supply Chain & Revenue\" posting from the same month also names revenue forecasting and sales pipeline auditing.\n\nOur team works on pipeline reporting and forecasting. How do you run the forecast today?\n\n{sender_name}",
+     "cites": [
+      1,
+      2,
+      3
+     ]
+    }
+   },
+   "check": {
+    "sentences": [
+     {
+      "field": "why_now",
+      "text": "The \"Head of Sales Operations\" posting published on 2026-11-19 says to \"Own the forecasting process and cadence, including weekly pipeline reviews, monthly and quarterly forecast calls, and board-level revenue reporting.\" [1][2]",
+      "cites": [
+       1,
+       2
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The \"FP&A Manager, Supply Chain & Revenue\" posting published on 2026-11-12 includes \"full ownership of revenue forecasting, sales pipeline auditing\" in its scope [3].",
+      "cites": [
+       3
+      ],
+      "problems": []
+     },
+     {
+      "field": "why_now",
+      "text": "The same posting mentions \"Familiarity with enterprise ERP, CRM, and FP&A tools\" and gives \"Salesforce\" as one example [6].",
+      "cites": [
+       6
+      ],
+      "problems": []
+     },
+     {
+      "field": "priority",
+      "text": "The likely priority is forecasting and pipeline work described as \"weekly pipeline reviews\", \"monthly and quarterly forecast calls\", \"board-level revenue reporting\", \"revenue forecasting\", and \"sales pipeline auditing\" [2][3].",
+      "cites": [
+       2,
+       3
+      ],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How does your weekly pipeline review feed into the monthly and quarterly forecast calls today?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "How do you expect the sales operations and FP&A roles to share forecasting work?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "question",
+      "text": "What would you want a new sales operations leader to tackle first?",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Whether either role has been filled",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Which CRM the sales team uses today",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "How the current forecast process performs",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "unknown",
+      "text": "Budget for outside help",
+      "cites": [],
+      "problems": []
+     },
+     {
+      "field": "first_touch",
+      "text": "Hi {first_name},\n\nI saw your \"Head of Sales Operations\" posting from November. It describes owning the forecasting process and cadence. That includes weekly pipeline reviews and monthly and quarterly forecast calls.\n\nYour \"FP&A Manager, Supply Chain & Revenue\" posting from the same month also names revenue forecasting and sales pipeline auditing.\n\nOur team works on pipeline reporting and forecasting. How do you run the forecast today?\n\n{sender_name}",
+      "cites": [
+       1,
+       2,
+       3
+      ],
+      "problems": []
+     }
+    ],
+    "problems": [],
+    "ok": true
+   }
+  }
+ ],
+ "final": {
+  "brief": {
+   "why_now": [
+    {
+     "text": "The \"Head of Sales Operations\" posting published on 2026-11-19 says to \"Own the forecasting process and cadence, including weekly pipeline reviews, monthly and quarterly forecast calls, and board-level revenue reporting.\" [1][2]"
+    },
+    {
+     "text": "The \"FP&A Manager, Supply Chain & Revenue\" posting published on 2026-11-12 includes \"full ownership of revenue forecasting, sales pipeline auditing\" in its scope [3]."
+    },
+    {
+     "text": "The same posting mentions \"Familiarity with enterprise ERP, CRM, and FP&A tools\" and gives \"Salesforce\" as one example [6]."
+    }
+   ],
+   "priority": {
+    "text": "The likely priority is forecasting and pipeline work described as \"weekly pipeline reviews\", \"monthly and quarterly forecast calls\", \"board-level revenue reporting\", \"revenue forecasting\", and \"sales pipeline auditing\" [2][3]."
+   },
+   "questions": [
+    "How does your weekly pipeline review feed into the monthly and quarterly forecast calls today?",
+    "How do you expect the sales operations and FP&A roles to share forecasting work?",
+    "What would you want a new sales operations leader to tackle first?"
+   ],
+   "unknowns": [
+    "Whether either role has been filled",
+    "Which CRM the sales team uses today",
+    "How the current forecast process performs",
+    "Budget for outside help"
+   ],
+   "first_touch": {
+    "subject": "Forecasting in your November postings",
+    "body": "Hi {first_name},\n\nI saw your \"Head of Sales Operations\" posting from November. It describes owning the forecasting process and cadence. That includes weekly pipeline reviews and monthly and quarterly forecast calls.\n\nYour \"FP&A Manager, Supply Chain & Revenue\" posting from the same month also names revenue forecasting and sales pipeline auditing.\n\nOur team works on pipeline reporting and forecasting. How do you run the forecast today?\n\n{sender_name}",
+    "cites": [
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  "check": {
+   "sentences": [
+    {
+     "field": "why_now",
+     "text": "The \"Head of Sales Operations\" posting published on 2026-11-19 says to \"Own the forecasting process and cadence, including weekly pipeline reviews, monthly and quarterly forecast calls, and board-level revenue reporting.\" [1][2]",
+     "cites": [
+      1,
+      2
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The \"FP&A Manager, Supply Chain & Revenue\" posting published on 2026-11-12 includes \"full ownership of revenue forecasting, sales pipeline auditing\" in its scope [3].",
+     "cites": [
+      3
+     ],
+     "problems": []
+    },
+    {
+     "field": "why_now",
+     "text": "The same posting mentions \"Familiarity with enterprise ERP, CRM, and FP&A tools\" and gives \"Salesforce\" as one example [6].",
+     "cites": [
+      6
+     ],
+     "problems": []
+    },
+    {
+     "field": "priority",
+     "text": "The likely priority is forecasting and pipeline work described as \"weekly pipeline reviews\", \"monthly and quarterly forecast calls\", \"board-level revenue reporting\", \"revenue forecasting\", and \"sales pipeline auditing\" [2][3].",
+     "cites": [
+      2,
+      3
+     ],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How does your weekly pipeline review feed into the monthly and quarterly forecast calls today?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "How do you expect the sales operations and FP&A roles to share forecasting work?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "question",
+     "text": "What would you want a new sales operations leader to tackle first?",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Whether either role has been filled",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Which CRM the sales team uses today",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "How the current forecast process performs",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "unknown",
+     "text": "Budget for outside help",
+     "cites": [],
+     "problems": []
+    },
+    {
+     "field": "first_touch",
+     "text": "Hi {first_name},\n\nI saw your \"Head of Sales Operations\" posting from November. It describes owning the forecasting process and cadence. That includes weekly pipeline reviews and monthly and quarterly forecast calls.\n\nYour \"FP&A Manager, Supply Chain & Revenue\" posting from the same month also names revenue forecasting and sales pipeline auditing.\n\nOur team works on pipeline reporting and forecasting. How do you run the forecast today?\n\n{sender_name}",
+     "cites": [
+      1,
+      2,
+      3
+     ],
+     "problems": []
+    }
+   ],
+   "problems": [],
+   "ok": true
+  },
+  "repaired": false,
+  "needs_review": false
+ },
+ "cost_usd": 0.04773,
+ "ms": 12866
+}

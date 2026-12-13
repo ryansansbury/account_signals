@@ -1,0 +1,61 @@
+{
+ "account": "Omada Health",
+ "split": "briefs",
+ "brief_model": "claude-sonnet",
+ "judge": "claude-sonnet",
+ "kind": null,
+ "part": null,
+ "judge_prompt_hash": "aa532d4fc916d55e",
+ "brief_prompt_hash": "512983c0f5880795",
+ "brief_input_hash": "b18b48cf6baad15d",
+ "input_hash": "281a319e796d326f",
+ "read_on": "2026-12-13",
+ "judge_label": "Claude Sonnet 5.5",
+ "recorded_at": "2026-12-13T17:41:03+00:00",
+ "attempts": [
+  {
+   "meta": {
+    "ms": 4728,
+    "input_tokens": 2,
+    "output_tokens": 678,
+    "cache_write_tokens": 35999,
+    "cache_read_tokens": 802,
+    "model": "claude-sonnet-5-5",
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "stop_reason": "end_turn",
+    "cost_usd": 0.1508602
+   },
+   "errors": []
+  }
+ ],
+ "final": {
+  "parts": {
+   "W1": {
+    "verdict": "holds up",
+    "reason": "The title and the 2026-08-25 publication date match source [2]."
+   },
+   "W2": {
+    "verdict": "holds up",
+    "reason": "Both titles and their dates of 2026-11-23 and 2026-11-18 match sources [8] and [9]."
+   },
+   "W3": {
+    "verdict": "holds up",
+    "reason": "The title, the 2026-11-24 date and the quoted requirement all match source [4] and its full posting."
+   },
+   "P": {
+    "verdict": "holds up",
+    "reason": "The hedged priority on revenue operations, Medicare Advantage sales and GLP-1 sales is a fair reading of the three cited postings."
+   },
+   "E": {
+    "verdict": "holds up",
+    "reason": "The August and November timing and all three posting titles match sources [2], [8] and [9]."
+   }
+  },
+  "verdict": "holds up",
+  "needs_review": false
+ },
+ "cost_usd": 0.15086,
+ "ms": 4728
+}
